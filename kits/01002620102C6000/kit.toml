@@ -1,0 +1,35 @@
+format = "pnk/1"
+id = "peanuts/01002620102c6000"
+title_id = "01002620102C6000"
+name = "BioShock 2 Remastered"
+version = "1.0.0"
+released = "2026-12-22"
+authors = ["murizada1"]
+license = "GPL-3.0-only"
+source = "https://github.com/davdxpx/peanuts-kits/tree/main/kits/01002620102C6000"
+
+[abi]
+core_api = 2
+min_app = "0.2.3"
+profile_schema = 8
+shader_chain = 2
+
+[game]
+program_id = "01002620102C6000"
+engine = "custom"
+romfs_marker = "bulkcontent/bulkpatch1.blk"
+
+[builds."1.0.2"]
+main = "7d1714279435589c22555da0762f2be0"
+sdk = "ad3fdfbd62a5f4b082d385ffe420d440"
+status = "supported"
+shaders = "base"
+
+[capabilities]
+runtime_tuning = true
+typed_patches = false
+raw_code_cuts = false
+content_recipes = false
+native_screen_fill = false
+custom_readers = false
+anchors = false
