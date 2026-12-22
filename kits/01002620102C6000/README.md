@@ -24,6 +24,7 @@ On a **Retroid Pocket G2** (SG6275P, Adreno 735, 8 GB RAM, Android 15), performa
 
 - **Turnip 27.0.0-R2** (driver ID 18), update 1.0.2 (`PN_BUILD_ID 7D171427…`), 1080p, 60 fps cap, 2026-12-22: 96,600 frames, 3,399 graphics pipelines (0 failed), memory peak 3,231 MiB, no `[RED]` line, no crash.
 - The same driver and settings, an earlier run: 10.3 minutes of play, ending in a boss fight. Changing between 1080p and 720p in play worked both ways.
+- [The smoke route](profile/smoke.tsv), at 720p in the standard performance mode: played once from an empty save with no other input, to frame 10,669 in the first level, at 60 fps there, no `[RED]` line.
 
 ## Builds
 
@@ -45,7 +46,7 @@ The NPDM declares 0 MB of system resource and a 39-bit address space. `mem_reser
 - **Reader:** the app needs igawa6/peanuts-native#3132 to find the shaders.
 - **60 fps:** the game speed was not timed (10 game seconds in 10 s). The large scenes outside do not hold 60 at 1080p; which pass costs the GPU time is not known. Two five-second windows after them (44.6 and 50.3 fps) had the GPU at 8 ms; their cause was not looked for.
 - **Memory:** the three guesses above.
-- **Smoke route:** none yet.
+- **Title and opening:** one game thread (`0x1005`) keeps the fastest CPU core busy there without a pause, and that core reads 89 to 101 °C (the battery 37 °C). In the first level the thread is not among the six busiest, and the hottest core reads 58 to 77 °C. What the thread waits for was not looked into.
 - **Prewarm seed:** no `vk_pipelines.keys` from a fresh cache yet.
 - **Drivers and devices:** Qualcomm's driver and other phones were not run.
 - **On-device Prepare:** the pack was made on a PC.
