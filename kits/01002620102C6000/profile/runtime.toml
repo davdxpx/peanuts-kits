@@ -86,7 +86,7 @@ name = "BioShock 2 Remastered"
 package = "v65536"
 romfs_marker = "bulkcontent/bulkpatch1.blk"
 shader_note = "BioShock 2 Remastered: NVN shaders in shadercache.nx (version 28, zlib blocks)"
-baseline = 0
+baseline = 3
 builds = ["v65536\t1.0.2\tmain=7d1714279435589c22555da0762f2be0\tsdk=ad3fdfbd62a5f4b082d385ffe420d440"]
 android_builds = []
 cheats = []
