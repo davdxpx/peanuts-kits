@@ -83,13 +83,14 @@ thermal_cap_30fps = false
 title_id = "0100A83022A22000"
 program_id = "0100A83022A22000"
 name = "Absolum"
-package = "v458752"
+package = "v720896"
 romfs_marker = "data/textures"
 shader_note = "Absolum shaders"
 baseline = 0
 builds = [
     "v393216\t1.1.1\tmain=916f5b8d61baa16d0939404ea047e129\tsubsdk2=ca1378cdd05a63438ef12ee7fbd5ca9c\tsdk=f118ae1c2e7728471aaf1a0d58484968",
     "v458752\t1.1.2\tmain=f2d7d0e177d1e60c33678a9a57ba2056\tsubsdk2=ca1378cdd05a63438ef12ee7fbd5ca9c\tsdk=f118ae1c2e7728471aaf1a0d58484968",
+    "v720896\t1.23\tmain=43d8ffa7d13d95539ca21b040bfdce9e\tsubsdk0=1e59dde5383b9cfb60f3e67e92add78b\tsdk=a5813da32d12ef17099152ca79c9b24d",
 ]
 android_builds = []
 game_env = "DOTNET_GCRegionRange=60000000"

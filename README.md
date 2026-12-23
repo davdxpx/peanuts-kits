@@ -262,7 +262,7 @@ These games have a kit here that is still being worked on and tested. They are n
 | 13 Sentinels: Aegis Rim (Asia) | `01008D7016438000` | 1.00 |
 | 13 Sentinels: Aegis Rim (Japan) | `010045C014650000` | 1.00 |
 | 80's OVERDRIVE | `01006B1011B9E000` | 1.1.0 |
-| Absolum | `0100A83022A22000` | 1.1.1, 1.1.2 |
+| Absolum | `0100A83022A22000` | 1.1.1, 1.1.2, 1.23 |
 | Ace Attorney Investigations Collection | `010005501E68C000` | 1.0.0.2 |
 | AI: THE SOMNIUM FILES | `010089B00D09C000` | 1.0.1 |
 | ANIMAL WELL | `010020D01AD24000` | 1.0.10 |
