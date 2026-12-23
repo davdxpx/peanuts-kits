@@ -7,9 +7,17 @@ Update 1.0.3 (`v131072`) over the base game (`v0`). Nintendo SDK 9.3.1, BioShock
 
 Earlier builds with a gameplay-captured shader library played on Android through the first two levels (Welcome to Rapture, Medical Pavilion) and into the third, on Turnip and on Qualcomm's driver, at the 30 fps the game holds by itself (present interval 2; the launcher starts at 60). 3D scenes, lighting, the HUD and audio drew and played. Some uncaptured areas showed black draws in those builds.
 
-With the file-backed library below and a 60 fps cap (`present_interval display`, `fps_limit 60`), it played on a Retroid Pocket G2 at 720p: median 60 fps over 13.8 minutes of play, 144 of 165 five-second windows at 59.5 fps or more. One stretch of about 100 s, just before leaving the bathysphere, ran at 42 to 57 fps with the GPU at 17 to 23 ms a frame; more than 8 minutes after it held 60. The cap is marked experimental (`fps_limit_present 1`); Game owned keeps the game's own 30 fps.
+With the file-backed library below and a 60 fps cap (`present_interval display`, `fps_limit 60`), it played on a Retroid Pocket G2 at 720p: median 60 fps over 13.8 minutes of play, 144 of 165 five-second windows at 59.5 fps or more. One stretch of about 100 s, just before leaving the bathysphere, ran at 42 to 57 fps with the GPU at 17 to 23 ms a frame; more than 8 minutes after it held 60. Played again from the kit's own file ([Tested on](#tested-on)), the same stretch ran at 49 to 55 fps and everything around it at 60. The cap is marked experimental (`fps_limit_present 1`); Game owned keeps the game's own 30 fps.
 
 ## Tested on
+
+On a **Retroid Pocket G2** (SG6275P, Adreno 735, 8 GB RAM, Android 15) from the kit's own file, 2026-12-23: `0100AD10102B2000-1.0.0.pnk` (SHA-256 `1890bb8be658dcfa7a28525074d801f22caf5d2d2b6fa0a20a8eb1f671610093`), picked by hand in a local test build of Peanuts Native `dev` `a046ee3ef` with igawa6/peanuts-native#3132 merged. The app has no profile of this game; the kit added it.
+
+- Built on the device in 1 min 50 s from the `.nup`, all 20,427 shaders.
+- Turnip 27.0.0-R2, performance mode, 720p, 60 fps cap, 15.8 minutes with 12.8 of play from a new game: picture and sound right, no crash, no `[gate]` line, no missing shader; the only `[RED]` lines name the `ssl` service ([Open](#open)). Mean 58.1 fps, median 60.0, 118 of 154 five-second windows at 59.5 fps or more. The stretch in the bathysphere lasted 2.8 minutes at 48.6 to 57 fps, the GPU at 17 to 20 ms a frame at its highest clock.
+- 52,757 frames, 1,625 dropped; 2,707 graphics pipelines (0 failed); 36 audio underruns in 942,000 callbacks; memory peak 3,252 MiB.
+- The room was at about 30 °C, Android's thermal status 0 in every reading, the battery at 37 °C at the end.
+- `baseline 3` was new in this run.
 
 On a **Retroid Pocket G2** (SG6275P, 8 GB RAM, Android 15), dev `d18b37c09` with the `shadercache.nx` reader of igawa6/peanuts-native#3132, a local test app, performance mode:
 
@@ -44,10 +52,9 @@ The split also reports one `6-resi.bsm` chunk it cannot read (a length past the 
 ## Open
 
 - **Reader:** the app needs igawa6/peanuts-native#3132 to find the shaders.
-- **The `.pnk` itself:** the runs above had this profile built into a test app; the kit was not played from its file yet.
 - **Shader coverage:** the file-backed cache includes all previously captured shaders and many more, but it has only been played through the opening and the start of the game: levels after the start of level 3 (Neptune's Bounty onward) have not been tested with it.
 - **Smoke route:** [`smoke.tsv`](profile/smoke.tsv) is written from a recorded run's video and log (presses timed from the video); the regression harness has not run it yet. Its presses are counted in frames at the game's own 30 fps, so at the 60 fps cap they come too early.
-- **Prewarm seed:** no `vk_pipelines.keys` from a fresh cache yet.
+- **Prewarm seed:** not made. The `vk_pipelines.keys` of the 2026-12-23 run is from a fresh cache.
 - **Frame rate:** the game's own 30 fps and the 60 fps cap were measured; a 30 fps cap was not run. The game speed at 60 felt normal in play and was not timed (10 game seconds in 10 s). The drop before leaving the bathysphere is GPU time; which pass costs it is not known.
 - **Qualcomm's driver:** the one `libart-compiler.so` crash above is not explained.
 - **Network:** the game asks for the `ssl` service, which the host does not serve; play is not affected.

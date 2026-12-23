@@ -19,6 +19,10 @@ build	v131072	1.0.3	main=0201a62eae00999730fd53af2bf2533d	sdk=148394139d9d26ca8a
 package	v131072
 shader_versions	v131072
 
+# ---- Compatibility ----
+# The default gates up to epoch 3
+baseline	3
+
 # ---- Files ----
 modules	main sdk
 romfs_marker	bulkcontent/bulkpatch1.blk

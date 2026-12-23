@@ -86,7 +86,7 @@ name = "BioShock Remastered"
 package = "v131072"
 romfs_marker = "bulkcontent/bulkpatch1.blk"
 shader_note = "BioShock Remastered: NVN shaders in shadercache.nx (version 13, zlib blocks); 1.0.3 file-backed split"
-baseline = 0
+baseline = 3
 builds = [
     "v0\t1.0.0\tmain=41d32bae56486c24c4bd70c97a41b1a2\tsdk=ad3fdfbd62a5f4b082d385ffe420d440",
     "v131072\t1.0.3\tmain=0201a62eae00999730fd53af2bf2533d\tsdk=148394139d9d26ca8afd5c9ba5d30601",
