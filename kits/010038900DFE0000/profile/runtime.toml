@@ -1,5 +1,4 @@
 format = "pnk-runtime/1"
-options = []
 
 [engine]
 family = "ue4"
@@ -86,6 +85,22 @@ any = false
 driver_id = 8
 driver_version_expr = []
 raw_terms = ["driver.id=8"]
+
+[[driver_rules]]
+set_option = "DM_VK_DEFER_FREE=on"
+
+[driver_rules.when]
+any = false
+driver_id = 18
+driver_version_expr = []
+raw_terms = ["driver.id=18"]
+
+[[options]]
+id = "DM_VK_DEFER_FREE"
+label = "Deferred pool give-back"
+description = "Frees a returned memory pool's Vulkan memory once the GPU passes its last fence instead of stalling the frame. Turnip only. Restart the game to apply."
+default = false
+scope = "restart"
 
 [metadata]
 title_id = "010038900DFE0000"

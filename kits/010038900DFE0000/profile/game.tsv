@@ -37,6 +37,9 @@ depth_mode	zero
 # ---- Graphics ----
 # Qualcomm system driver crashes on loading screen on Adreno 750 and hits shader/reflection issues on Adreno 840 (README.md); suggest Turnip
 recommend	driver.id=8	driver=18
+# Defer Vulkan buffer/memory free on pool give-back so Turnip does not stall the boat scene waiting on later GPU fences (igawa6/peanuts-native#1431 / #2552)
+option	DM_VK_DEFER_FREE	Deferred pool give-back	Frees a returned memory pool's Vulkan memory once the GPU passes its last fence instead of stalling the frame. Turnip only. Restart the game to apply.	restart
+recommend	driver.id=18	option.DM_VK_DEFER_FREE=on
 
 # ---- Frame rate ----
 # Shared Unreal limiter finds t.MaxFPS and rhi.SyncInterval by name
