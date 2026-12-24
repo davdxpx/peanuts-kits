@@ -7,3 +7,6 @@
 # A kit names no feature of the first app that reads kits (core.lock's min_app): every app has those.
 kit.options	0.2.3	option,option_group,option_patch	A signed kit's own switches
 kit.recommend	0.2.3	recommend	A kit's recommended settings
+arch.a32	0.2.4		Games of 32-bit programs
+html.pages	0.2.4		A game's own HTML pages, such as its agreement and its save list
+reader.vfs3-v1	0.2.4		The shaders of a Level-5 VFS3 archive of version 1

@@ -5,11 +5,11 @@ Update 1.0.2 (`v131072`) over the base game (`v0`). Nintendo SDK 9.3.1, 32-bit, 
 
 ## What it needs
 
-No released Peanuts Native runs this game. It needs these changes first, and this kit's `min_app` then has to name the release that has them:
+No released Peanuts Native runs this game. It needs these changes first. `kit.toml` names them in `needs`, so an app without them does not take this kit. `min_app` is the release after 0.2.3 for now, and changes if they come later:
 
-- **A reader for 32-bit games:** igawa6/peanuts-native#3271, with Thumb-2 on top: `main` has about 9 KB of Thumb code, entered from 117 places. Offered there.
-- **The shader reader:** igawa6/peanuts-native#3847. The shaders are in `data.vfs`, a VFS3 archive of version 1 with zstd v0.4 frames. Without it the split finds 4 of 2,163.
-- **The game's own HTML pages:** igawa6/peanuts-native#3848. The agreement at the first start and the save list are pages of the game's HTML document. Without them the game stays at its logo. The profile turns them on (`DM_HTML_PAGES`).
+- **A reader for 32-bit games:** igawa6/peanuts-native#3271 (`arch.a32`), with Thumb-2 on top: `main` has about 9 KB of Thumb code, entered from 117 places. Offered there.
+- **The shader reader:** igawa6/peanuts-native#3847 (`reader.vfs3-v1`). The shaders are in `data.vfs`, a VFS3 archive of version 1 with zstd v0.4 frames. Without it the split finds 4 of 2,163.
+- **The game's own HTML pages:** igawa6/peanuts-native#3848 (`html.pages`). The agreement at the first start and the save list are pages of the game's HTML document. Without them the game stays at its logo. The profile turns them on (`DM_HTML_PAGES`).
 
 ## Status
 
