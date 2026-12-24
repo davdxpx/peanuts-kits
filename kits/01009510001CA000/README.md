@@ -32,6 +32,5 @@ Base game 1.0 (v0), Shin'en Multimedia's engine (`cengine`), SDK 1.3.1, NVN with
 
 - Qualcomm system driver was not tested on this final run.
 - `Mesa Turnip Gen8 v26` is incompatible with Adreno 750 (`vkAcquireNextImageKHR -1000072003`).
-- `shader_files.tsv` is not yet included (Prepare scans all RomFS files).
 - Memory rows in `game.tsv` use conservative defaults (observed peak footprint 1008 MiB).
 - Red log lines seen at startup: `nvnDeviceWaitForError` (×2) and `SVC 0x15` (×1); neither affects gameplay.
