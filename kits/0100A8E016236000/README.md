@@ -7,7 +7,7 @@ Base game 1.0.0 (v0), no update known. SDK 13.3.0, HAL Laboratory's own engine o
 
 Current: plays on Turnip with placed memory maps. 3D runs at 30 fps, the game's own pace; menus and movies run at 60. On a driver without placed maps it slows to a few frames a second (Found on this game, below).
 
-Known, open: on Turnip R28 A650 Compat in handheld mode, starting a race (Battle Mode, 1 player, Single Race) resets the whole phone. Docked, or on TurnipZ v0.5.0, it does not (Found on this game, below).
+Known, open: on Turnip R28 A650 Compat in handheld mode, starting a race (Battle Mode, 1 player, Single Race) resets the whole phone. Docked, or on TurnipZ v0.5.0, it does not (Found on this game, below). One docked run on R28 ended in a GPU hang, which closed the game and left the phone running.
 
 ## Tested on
 
@@ -26,6 +26,13 @@ Known, open: on Turnip R28 A650 Compat in handheld mode, starting a race (Battle
 | Turnip R28 A650 Compat | The phone resets 2 to 3 s after the choice, every time: 6 of 6 runs with UBWC on, counting the runs that changed other settings (Found on this game) |
 | Turnip R28 A650 Compat, docked (`DM_OPMODE=1`, output 1920x1080) | The race starts, no reset |
 | TurnipZ v0.5.0 | The race starts, no reset. Menus at 30 fps, 15 fps while the race loads |
+
+2026-12-24, same phone, `dev` of 0.2.3 at `810fbedd0` with this profile built in, the game built on the phone (74 s), Turnip R28 A650 Compat, docked at 1920x1080, each run from a fresh pipeline cache. A script played Single Race over and over:
+
+| Run | Result |
+|---|---|
+| 14 minutes from the first race, screenshots taken by Android | Six races with their results, about 10 minutes of it play. No crash and no reset. 3D frame p50 33.3 ms, p95 33.6 ms (medians of the 300-frame windows), slowest frame 189 ms. Peak footprint 3,323 MiB |
+| Screenshots taken by the host (`DM_CTL`) | GPU hang in the second race, about 3.5 minutes after the first one was chosen: `vkWaitSemaphores -4 (the device is lost)`, 0.18 s after a screenshot was asked for. The host closed the game and the phone did not reset |
 
 ## Builds
 
@@ -59,6 +66,7 @@ The profile is the survey's guess (`games/profile_guess.py`, on Linux) with the 
 ## Open
 
 - The phone reset on Turnip R28 in handheld mode at a race (Found on this game, [peanuts-native#3095](https://github.com/igawa6/peanuts-native/issues/3095)): find the image and fix it in the host.
+- The GPU hang in a docked race on Turnip R28: seen once. 18 earlier screenshots in that run went well, so whether the screenshot caused it is not known.
 - A run on a Qualcomm driver with Vulkan 1.3, and on another phone.
 - Memory not measured; local and online play, the movie and later stages untested.
 - The [smoke route](profile/smoke.tsv) stops at the title and does not reach play.
