@@ -1,4 +1,6 @@
 # kit notes	format 1
+version	1.1.0	2026-12-24	0.2.3
+new	Plays at 60 fps: the frame limit offers 30 or 60, 60 by default, and holds 30 while the phone is hot.	tapionallanaire
 version	1.0.3	2026-12-20	0.2.3
 changed	Available from Peanuts Native 0.2.3.	davdxpx
 version	1.0.2	2026-12-09	0.2.0	041735bc921649eb4d584bb30096b9b274a45815f28b21d95a7927e330295a1c
