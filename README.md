@@ -376,7 +376,7 @@ These games have a kit here that is still being worked on and tested. They are n
 | Trails in the Sky 1st Chapter (Asia) | `01001E9023920000` | 1.0.6.1 |
 | Trails in the Sky 2nd Chapter (Asia) | `0100E8B028B54000` | 1.0.3a |
 | Unicorn Overlord (Asia) | `010054B01AD92000` | 1.05 |
-| Village in the Shade | `0100254027E50000` | 1.3.1 |
+| Village in the Shade | `0100254027E50000` | 1.0.0, 1.3.1 |
 | Well Dweller | `0100217023F6C000` | 1.0.0 |
 | Xenoblade Chronicles 2 (Japan) | `0100F3400332C000` | 3.0.1 |
 <!-- next:end -->
