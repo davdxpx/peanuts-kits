@@ -31,8 +31,8 @@ Known, open: on Turnip R28 A650 Compat in handheld mode, starting a race (Battle
 
 | Run | Result |
 |---|---|
-| 14 minutes from the first race, screenshots taken by Android | Six races with their results, about 10 minutes of it play. No crash and no reset. 3D frame p50 33.3 ms, p95 33.6 ms (medians of the 300-frame windows), slowest frame 189 ms. Peak footprint 3,323 MiB |
-| Screenshots taken by the host (`DM_CTL`) | GPU hang in the second race, about 3.5 minutes after the first one was chosen: `vkWaitSemaphores -4 (the device is lost)`, 0.18 s after a screenshot was asked for. The host closed the game and the phone did not reset |
+| 14 minutes from the first race, screenshots taken with `adb exec-out screencap` | Six races with their results, about 10 minutes of it play. No crash and no reset. 3D frame p50 33.3 ms, p95 33.6 ms (medians of the 300-frame windows), slowest frame 189 ms. Peak footprint 3,323 MiB |
+| Screenshots taken via ADB with the `DM_CTL` command | GPU hang in the second race, about 3.5 minutes after the first one was chosen: `vkWaitSemaphores -4 (the device is lost)`, 0.18 s after taking a screenshot. The host closed the game and the phone did not reset |
 
 ## Builds
 
