@@ -1,0 +1,7 @@
+# Android only: a new save, no presses. The logos lead to Rockstar's terms page, which waits for the player: accepting it is the player's own act, so the route stops there.
+# Written from the logs of 2026-12-24 (AYN Thor, Turnip T31v2, 30 fps cap): frame 676 at about 25 s, 826 at about 30 s. The harness has not run it yet.
+android_save	new
+android_secs	60
+android_reach	1000@50
+android_window	35	15
+android_shots	20,45

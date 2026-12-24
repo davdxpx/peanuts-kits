@@ -1,0 +1,43 @@
+# Game profile of Grand Theft Auto: San Andreas - The Definitive Edition (Switch, update 1.0.8 = v524288)
+# Format: see peanuts-docs/reference/game-profile.md
+# Unreal Engine 4.26 / 4.27 (project Gameface), SDK 10.4.1, NVN; subsdk0 is the movie module.
+
+# ---- Identity ----
+title_id	010065A014024000
+program_id	010065A014024000
+
+# ---- App ----
+name	Grand Theft Auto: San Andreas - The Definitive Edition
+ipa	GTASanAndreasDE.ipa
+app_category	public.app-category.games
+
+# ---- Versions ----
+build	v524288	1.0.8	main=b898981d361d0201a88e084895209fe7	subsdk0=84e50460493a12f26100e5150fbff271	sdk=d9add76fc264863d85fbbd1d70076c76
+package	v524288
+shader_versions	v524288
+baseline	3
+
+# ---- Files ----
+# every module main imports from
+modules	main subsdk0 sdk
+romfs_marker	Gameface/Content/Paks/pakchunk0-Switch.pak
+zip_store	.dat:.mp4:.pak:.ttf
+
+# ---- Memory ----
+# Unreal: nninitStartup reserves a 62 GB address region and FMallocBinned3 takes 37 GB of it; the rewriter cuts the allocator (packer/ue_malloc.py) and sizes the region to the alias region (packer/ue_region.py).
+# Played 21 minutes with these values on an AYN Thor: 2.0 GB of the alias region mapped, footprint peak 3422 MiB (README.md, Memory)
+mem_reserve	0x1028000000
+mem_alias	0x1000000000
+# the NPDM declares 80 MB of system resource
+sys_resource	0x5000000
+# the NPDM declares a 39-bit address space: the Switch's 64 GB alias region, reserved without commit
+address_space	39
+
+# ---- Frame rate ----
+# the game sets its own t.MaxFPS to 30; without this row the host raises an Unreal game to 60, which ran the first 3D scene at 50 fps and the chip past 80 C (README.md, Status)
+fps_target	30
+
+# ---- Shader split ----
+# the shaders are inline in the cooked packages (no shader code archives): the engine's global shader cache, the engine's and the game's materials
+shader_groups	GlobalShaderCache=global #Engine/=engine #Gameface/=game
+shader_note	Grand Theft Auto: San Andreas - The Definitive Edition shaders (Unreal Engine 4, update 1.0.8)
