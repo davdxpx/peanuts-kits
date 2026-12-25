@@ -1,0 +1,37 @@
+format = "pnk-tests/1"
+
+[[device_reports]]
+device = "AYN Odin 2"
+gpu = "Adreno 740"
+driver = "Turnip 27.0.0-R2"
+game_version = "1.3.0"
+status = "playable"
+minutes = 11
+tested_on = "2026-12-25"
+log = "https://github.com/tapionallanaire/peanuts-native-davdxpx/releases/download/evidence-kits-crysis-20261225/crysis-3-logs.zip"
+by = "tapionallanaire"
+notes = "A test build of my own with the app changes the README lists; this .pnk itself did not run. Control room and hangar of the first level, docked, 30.0 fps. Nine other levels about a minute each."
+
+[[device_reports]]
+device = "AYN Thor"
+gpu = "Adreno 740"
+driver = "Turnip 27.0.0-R2"
+game_version = "1.3.0"
+status = "playable"
+minutes = 31
+tested_on = "2026-12-24"
+log = "https://github.com/tapionallanaire/peanuts-native-davdxpx/releases/download/evidence-kits-crysis-20261225/crysis-3-logs.zip"
+by = "tapionallanaire"
+notes = "A test build of my own with the app changes the README lists; this .pnk itself did not run. First level, docked, 30 fps."
+
+[[device_reports]]
+device = "Retroid Pocket Flip 2"
+gpu = "Adreno 650"
+driver = "Turnip (TurnipZ v0.5.0)"
+game_version = "1.3.0"
+status = "playable"
+minutes = 17
+tested_on = "2026-12-26"
+log = "https://github.com/tapionallanaire/peanuts-native-davdxpx/releases/download/evidence-kits-crysis-20261225/crysis-3-core-logs.zip"
+by = "tapionallanaire"
+notes = "An app built from the core branch with davdxpx/peanuts-native#277 and this profile; this .pnk itself did not run. First level, Canyon and Swamp, docked, 20 to 30 fps: this GPU does not hold 30."
