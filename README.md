@@ -10,7 +10,7 @@
 
 <!-- badges:start -->
 <p align="center">
-  <img alt="games" src="https://img.shields.io/badge/games-288-1E5B3A">
+  <img alt="games" src="https://img.shields.io/badge/games-292-1E5B3A">
   <img alt="coming next" src="https://img.shields.io/badge/coming_next-0-F2B705">
   <img alt="license" src="https://img.shields.io/badge/license-GPL--3.0--only-blue">
 </p>
@@ -42,7 +42,7 @@ app. In the app, Library › Kits shows each game's kit, its version and what ch
 > This list is for Peanuts Native **0.2.3 or newer**. An older version plays only the games it came with, so it can call a game from this list "not supported".
 
 <!-- games:start -->
-288 games have a kit. Game update is the version of the game the kit is made for, Tested how far it was played on Android ([what the words mean](peanuts-docs/players/supported-games.md)), Kit the kit's own version, Companion whether the game has a companion for the second screen, and Brought by who brought it to Peanuts Native.
+292 games have a kit. Game update is the version of the game the kit is made for, Tested how far it was played on Android ([what the words mean](peanuts-docs/players/supported-games.md)), Kit the kit's own version, Companion whether the game has a companion for the second screen, and Brought by who brought it to Peanuts Native.
 
 | Game | Title ID | Game update | Tested | Kit | Companion | Brought by |
 |---|---|---|---|---|---|---|
@@ -66,7 +66,7 @@ app. In the app, Library › Kits shows each game's kit, its version and what ch
 | Baba Is You | `01002CD00A51C000` | 1.0.12 | Untested | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01002CD00A51C000) | No |  |
 | Balatro | `0100CD801CE5E000` | 1.1.3 | Untested | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100CD801CE5E000) | No |  |
 | BALL x PIT | `010086A022444000` | 1.308, 1.293 | 1.308: Supported, 1.293: Untested | [1.0.3](https://github.com/davdxpx/peanuts-kits/tree/main/kits/010086A022444000) | No | <a href="https://github.com/rossmessing"><img src="https://img.shields.io/badge/rossmessing-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="rossmessing"></a> |
-| Bastion | `010038600B27E000` | 1.0.0 | Untested | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/010038600B27E000) | No |  |
+| Bastion | `010038600B27E000` | 1.0.0 | Supported | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/010038600B27E000) | No |  |
 | Batman: Arkham Asylum | `0100E870163CA000` | 1.0.0 | Verified | [1.0.2](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100E870163CA000) | No | <a href="https://github.com/murizada1"><img src="https://img.shields.io/badge/murizada1-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="murizada1"></a> |
 | Batman: Arkham City | `01003F00163CE000` | 1.0.1 | Verified | [1.0.1](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01003F00163CE000) | No | <a href="https://github.com/murizada1"><img src="https://img.shields.io/badge/murizada1-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="murizada1"></a> |
 | Batman: Arkham Knight | `0100ACD0163D0000` | 1.0.5 | Supported | [1.0.3](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100ACD0163D0000) | No | <a href="https://github.com/tapionallanaire"><img src="https://img.shields.io/badge/tapionallanaire-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="tapionallanaire"></a> |
@@ -198,6 +198,7 @@ app. In the app, Library › Kits shows each game's kit, its version and what ch
 | Need for Speed: Hot Pursuit Remastered | `010029B0118E8000` | 1.0.3 | Verified | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/010029B0118E8000) | No |  |
 | NEO: The World Ends with You | `010043B013C5C000` | 1.03 | Supported | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/010043B013C5C000) | No | <a href="https://github.com/munaibh"><img src="https://img.shields.io/badge/munaibh-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="munaibh"></a> |
 | New Pokémon Snap | `0100F4300BF2C000` | ? | Supported | [1.0.2](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100F4300BF2C000) | No | <a href="https://github.com/ssv0225"><img src="https://img.shields.io/badge/ssv0225-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="ssv0225"></a> |
+| Ni no Kuni II: Revenant Kingdom | `0100BE7013E06000` | 1.10 | Supported | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100BE7013E06000) | No | <a href="https://github.com/murizada1"><img src="https://img.shields.io/badge/murizada1-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="murizada1"></a> |
 | NieR:Automata The End of YoRHa Edition | `010056B015FE8000` | 1.0.3, 1.0.2 | 1.0.3: Untested, 1.0.2: Supported | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/010056B015FE8000) | No | <a href="https://github.com/SolberLight"><img src="https://img.shields.io/badge/SolberLight-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="SolberLight"></a> |
 | NieR:Automata The End of YoRHa Edition (Asian release) | `0100B8E016F76000` | 1.0.3 | Supported | [1.0.6](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100B8E016F76000) | No |  |
 | No More Heroes 3 | `01007C600EB42000` | 1.1.1 | Experimental | [1.0.2](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01007C600EB42000) | No |  |
@@ -242,6 +243,7 @@ app. In the app, Library › Kits shows each game's kit, its version and what ch
 | Portal | `01007BB017812000` | 1.0.3 | Untested | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01007BB017812000) | No |  |
 | Portal 2 | `0100ABD01785C000` | 1.0.3 | Untested | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100ABD01785C000) | No |  |
 | Prince of Persia: The Lost Crown | `0100210019428000` | 1.4.2 | Supported | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100210019428000) | No | <a href="https://github.com/GeigeeTech"><img src="https://img.shields.io/badge/GeigeeTech-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="GeigeeTech"></a> |
+| Princess Peach: Showtime! | `01007A3009184000` | 1.0.0 | Verified | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01007A3009184000) | No | <a href="https://github.com/Filip722"><img src="https://img.shields.io/badge/Filip722-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="Filip722"></a> |
 | Professor Layton and the New World of Steam | `01007E301AA90000` | 1.0.1 | Experimental | [1.0.1](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01007E301AA90000) | No |  |
 | Raging Loop | `010020400E1C2000` | 1.0.0 | Untested | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/010020400E1C2000) | No |  |
 | Red Dead Redemption | `01007820196A6000` | 1.0.7 | Supported | [1.0.1](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01007820196A6000) | No |  |
@@ -253,8 +255,10 @@ app. In the app, Library › Kits shows each game's kit, its version and what ch
 | Romance of the Three Kingdoms XIV with Power Up Kit (KR) | `01006C5012DCE000` | 1.0.8 | Supported | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01006C5012DCE000) | No | <a href="https://github.com/ysw7499"><img src="https://img.shields.io/badge/ysw7499-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="ysw7499"></a> |
 | Sea of Stars | `01008C0016544000` | 1.0.45861, 2.0.59001, 3.0.60151 | 1.0.45861: Untested, 2.0.59001: Untested, 3.0.60151: Supported | [1.1.2](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01008C0016544000) | No | <a href="https://github.com/Alliance-Sky"><img src="https://img.shields.io/badge/Alliance--Sky-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="Alliance-Sky"></a> |
 | SHIN MEGAMI TENSEI V: Vengeance | `010069C01AB82000` | 1.0.3 | Supported | [1.0.2](https://github.com/davdxpx/peanuts-kits/tree/main/kits/010069C01AB82000) | No |  |
+| Sifu | `01007B5017A12000` | 0.1 | Verified | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01007B5017A12000) | No | <a href="https://github.com/NagaseKouichi"><img src="https://img.shields.io/badge/NagaseKouichi-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="NagaseKouichi"></a> |
 | SIGNALIS | `0100307018934000` | 1.4 | Supported | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100307018934000) | No | <a href="https://github.com/marcinsz89"><img src="https://img.shields.io/badge/marcinsz89-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="marcinsz89"></a> |
 | Silver Pines | `0100D5B026844000` | 1.0.0 | Untested | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100D5B026844000) | No |  |
+| Slots & Daggers | `0100A23026CF6000` | 1.0.2 | Supported | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100A23026CF6000) | No | <a href="https://github.com/rossmessing"><img src="https://img.shields.io/badge/rossmessing-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="rossmessing"></a> |
 | SONIC X SHADOW GENERATIONS | `01005EA01C0FC000` | 1.1.0 | Supported | [1.0.1](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01005EA01C0FC000) | No |  |
 | SONIC X SHADOW GENERATIONS - Sonic Generations | `01005EA01C0FC001` | 1.1.0 | Experimental | [1.0.1](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01005EA01C0FC001) | No |  |
 | Spiritfarer | `0100BD400DC52000` | 1.14 | Verified | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100BD400DC52000) | No | <a href="https://github.com/murizada1"><img src="https://img.shields.io/badge/murizada1-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="murizada1"></a> |
@@ -280,7 +284,7 @@ app. In the app, Library › Kits shows each game's kit, its version and what ch
 | Super Mario 3D World + Bowser's Fury | `010028600EBDA000` | 1.2.2 | Supported | [1.0.3](https://github.com/davdxpx/peanuts-kits/tree/main/kits/010028600EBDA000) | No | <a href="https://github.com/intermission88"><img src="https://img.shields.io/badge/intermission88-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="intermission88"></a> |
 | Super Mario Bros. Wonder | `010015100B514000` | 1.0.0, 1.0.1, 1.2.0, 1.2.1 | 1.0.0: Untested, 1.0.1: Untested, 1.2.0: Untested, 1.2.1: Supported | [2.2.2](https://github.com/davdxpx/peanuts-kits/tree/main/kits/010015100B514000) | Yes |  |
 | Super Mario Galaxy | `010099C022B96000` | 1.3.1 | Untested | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/010099C022B96000) | No |  |
-| Super Mario Galaxy 2 | `0100FD8022DAA000` | 1.4.0 | Untested | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100FD8022DAA000) | No |  |
+| Super Mario Galaxy 2 | `0100FD8022DAA000` | 1.4.0 | Broken | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100FD8022DAA000) | No |  |
 | Super Mario Odyssey | `0100000000010000` | 1.3.0, 1.4.1 | 1.3.0: Untested, 1.4.1: Supported | [1.2.2](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100000000010000) | Yes |  |
 | Super Mario Party Jamboree | `0100965017338000` | 2.3.0 | Supported | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100965017338000) | No | <a href="https://github.com/SennNova"><img src="https://img.shields.io/badge/SennNova-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="SennNova"></a> |
 | Super Mario RPG | `0100BC0018138000` | 1.0.1 | Supported | [1.0.2](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100BC0018138000) | No | <a href="https://github.com/intermission88"><img src="https://img.shields.io/badge/intermission88-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="intermission88"></a> |
