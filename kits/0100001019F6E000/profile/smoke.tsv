@@ -1,0 +1,14 @@
+# Android: a new save through the title, the End-User License Agreement (CONFIRM has the focus, so A accepts it), World Tour > United States > Florida >
+# New Horizons (Saint Augustine) and the car select into the first race. The EULA and New Horizons menu steps come from the earlier R3 run; they were not seen in this round's screenshots.
+# The menus take A only: A is pressed every 150 frames from frame 1500 to 6750, then held from frame 7200 to past the end of the run,
+# with a short A+Y every 600 frames. Y cleared the nitro tutorial pause on earlier runs; the A+Y steps also fire nitro during the race (the nitro count drops to 0).
+# Calibrated on the device on 2026-12-10 (Retroid Pocket Nova, Turnip 27.0.0-R2, 2 runs, device_smoke PASS) with a build that counted
+# each presented frame twice for the keys; the halved steps below press at the same moments (same device and driver, 2026-12-23: device_smoke PASS). The race starts at about 68-70 s, the car drives
+# from the hold at 120 s, [nvn] frame 9,435-9,540 at 170 s; the window is in the first lap.
+# Frame steps halved by peanuts/scripts/smoke_halve.py: written on a phone against the doubled frame count before GitHub issue #2462 was fixed.
+android_save	new
+android_keys	f1500:A*36/150,f7200:A~f594*11/600,f7794:A+Y~f6*11/600
+android_secs	200
+android_reach	7500@170
+android_window	150	30
+android_shots	150,180
