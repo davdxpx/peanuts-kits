@@ -65,6 +65,13 @@ the route asks for frame 4200 by 108 s).
 - The archive: `rom:/42` is Camelot's CRA container in its 2021 layout, whose file table and
   scramble live in that NRO (`packer/cra.py` `Index2021`). The shader split reads it through
   `DM_NRO_DIR` (or `nro_collect.py`'s collection at pack time).
+- Prewarm seed: `seeds/vk_prewarm.bin` holds 1,780 graphics pipeline keys (key size 992, layout
+  `3710792d`) from the Retroid Pocket 6 Turnip 27.0.0-R2 sessions (Select a Mii and Bonny Greens,
+  Speed Golf New Donk City, the second course and Battle Golf). It includes the Mii
+  texture-compressor pipeline (`2162edb6e2e6974d` / `0a2f479fdfa09eaa`). The keys are Turnip's
+  form (dynamic vertex input): Qualcomm's own driver skips them. The app does not read a seed
+  from an installed kit yet (it takes `DM_PROFILE_SEED` from the APK or an older build kit), so
+  this seed has not been run on a device.
 
 ## Open
 
