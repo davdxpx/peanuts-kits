@@ -42,3 +42,26 @@ game_version = "1.0.5"
 status = "menus"
 tested_on = "2026-12-08"
 notes = "From README.md: Opening scene only, used to check the road tile shaders. (GPU by the device.)"
+
+[[device_reports]]
+device = "AYN Odin 2"
+gpu = "Adreno 740"
+driver = "Turnip 27.0.0-R2"
+game_version = "1.0.5"
+status = "playable"
+minutes = 7
+tested_on = "2026-12-08"
+log = "https://github.com/tapionallanaire/peanuts-native-davdxpx/releases/download/evidence-pr2212-20261208/run1-0100ACD0163D0000-20261208-133031.log"
+by = "tapionallanaire"
+notes = "The app had this profile built in; this .pnk itself did not run. 60 limit: 55.4 fps median in the diner, 51.2 in a Batmobile race."
+
+[[device_reports]]
+device = "Samsung Galaxy Z Fold 8"
+gpu = "Adreno 840"
+driver = "Turnip Gen8 V39"
+game_version = "1.0.5"
+status = "playable"
+minutes = 20
+tested_on = "2026-12-08"
+by = "tapionallanaire"
+notes = "The app had this profile built in; this .pnk itself did not run. 60 limit: 55 to 60 fps for 2 minutes, then 29 to 50 once the phone was hot."
