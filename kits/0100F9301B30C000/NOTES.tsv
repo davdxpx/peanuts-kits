@@ -1,0 +1,5 @@
+# kit notes	format 1
+known	Needs a newer version of the app than 0.2.3: older ones close the game as it starts.
+known	Played on one Android phone (Turnip) for about 12 minutes only.
+version	1.0.0	2026-12-23	0.2.3
+new	Builds version 1.0.5.	Gh107
