@@ -1,0 +1,35 @@
+format = "pnk/1"
+id = "peanuts/01009d60076f6000"
+title_id = "01009D60076F6000"
+name = "Enter the Gungeon"
+version = "1.0.0"
+released = "2026-12-25"
+authors = ["broxlighters"]
+license = "GPL-3.0-only"
+source = "https://github.com/davdxpx/peanuts-kits/tree/main/kits/01009D60076F6000"
+
+[abi]
+core_api = 2
+min_app = "0.2.3"
+profile_schema = 8
+shader_chain = 2
+
+[game]
+program_id = "01009D60076F6000"
+engine = "unity"
+romfs_marker = "Data/StreamingAssets/Audio/GeneratedSoundBanks/Switch/SFX.bnk"
+
+[builds."2.1.93"]
+main = "69b592d46012e54982277568bcd980c8"
+sdk = "d95547528dcd684e2813ec83d338a472"
+status = "untested"
+shaders = "base"
+
+[capabilities]
+runtime_tuning = true
+typed_patches = false
+raw_code_cuts = false
+content_recipes = false
+native_screen_fill = false
+custom_readers = false
+anchors = false
