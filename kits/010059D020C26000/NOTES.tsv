@@ -1,0 +1,4 @@
+# kit notes	format 1
+known	The app needs SDK and SDL environment seeding and the guest Vulkan VI transform fix; the kit has not been tested on a device.
+version	1.0.0	2026-12-22	0.2.3
+new	Configure update 1.0.2 to use guest Vulkan and the FNA3D Vulkan backend.	aldotms89	
