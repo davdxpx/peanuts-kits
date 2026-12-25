@@ -1,0 +1,4 @@
+# kit notes	format 1
+known	At 1080p, large scenes outside in Rapture can fall to about 45 fps.
+version	1.0.0	2026-12-22	0.2.3
+new	Builds version 1.0.2, with an experimental 60 fps cap. Game owned keeps the game's own 30 fps.	murizada1
