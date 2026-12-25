@@ -1,0 +1,6 @@
+# kit notes	format 1
+known	Work in progress: character creation, the hub and the first battles play on one phone (Adreno 840, Turnip); nothing later was played.
+known	Needs an app version that reads EMZ files: with app 0.2.3 the build stops, because half of the shaders are not found.
+known	Needs an app version that accepts friends presence: with app 0.2.3 the game stops itself soon after it starts.
+version	1.0.0	2026-12-23	0.2.3
+new	First profile for version 1.27.00.	Gh107

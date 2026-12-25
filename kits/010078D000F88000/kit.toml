@@ -1,0 +1,35 @@
+format = "pnk/1"
+id = "peanuts/010078d000f88000"
+title_id = "010078D000F88000"
+name = "DRAGON BALL XENOVERSE 2"
+version = "1.0.0"
+released = "2026-12-23"
+authors = ["Gh107"]
+license = "GPL-3.0-only"
+source = "https://github.com/davdxpx/peanuts-kits/tree/main/kits/010078D000F88000"
+
+[abi]
+core_api = 2
+min_app = "0.2.3"
+profile_schema = 8
+shader_chain = 2
+
+[game]
+program_id = "010078D000F88000"
+engine = "custom"
+romfs_marker = "data2.cpk"
+
+[builds."1.27.00"]
+main = "0aacee913887baa0ae9996e5e504f9c5"
+sdk = "d9add76fc264863d85fbbd1d70076c76"
+status = "untested"
+shaders = "base"
+
+[capabilities]
+runtime_tuning = true
+typed_patches = false
+raw_code_cuts = false
+content_recipes = false
+native_screen_fill = false
+custom_readers = false
+anchors = false
