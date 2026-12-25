@@ -1,0 +1,43 @@
+# Crysis 2 Remastered 1.3.0, Nintendo SDK 10.8.0. CryEngine with NVN graphics and FMOD.
+
+# ---- Identity ----
+title_id	0100582010AE0000
+program_id	0100582010AE0000
+
+# ---- App ----
+name	Crysis 2 Remastered
+
+# ---- Versions ----
+build	v196608	1.3.0	main=b3967105033acc08a1860971b3a914b2	sdk=2f08862a30911f87a13b11f7dd0f509d
+package	v196608
+shader_versions	v196608
+
+# ---- Files ----
+# every module main imports from; hydra5-nx64.nro (the online service) is loaded at run time
+modules	main sdk
+romfs_marker	gamecrysis2/gamedata.pak
+zip_store	.cry:.pak
+
+# ---- Memory ----
+mem_reserve	0x140000000
+mem_alias	0x78000000
+mem_stack	0x10000000
+app_pool	0xCD500000
+mem_used	0x5800000
+# the NPDM declares 16 MB of system resource
+sys_resource	0x1000000
+
+# ---- Rendering ----
+baseline	3
+# The game asks for a new picture every refresh and holds 30 fps with a timer of its own, so some frames stayed up one refresh too long or too short; the limit puts every frame on two refreshes.
+fps_limit	30
+
+# ---- Options ----
+# both are corrections, on for every phone (README.md, "What the app has to bring")
+option	DM_VK_UB_ROUND	Black picture fix	Gives the colour pass all of the constant bytes its shader reads. Without it the 3D picture turns black for a frame or more.	restart
+option	DM_VK_DRAW_TEXTURE	Sky and sun rays fix	Draws the sun rays. Without it the sky can be washed out and pink.	restart
+recommend	any	option.DM_VK_UB_ROUND=on option.DM_VK_DRAW_TEXTURE=on
+
+# ---- Shader split ----
+shader_groups	/gamecrysis2/=gamecrysis2 /engine/=engine /patch/=patch
+shader_note	NVN shaders from CryEngine CPCK v10 caches and main
