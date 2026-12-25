@@ -10,7 +10,7 @@
 
 <!-- badges:start -->
 <p align="center">
-  <img alt="games" src="https://img.shields.io/badge/games-287-1E5B3A">
+  <img alt="games" src="https://img.shields.io/badge/games-288-1E5B3A">
   <img alt="coming next" src="https://img.shields.io/badge/coming_next-0-F2B705">
   <img alt="license" src="https://img.shields.io/badge/license-GPL--3.0--only-blue">
 </p>
@@ -42,7 +42,7 @@ app. In the app, Library › Kits shows each game's kit, its version and what ch
 > This list is for Peanuts Native **0.2.3 or newer**. An older version plays only the games it came with, so it can call a game from this list "not supported".
 
 <!-- games:start -->
-287 games have a kit. Game update is the version of the game the kit is made for, Tested how far it was played on Android ([what the words mean](peanuts-docs/players/supported-games.md)), Kit the kit's own version, Companion whether the game has a companion for the second screen, and Brought by who brought it to Peanuts Native.
+288 games have a kit. Game update is the version of the game the kit is made for, Tested how far it was played on Android ([what the words mean](peanuts-docs/players/supported-games.md)), Kit the kit's own version, Companion whether the game has a companion for the second screen, and Brought by who brought it to Peanuts Native.
 
 | Game | Title ID | Game update | Tested | Kit | Companion | Brought by |
 |---|---|---|---|---|---|---|
@@ -253,6 +253,7 @@ app. In the app, Library › Kits shows each game's kit, its version and what ch
 | Romance of the Three Kingdoms XIV with Power Up Kit (KR) | `01006C5012DCE000` | 1.0.8 | Supported | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01006C5012DCE000) | No | <a href="https://github.com/ysw7499"><img src="https://img.shields.io/badge/ysw7499-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="ysw7499"></a> |
 | Sea of Stars | `01008C0016544000` | 1.0.45861, 2.0.59001, 3.0.60151 | 1.0.45861: Untested, 2.0.59001: Untested, 3.0.60151: Supported | [1.1.2](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01008C0016544000) | No | <a href="https://github.com/Alliance-Sky"><img src="https://img.shields.io/badge/Alliance--Sky-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="Alliance-Sky"></a> |
 | SHIN MEGAMI TENSEI V: Vengeance | `010069C01AB82000` | 1.0.3 | Supported | [1.0.2](https://github.com/davdxpx/peanuts-kits/tree/main/kits/010069C01AB82000) | No |  |
+| SIGNALIS | `0100307018934000` | 1.4 | Supported | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100307018934000) | No | <a href="https://github.com/marcinsz89"><img src="https://img.shields.io/badge/marcinsz89-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="marcinsz89"></a> |
 | Silver Pines | `0100D5B026844000` | 1.0.0 | Untested | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100D5B026844000) | No |  |
 | SONIC X SHADOW GENERATIONS | `01005EA01C0FC000` | 1.1.0 | Supported | [1.0.1](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01005EA01C0FC000) | No |  |
 | SONIC X SHADOW GENERATIONS - Sonic Generations | `01005EA01C0FC001` | 1.1.0 | Experimental | [1.0.1](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01005EA01C0FC001) | No |  |

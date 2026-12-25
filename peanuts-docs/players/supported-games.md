@@ -2,7 +2,7 @@
 
 <!-- Written by scripts/catalog.py from catalog/games.tsv and the kits. Edit catalog/games.tsv or a kit, not this page. -->
 
-peanuts-kits releases a build kit for 287 games. Game update shows the versions a kit builds; Tested how far the game was played on Android; Kit is the kit's version (the app shows it under Library › Kits); Companion whether the game is in the Eden Duo Companions catalog; Brought by the community members who brought the game to Peanuts Native.
+peanuts-kits releases a build kit for 288 games. Game update shows the versions a kit builds; Tested how far the game was played on Android; Kit is the kit's version (the app shows it under Library › Kits); Companion whether the game is in the Eden Duo Companions catalog; Brought by the community members who brought the game to Peanuts Native.
 
 - **Verified**: built from this very kit and played for at least 10 minutes on Android, with a log anyone can read.
 - **Supported**: played on Android, but for a shorter time or not from this very kit.
@@ -221,6 +221,7 @@ This is the best of all GPUs. The app shows it for yours. [Tell us how a game ru
 | Romance of the Three Kingdoms XIV with Power Up Kit (KR) | `01006C5012DCE000` | 1.0.8 | Supported | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01006C5012DCE000) | No | <a href="https://github.com/ysw7499"><img src="https://img.shields.io/badge/ysw7499-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="ysw7499"></a> |
 | Sea of Stars | `01008C0016544000` | 1.0.45861, 2.0.59001, 3.0.60151 | 1.0.45861: Untested, 2.0.59001: Untested, 3.0.60151: Supported | [1.1.2](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01008C0016544000) | No | <a href="https://github.com/Alliance-Sky"><img src="https://img.shields.io/badge/Alliance--Sky-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="Alliance-Sky"></a> |
 | SHIN MEGAMI TENSEI V: Vengeance | `010069C01AB82000` | 1.0.3 | Supported | [1.0.2](https://github.com/davdxpx/peanuts-kits/tree/main/kits/010069C01AB82000) | No |  |
+| SIGNALIS | `0100307018934000` | 1.4 | Supported | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100307018934000) | No | <a href="https://github.com/marcinsz89"><img src="https://img.shields.io/badge/marcinsz89-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="marcinsz89"></a> |
 | Silver Pines | `0100D5B026844000` | 1.0.0 | Untested | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100D5B026844000) | No |  |
 | SONIC X SHADOW GENERATIONS | `01005EA01C0FC000` | 1.1.0 | Supported | [1.0.1](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01005EA01C0FC000) | No |  |
 | SONIC X SHADOW GENERATIONS - Sonic Generations | `01005EA01C0FC001` | 1.1.0 | Experimental | [1.0.1](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01005EA01C0FC001) | No |  |
