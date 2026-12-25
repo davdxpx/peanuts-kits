@@ -15,11 +15,18 @@ No released Peanuts Native runs this game. It needs these changes first. `kit.to
 
 Plays on a Retroid Pocket G2 in a local test build with the three, with sound, at the game's own 30 fps (present interval 2; the menus run at 60): a new game, the opening films and Motorville. Loading and saving work.
 
-This kit was not built from its `.pnk` yet.
+It also plays built from this kit's `.pnk`, in a local test build that does not know the game.
 
 ## Tested on
 
-**Retroid Pocket G2** (SG6275P, Adreno 735, 8 GB RAM, Android 15), **Turnip 27.0.0-R2**, handheld mode (720p), update 1.0.2 (`PN_BUILD_ID C32B29CB…`). A local test build of igawa6/peanuts-native#3271 at `070d19f56` with the changes above and this profile built in.
+**This kit's `.pnk`**, 2026-12-25, on the same phone and driver as below, no mod: a local test build with the three changes and without this profile. The phone prepared the game itself.
+
+- A save loaded from the game's own list, then 11.4 minutes to frame 21,834. 10.7 of them were at the game's 30 fps: mean 30.0, slowest five seconds 30.0. 4 of 21,759 counted frames dropped. Memory peak 1,207 MiB. No crash. The game was not saved in this run.
+- In a start before it, a new game went as far as the opening film.
+- The same two `[RED]` lines as below.
+- Preparing the three modules took 7 min 18 s, and 1 min 44 s with a faster instruction decoder that is not in #3271.
+
+**The profile built in, not this kit. Retroid Pocket G2** (SG6275P, Adreno 735, 8 GB RAM, Android 15), **Turnip 27.0.0-R2**, handheld mode (720p), update 1.0.2 (`PN_BUILD_ID C32B29CB…`). A local test build of igawa6/peanuts-native#3271 at `070d19f56` with the changes above and this profile built in.
 
 2026-12-23, from a new game to Motorville, 20.9 minutes to frame 44,818, no mod:
 
@@ -43,5 +50,5 @@ Preparing on the phone took 7 min 43 s for the three modules, 6 s for the split 
 
 ## Open
 
-- A run built from the `.pnk`, a smoke route, the pipeline keys from a fresh cache.
+- A smoke route, the pipeline keys from a fresh cache.
 - Past Motorville at 30 fps, docked mode, Qualcomm's driver, other phones.
