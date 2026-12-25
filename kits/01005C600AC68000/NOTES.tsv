@@ -1,0 +1,6 @@
+# kit notes	format 1
+known	Needs an app that can read this game's shader format. No release has that yet: with an older app the game cannot be prepared.
+known	With the 12 add-ons, the game rarely stops on the first Now Loading screen (seen once in 20 starts). Stop it and start it again.
+known	Tested on one device (Adreno 740), up to the start of chapter 2.
+version	1.0.0	2026-12-23	0.2.3
+new	Builds the base game (1.0.0), with or without the 12 add-ons; plays at the game's own 30 fps.	buinghia98
