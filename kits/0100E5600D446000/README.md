@@ -21,7 +21,7 @@ It also plays built from this kit's `.pnk`, in a local test build that does not 
 
 **This kit's `.pnk`**, 2026-12-25, on the same phone and driver as below, no mod: a local test build with the three changes and without this profile. The phone prepared the game itself.
 
-- A save loaded from the game's own list, then 11.4 minutes to frame 21,834. 10.7 of them were at the game's 30 fps: mean 30.0, slowest five seconds 30.0. 4 of 21,759 counted frames dropped. Memory peak 1,207 MiB. No crash. The game was not saved in this run.
+- A save loaded from the game's own list, in the Rolling Hills (the open world map, past Motorville), then 11.4 minutes to frame 21,834. 10.7 of them were at the game's 30 fps: mean 30.0, slowest five seconds 30.0. 4 of 21,759 counted frames dropped. Memory peak 1,207 MiB. No crash. The game was not saved in this run.
 - In a start before it, a new game went as far as the opening film.
 - The same two `[RED]` lines as below.
 - Preparing the three modules took 7 min 18 s, and 1 min 44 s with a faster instruction decoder that is not in #3271.
@@ -51,4 +51,4 @@ Preparing on the phone took 7 min 43 s for the three modules, 6 s for the split 
 ## Open
 
 - A smoke route, the pipeline keys from a fresh cache.
-- Past Motorville at 30 fps, docked mode, Qualcomm's driver, other phones.
+- Later parts of the game at 30 fps, docked mode, Qualcomm's driver, other phones.
