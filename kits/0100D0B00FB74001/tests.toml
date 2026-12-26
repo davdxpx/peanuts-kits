@@ -1,0 +1,33 @@
+format = "pnk-tests/1"
+
+[[device_reports]]
+device = "AYN Thor"
+gpu = "Adreno 740"
+driver = "Turnip 26.3.0-devel (PurpleVK T30)"
+game_version = "1.0.3"
+status = "playable"
+tested_on = "2026-12-19"
+log = "https://github.com/user-attachments/files/36579897/xcom2-evidence-logs-and-keys.zip"
+by = "Mortiszy"
+notes = "Played from the profile this kit was made from, not from the kit. 10 minutes in all: the title, most of the tutorial mission, a later mission's save. 29.8 fps at the 30 cap, no crash."
+
+[[device_reports]]
+device = "AYN Thor"
+gpu = "Adreno 740"
+driver = "Qualcomm 676.53"
+game_version = "1.0.3"
+status = "playable"
+tested_on = "2026-12-19"
+log = "https://github.com/user-attachments/files/36579897/xcom2-evidence-logs-and-keys.zip"
+by = "Mortiszy"
+notes = "Played from the profile this kit was made from, not from the kit. 2 minutes in all: the title and a later mission's save. 29.8 fps at the 30 cap, no crash."
+
+[[device_reports]]
+device = "AYN Thor"
+gpu = "Adreno 740"
+driver = "Turnip 26.3.0-devel (PurpleVK T30)"
+game_version = "1.0.3"
+status = "playable"
+tested_on = "2026-12-23"
+by = "Mortiszy"
+notes = "Played from the profile this kit was made from, in a test build that also held other open pull requests. A session of 76 minutes: 29.6 fps on average at the 30 cap, 1% low 23 fps, SoC peak 84 C, no crash."
