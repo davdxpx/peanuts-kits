@@ -1,0 +1,36 @@
+format = "pnk/1"
+id = "peanuts/0100cd3010ae2000"
+title_id = "0100CD3010AE2000"
+name = "Crysis 3 Remastered"
+version = "1.0.0"
+released = "2026-12-25"
+authors = ["tapionallanaire"]
+license = "GPL-3.0-only"
+source = "https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100CD3010AE2000"
+
+[abi]
+core_api = 2
+min_app = "0.2.3"
+profile_schema = 8
+shader_chain = 2
+engine_baseline = 3
+
+[game]
+program_id = "0100CD3010AE2000"
+engine = "custom"
+romfs_marker = "c3/gamedata.pak"
+
+[builds."1.3.0"]
+main = "53ea0196a4aeb260900e812de7fb0121"
+sdk = "2f08862a30911f87a13b11f7dd0f509d"
+status = "experimental"
+shaders = "base"
+
+[capabilities]
+runtime_tuning = true
+typed_patches = false
+raw_code_cuts = false
+content_recipes = false
+native_screen_fill = false
+custom_readers = false
+anchors = false
