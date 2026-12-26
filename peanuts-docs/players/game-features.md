@@ -97,7 +97,7 @@ Machine-readable version: [catalog/game-features.tsv](../../catalog/game-feature
 | Crash Bandicoot N. Sane Trilogy | `0100D1B006744000` | Released | 0.2.3 | - | - | Supported | - | recommend, fps, shaders, prewarm | Adreno 730 (turnip), Adreno 740 (turnip) |
 | Crash Team Racing Nitro-Fueled | `0100F9F00C696000` | Released | 0.2.3 | - | - | Supported | - | fps, aspect, shaders | Adreno 740 (turnip) |
 | Cricket 24 | `010026501B4C6000` | Coming | 0.2.3 | - | - | 1.0.0: Supported, 1.2.0: Untested | - | fps, shaders | Adreno 740 (turnip) |
-| CRISIS CORE –FINAL FANTASY VII– REUNION | `01004BC0166CC000` | Released | 0.2.3 | - | - | Supported | - | options, shaders | Adreno 740 (turnip), Adreno 740 (qualcomm), Adreno 840 (turnip) |
+| CRISIS CORE -FINAL FANTASY VII- REUNION | `01004BC0166CC000` | Released | 0.2.3 | - | - | Supported | - | options, shaders | Adreno 740 (turnip), Adreno 740 (qualcomm), Adreno 840 (turnip) |
 | Cruis'n Blast | `0100B41013C82000` | Coming | 0.2.3 | - | - | Supported | - | recommend, shaders | Adreno 740 (turnip) |
 | Cult of the Lamb | `01002E7016C46000` | Released | 0.2.3 | - | 2 | Supported | - | shaders | Adreno 740 (turnip), Adreno 740 (qualcomm) |
 | Cuphead | `0100A5C00D162000` | Released | 0.2.3 | - | - | Verified | - | shaders | Adreno 740 (turnip), Adreno 740 (qualcomm) |
@@ -135,7 +135,7 @@ Machine-readable version: [catalog/game-features.tsv](../../catalog/game-feature
 | Dragon Quest Monsters: The Dark Prince | `0100A77018EA0000` | Coming | 0.2.3 | - | - | Supported | - | shaders | Adreno 740 (turnip), Adreno 740 (qualcomm) |
 | DRAGON QUEST MONSTERS: The Withered World | `01000F1021FB0000` | Coming | 0.2.3 | - | - | Supported | - | fps, shaders | Adreno 740 (turnip) |
 | DRAGON QUEST VII Reimagined | `0100A9D01C446000` | Released | 0.2.3 | - | - | 1.0.0: Untested, 1.1.0: Untested, 1.2.0: Supported | - | fps, shaders | Adreno 750 (turnip), Adreno 840 (turnip) |
-| DRAGON QUEST XI S: Echoes of an Elusive Age – Definitive Edition | `01006C300E9F0000` | Released | 0.2.3 | - | - | 1.0.3: Untested, 1.0.4: Supported | - | fps, shaders | Adreno 740 (turnip) |
+| DRAGON QUEST XI S: Echoes of an Elusive Age - Definitive Edition | `01006C300E9F0000` | Released | 0.2.3 | - | - | 1.0.3: Untested, 1.0.4: Supported | - | fps, shaders | Adreno 740 (turnip) |
 | Dragon's Dogma: Dark Arisen | `010032C00AC58000` | Coming | 0.2.3 | - | - | Untested | - | fps, shaders | - |
 | Dreadout | `01000B202041A000` | Released | 0.2.3 | - | 3 | Verified | - | shaders | Adreno 740 (qualcomm), Adreno 740 (turnip) |
 | Dreadout 2 | `010032B01C6F2000` | Released | 0.2.3 | - | - | Supported | - | shaders | Adreno 740 (turnip), Adreno 740 (qualcomm) |
@@ -393,7 +393,7 @@ Machine-readable version: [catalog/game-features.tsv](../../catalog/game-feature
 | The Walking Dead: The Complete First Season | `010029200B6AA000` | Released | 0.2.3 | - | - | Supported | - | shaders | Adreno 750 (turnip), Adreno 750 (qualcomm) |
 | The War of Genesis: Remnants of Gray | `0100276019E96000` | Coming | 0.2.3 | - | - | 1.0.0: Untested, 1.1.0: Supported | - | shaders | Adreno 750 (turnip) |
 | The Witcher 3: Wild Hunt | `0100E67012924000` | Coming | 0.2.3 | - | - | Experimental | - | fps, shaders | Adreno 740 (turnip) |
-| The Witcher 3: Wild Hunt — Complete Edition | `01003D100E9C6000` | Released | 0.2.3 | - | - | Supported | - | fps, shaders, prewarm | Adreno 740 (turnip), Adreno 740 (qualcomm), Adreno 829 (turnip) |
+| The Witcher 3: Wild Hunt - Complete Edition | `01003D100E9C6000` | Released | 0.2.3 | - | - | Supported | - | fps, shaders, prewarm | Adreno 740 (turnip), Adreno 740 (qualcomm), Adreno 829 (turnip) |
 | Tiebreak: Official Game of the ATP and WTA | `010008301AA96000` | Released | 0.2.3 | - | - | Supported | - | fps, shaders | Adreno 740 (turnip) |
 | Tomb Raider: Definitive Edition | `0100092021C80000` | Coming | 0.2.3 | - | - | Supported | qcom-push-desc | shaders | Adreno 750 (turnip), Adreno 750 (qualcomm) |
 | Tomodachi Life: Living the Dream | `010051F0207B2000` | Released | 0.2.3 | - | - | Supported | - | aspect, shaders | Adreno 740 (turnip), Adreno 740 (qualcomm), Adreno 710 (turnip) |

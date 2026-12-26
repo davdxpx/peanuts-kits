@@ -220,9 +220,11 @@ def kit_profile_summary(title_id, root=ROOT):
                 gpus.append(label)
 
     released_ids = {r['title_id'] for r in rows(root)}
+    raw_name = k.get('name', title_id).replace('\t', ' ').replace('\n', ' ')
+    clean_name = raw_name.replace('\u2014', '-').replace('\u2013', '-').replace('\u00b7', ' ')
     return {
         'title_id': title_id,
-        'name': k.get('name', title_id).replace('\t', ' ').replace('\n', ' '),
+        'name': clean_name,
         'released': 'yes' if title_id in released_ids else 'no',
         'min_app': abi.get('min_app', ''),
         'needs': ','.join(abi.get('needs', [])),

@@ -88,7 +88,7 @@ title_id	name	released	min_app	needs	engine	engine_baseline	tested	requirements	
 01003AF0200B0000	Rune Factory: Guardians of Azuma	no	0.2.3		ue5	2	Untested		recommend,fps,local-play,shaders	
 01003B0012DC2000	Shin Megami Tensei III Nocturne HD Remaster	no	0.2.3		unity		Supported		shaders	Adreno 740 (turnip)
 01003B7023A12000	Atelier Ryza: Ever Darkness & the Secret Hideout DX (Asia)	yes	0.2.3		custom	1	Experimental		shaders	Adreno 750 (turnip)
-01003D100E9C6000	The Witcher 3: Wild Hunt — Complete Edition	yes	0.2.3		custom		Supported		fps,shaders,prewarm	Adreno 740 (turnip), Adreno 740 (qualcomm), Adreno 829 (turnip)
+01003D100E9C6000	The Witcher 3: Wild Hunt - Complete Edition	yes	0.2.3		custom		Supported		fps,shaders,prewarm	Adreno 740 (turnip), Adreno 740 (qualcomm), Adreno 829 (turnip)
 01003D200BAA2000	Pokémon Mystery Dungeon: Rescue Team DX	yes	0.2.3		unity		Supported	patches	shaders	Adreno 740 (qualcomm), Adreno 740 (turnip)
 01003DC0144B6000	Outer Wilds	yes	0.2.3		unity		Supported		recommend,fps,shaders	Adreno 735 (turnip), Adreno 735 (qualcomm), Adreno 830 (turnip), Adreno 830 (qualcomm)
 01003E601E324000	DRAGON QUEST III HD-2D Remake	yes	0.2.3		ue4		Supported		fps,aspect,shaders	Adreno 740 (turnip)
@@ -109,7 +109,7 @@ title_id	name	released	min_app	needs	engine	engine_baseline	tested	requirements	
 01004AD014BF0000	Sonic Frontiers	no	0.2.3		custom		Supported		shaders	Adreno 740 (turnip), Adreno 740 (qualcomm)
 01004B10157F2000	Persona 5 Royal (Asia)	yes	0.2.3		custom	1	Experimental		fps,aspect,shaders	Adreno 750 (turnip), Adreno 829 (qualcomm), Adreno 829 (turnip)
 01004BA017CD6000	Biomutant	no	0.2.3		ue4		Untested		shaders	
-01004BC0166CC000	CRISIS CORE –FINAL FANTASY VII– REUNION	yes	0.2.3		ue4		Supported		options,shaders	Adreno 740 (turnip), Adreno 740 (qualcomm), Adreno 840 (turnip)
+01004BC0166CC000	CRISIS CORE -FINAL FANTASY VII- REUNION	yes	0.2.3		ue4		Supported		options,shaders	Adreno 740 (turnip), Adreno 740 (qualcomm), Adreno 840 (turnip)
 01004BD017080000	Suikoden I&II HD Remaster	yes	0.2.3		unity		Experimental		shaders	Adreno 740 (turnip), Adreno 740 (qualcomm)
 01004D300C5AE000	Kirby and the Forgotten Land	yes	0.2.3		custom		Supported		fps,aspect,shaders	Adreno 740 (turnip)
 010050F00BC1A000	Resident Evil	no	0.2.3		custom		Supported		shaders	Adreno 740 (turnip)
@@ -160,7 +160,7 @@ title_id	name	released	min_app	needs	engine	engine_baseline	tested	requirements	
 01006B601380E000	Kirby's Return to Dream Land Deluxe	yes	0.2.3		custom		Supported	firmware-fonts	aspect,shaders	Adreno 740 (turnip), Adreno 740 (qualcomm)
 01006BB00C6F0000	The Legend of Zelda: Link's Awakening	yes	0.2.3		custom		Supported	patches,extra-py	fps,aspect,shaders,prewarm	Adreno 740, Adreno 740 (turnip)
 01006C100EC08000	Minecraft Dungeons	no	0.2.3		ue4	3	Verified		fps,shaders	Adreno 740 (turnip), Adreno 740 (qualcomm)
-01006C300E9F0000	DRAGON QUEST XI S: Echoes of an Elusive Age – Definitive Edition	yes	0.2.3		ue4		1.0.3: Untested, 1.0.4: Supported		fps,shaders	Adreno 740 (turnip)
+01006C300E9F0000	DRAGON QUEST XI S: Echoes of an Elusive Age - Definitive Edition	yes	0.2.3		ue4		1.0.3: Untested, 1.0.4: Supported		fps,shaders	Adreno 740 (turnip)
 01006C5012DCE000	Romance of the Three Kingdoms XIV with Power Up Kit (KR)	yes	0.2.3		custom	3	Supported		shaders	Adreno 840 (turnip)
 01006C5015E84000	Disco Elysium - The Final Cut	yes	0.2.3		custom		Experimental		fps,shaders	Adreno 830 (turnip), Adreno 830 (qualcomm)
 01006C7021024000	MotoGP 25	yes	0.2.3		ue4		Supported		shaders	Adreno 740 (turnip)
