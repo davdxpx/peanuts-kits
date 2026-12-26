@@ -37,6 +37,16 @@ On the release list from 0.1.10 (`release/release-titles.txt`, so in the default
 
 - The system-driver geometry pipeline failure remains open; no shared host or shader-chain code was changed.
 
+### Celestial Brush in handheld mode
+
+If a continuous stroke breaks into separate marks, enable **Touchscreen brush sampling** and restart the game in handheld mode. A signed kit can offer the switch. It requires an app build with [independent touch sampling](https://github.com/igawa6/peanuts-native/pull/1837). On that build the host samples touch about every 4 ms independently of the game. The recommendation targets the tested Adreno 740 and Turnip T30 driver version. Players can turn it off.
+
+At Inner Hana Valley on an AYN Thor Pro with Turnip T30, continuous strokes succeeded on 2 of 25 attempts upstream, 3 of 25 with the candidate sampler off and 25 of 25 with it on. On 2026-12-14, a shorter check on build `908cd4f974f1` scored 0 of 5 off and 5 of 5 on, both at a median 30 FPS. These earlier runs used a manual switch.
+
+On 2026-12-26, the player repeated the test in front of the Inner Hana Valley save point with the draft profile bundled in an isolated Android build (PN dev `15348bac7b25` with the sampler from [#1837](https://github.com/igawa6/peanuts-native/pull/1837)). All 25 strokes succeeded with the option manually enabled. After removing that preference and restarting with the stored Turnip T30 driver facts, the player again reported 25 of 25 with no breaks or stalls. The launcher logged `Touchscreen brush sampling on (recommended)` and the host logged `touch async sampler: started (4 ms)`. A first launch without driver facts and delivery through a signed kit remain untested.
+
+Switching between handheld and docked modes during play can still stall the game. This also happened upstream. Start in handheld mode for the brush test.
+
 ## Open
 
 - Qualcomm system-driver rendering and crash, later-game areas, combat encounters, and additional Celestial Brush techniques remain untested or unresolved. No companion was tested.
