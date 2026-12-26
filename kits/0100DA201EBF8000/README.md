@@ -1,16 +1,16 @@
 # Disney Epic Mickey: Rebrushed
 
-Game `0100DA201EBF8000`, update 1.0.4 (base v262144), Unreal Engine 4. This is the first kit for the game.
+Game `0100DA201EBF8000`, update 1.0.4 (base v262144), Unreal Engine 4, the same engine family as games Peanuts Native already supports. This is the first kit for the game.
 
 ## Where it stands
 
-The game builds on the phone from this kit and plays. On Turnip T31v2 it ran for 13 minutes in one session at about 55 fps on average (60 fps cap), with no crash.
+The game builds on the phone from this kit and plays. On Turnip T31v2 it ran in two sessions (13 and 12 minutes) at 53 to 56 fps on average (60 fps cap; its cutscenes run at 30), with no crash. The second session was played by hand into the castle quest.
 With the system driver it crashed once, in the opening cutscenes. It is **experimental**: one phone, one session per driver, and the play was short and mostly in
 the first area. Anyone with the game is welcome to add reports to `tests.toml`.
 
 ## What was checked
 
-All runs were on a Retroid Pocket Nova (Adreno 740, Android 13) with Peanuts Native 0.2.3 built from `dev` as a test app, with the kit loaded from a file
+All runs were on a Retroid Pocket Nova (12 GB RAM, Snapdragon 8 Gen 2 class, Adreno 740, Android 13) with Peanuts Native 0.2.3 built from `dev` as a test app, with the kit loaded from a file
 (Library, the game's card, Import .pnk kit).
 
 | | Turnip T31v2 (27.0.0-T31v2-1.4.368) | System driver (Qualcomm 676.53) |
@@ -23,7 +23,7 @@ All runs were on a Retroid Pocket Nova (Adreno 740, Android 13) with Peanuts Nat
 | Heat | SoC peak 89 C, 66 C on the overlay late in the run | SoC peak 88 C |
 | Pipelines | 618 graphics and 614 compute, 0 failed, no `[RED]` line in the log | |
 
-The Turnip session: opening cutscenes, then control of Mickey in the first dark castle room. Part of the play was typed in by `adb` (stick, A, X), so Mickey
+The Turnip session: opening cutscenes, then control of Mickey in the first dark castle room. I played to the first gameplay by hand; for part of the time I used `adb` for screenshots and logs, and to send some controller input while I was away from the device, so Mickey
 stayed in that area. That shows the game is stable and draws at 60 fps there. It says nothing about later levels.
 
 ## Known problems
