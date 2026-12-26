@@ -1,0 +1,13 @@
+format = "pnk-tests/1"
+
+[[device_reports]]
+device = "Retroid Pocket Nova"
+gpu = "Adreno 740"
+driver = "Turnip 26.3.0-T30-1.4.359"
+game_version = "1.0.2"
+kit_version = "1.0.0"
+status = "playable"
+minutes = 50
+tested_on = "2026-12-25"
+by = "buinghia98"
+notes = "Test build of the app with the reader of this game's archive. About 50 minutes of walking and fights in three starts, short waits included, into chapter 2. Docked at 30 fps with Full resolution on, a wheat field in the city runs at 26.7 fps. Memory use grows as new areas are visited."
