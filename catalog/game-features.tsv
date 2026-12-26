@@ -71,7 +71,7 @@ title_id	name	released	min_app	needs	engine	engine_baseline	tested	requirements	
 0100307018934000	SIGNALIS	no	0.2.3		custom	2	Supported		recommend,shaders	Adreno 740 (turnip), Adreno 740 (qualcomm)
 010030B01DC52000	Constance	yes	0.2.3		unity	3	Supported		fps,shaders	Adreno 740 (turnip), Adreno 740 (qualcomm)
 0100316025376000	Dome Keeper	no	0.2.3		custom		Supported		recommend,shaders	Adreno 740 (turnip), Adreno 740 (qualcomm)
-0100317013770000	Mario + Rabbids® Sparks of Hope	yes	0.2.3		custom		Untested		shaders	
+0100317013770000	Mario + Rabbids® Sparks of Hope	yes	0.2.3		custom		Supported		shaders	Adreno 810 (turnip)
 010031F019294000	Super Monkey Ball Banana Rumble	yes	0.2.3		unity		Untested		shaders	
 010032B01C6F2000	Dreadout 2	yes	0.2.3		ue4		Supported		shaders	Adreno 740 (turnip), Adreno 740 (qualcomm)
 010032C00AC58000	Dragon's Dogma: Dark Arisen	no	0.2.3		custom		Untested		fps,shaders	
