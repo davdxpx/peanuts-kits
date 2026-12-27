@@ -600,6 +600,7 @@ mod tests {
                 "rewriter.jump-masked-tbnz",
                 "movies.eos-last-time",
                 "kit.guest_vulkan",
+                "reader.nxcache",
             ]
         );
         let check = |needs: &[&str], app: &str, keys: &[&str], baseline: i64| {
