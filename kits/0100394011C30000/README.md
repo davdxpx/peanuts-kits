@@ -7,9 +7,9 @@ The Complete Edition, update v196608 over the base game. Ubisoft's Onyx engine, 
 
 Tested on a Galaxy S20 FE (SM-G780G, Adreno 650, Android 13) with Turnip T31v2 and a test app built from Peanuts Native `dev` 15348bac7:
 
-- The intro, the menus, character select, the map and the start of the first level: walking, jumping and attacks. No fight was played.
-- 60 fps, median frame time 16.6 to 17.0 ms and p95 about 20 to 21 ms in the level, while the screen was being recorded and the phone was warm. Loads show single long frames, the longest 4.7 s.
-- About 0.9 GB of memory during the intro. No crash.
+- The intro, the menus, character select, the map, then about 8 minutes in the first street of the first level with scripted button presses: fights with several groups of enemies, thrown objects, lost lives, a Game Over, Continue and the level again.
+- 60 fps median. In the level the frame time is 15.9 ms at the median and 24.3 ms at p95: on the phone's 120 Hz screen about 85% of the frames stay for two refreshes, 7% for one and 7% for three. Loads show single long frames, the longest 4.7 s.
+- GPU busy 8.7 ms at the median, 1.3 GB of memory at the peak, 10 pipelines and none failed. Android's thermal status rose to 3 (severe) and the speed held. No crash.
 
 All 34 shaders are converted: 30 from `main`, 4 from `enginedata`.
 
@@ -19,6 +19,6 @@ The kit leaves the game at its own 60 fps. The game steps once per drawn frame, 
 
 ## Open
 
-1. Fights, bosses, later levels, long sessions, co-op and online play.
+1. Bosses, everything after the first street, longer sessions, co-op and online play. A first start with an empty pipeline cache was not measured.
 2. Other GPUs and Qualcomm's own driver.
 3. The memory keys are the survey's guesses. They were enough for what was played.
