@@ -5,28 +5,28 @@ Update 1.0.2 (`v131072`) over the base game (`v0`). Nintendo SDK 9.3.1, 32-bit, 
 
 ## What it needs
 
-No released Peanuts Native runs this game. It needs these changes first. `kit.toml` names them in `needs`, so an app without them does not take this kit. `min_app` is the release after 0.2.3 for now, and changes if they come later:
+No released Peanuts Native runs this game. It needs these changes first. `kit.toml` names them in `needs`, so an app without them does not take this kit. `min_app` is 0.3.0, the next release, and changes if they come later:
 
-- **A reader for 32-bit games:** igawa6/peanuts-native#3271 (`arch.a32`), with Thumb-2 on top: `main` has about 9 KB of Thumb code, entered from 117 places. Offered there.
+- **32-bit games:** the 32-bit engine planned for 0.3.0 (`arch.arm32`, igawa6/peanuts-native#3984). `main` also has about 9 KB of Thumb code, entered from 117 places, so the engine has to run Thumb-2 too. The runs below are older than that engine: they used igawa6/peanuts-native#3271 with Thumb-2 on top.
 - **The shader reader:** igawa6/peanuts-native#3847 (`reader.vfs3-v1`). The shaders are in `data.vfs`, a VFS3 archive of version 1 with zstd v0.4 frames. Without it the split finds 4 of 2,163.
 - **The game's own HTML pages:** igawa6/peanuts-native#3848 (`html.pages`). The agreement at the first start and the save list are pages of the game's HTML document. Without them the game stays at its logo. The profile turns them on (`DM_HTML_PAGES`).
 
 ## Status
 
-Plays on a Retroid Pocket G2 in a local test build with the three, with sound, at the game's own 30 fps (present interval 2; the menus run at 60): a new game, the opening films and Motorville. Loading and saving work.
+Plays on a Retroid Pocket G2 in a local test build with #3271, #3847 and #3848, with sound, at the game's own 30 fps (present interval 2; the menus run at 60): a new game, the opening films and Motorville. Loading and saving work.
 
 It also plays built from this kit's `.pnk`, in a local test build that does not know the game.
 
 ## Tested on
 
-**This kit's `.pnk`**, 2026-12-25, on the same phone and driver as below, no mod: a local test build with the three changes and without this profile. The phone prepared the game itself.
+**This kit's `.pnk`**, 2026-12-25, on the same phone and driver as below, no mod: a local test build with #3271, #3847 and #3848 and without this profile. The phone prepared the game itself. Since that run only `min_app` and `needs` changed in the kit.
 
 - A save loaded from the game's own list, in the Rolling Hills (the open world map, past Motorville), then 11.4 minutes to frame 21,834. 10.7 of them were at the game's 30 fps: mean 30.0, slowest five seconds 30.0. 4 of 21,759 counted frames dropped. Memory peak 1,207 MiB. No crash. The game was not saved in this run.
 - In a start before it, a new game went as far as the opening film.
 - The same two `[RED]` lines as below.
 - Preparing the three modules took 7 min 18 s, and 1 min 44 s with a faster instruction decoder that is not in #3271.
 
-**The profile built in, not this kit. Retroid Pocket G2** (SG6275P, Adreno 735, 8 GB RAM, Android 15), **Turnip 27.0.0-R2**, handheld mode (720p), update 1.0.2 (`PN_BUILD_ID C32B29CB…`). A local test build of igawa6/peanuts-native#3271 at `070d19f56` with the changes above and this profile built in.
+**The profile built in, not this kit. Retroid Pocket G2** (SG6275P, Adreno 735, 8 GB RAM, Android 15), **Turnip 27.0.0-R2**, handheld mode (720p), update 1.0.2 (`PN_BUILD_ID C32B29CB…`). A local test build of igawa6/peanuts-native#3271 at `070d19f56` with Thumb-2, #3847, #3848 and this profile built in.
 
 2026-12-23, from a new game to Motorville, 20.9 minutes to frame 44,818, no mod:
 
@@ -50,5 +50,6 @@ Preparing on the phone took 7 min 43 s for the three modules, 6 s for the split 
 
 ## Open
 
+- The 32-bit engine of 0.3.0: this kit was not run on it yet. `profile/game.tsv` gets `arch 32` when `kitctl` reads that key.
 - A smoke route, the pipeline keys from a fresh cache.
 - Later parts of the game at 30 fps, docked mode, Qualcomm's driver, other phones.

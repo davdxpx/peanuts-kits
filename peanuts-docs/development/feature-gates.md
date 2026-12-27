@@ -54,6 +54,8 @@ The live source of truth is [catalog/features.tsv](../../catalog/features.tsv). 
 - `rewriter.jump-masked-tbnz` (`0.3.0`): NSO rewriter masked `tbnz` jump-table recognizer (`peanuts-native#856`).
 - `movies.eos-last-time` (`0.3.0`): movie decoder end-of-stream last frame timestamp fix (`peanuts-native#1311`).
 - `kit.guest_vulkan` (`0.3.0`, keys `guest_vulkan`, `guest_spirv`): preserves `guest_vulkan` and `guest_spirv` profile keys in the `.pnk` index overlay (`peanuts-native#4010`).
+- `html.pages` (`0.3.0`): shows a game's own HTML pages, such as its agreement and its save list (`peanuts-native#3848`).
+- `reader.vfs3-v1` (`0.3.0`): reads the NVN shaders of a Level-5 VFS3 archive of version 1 (`peanuts-native#3847`).
 
 ## 3. 32-bit ARM (`arch.arm32`) and mixed-architecture titles (planned for 0.3.0+ / `core-v2`)
 

@@ -600,6 +600,8 @@ mod tests {
                 "rewriter.jump-masked-tbnz",
                 "movies.eos-last-time",
                 "kit.guest_vulkan",
+                "html.pages",
+                "reader.vfs3-v1",
             ]
         );
         let check = |needs: &[&str], app: &str, keys: &[&str], baseline: i64| {
