@@ -1,0 +1,12 @@
+format = "pnk-tests/1"
+
+[[device_reports]]
+device = "AYN Thor Max"
+gpu = "Adreno 740"
+driver = "Turnip Mesa 27.0.0-devel (git-2648b2059f, Turnip_A6xx_A7xx_P1-Fix)"
+game_version = "1.3.2"
+kit_version = "1.0.0"
+status = "playable"
+minutes = 10.8
+tested_on = "2026-12-27"
+notes = "Cold-cache on-device .pnk build and play in Devnuts (3194b7cdfab9 with NLG v4 ssr_nlg.py reader), Android 13. Median 59.7 fps (30 fps menus/transitions, locked 60 fps in matches), median window p50/p95 16.75/19.36 ms (worst 158.71 ms), whole-run GPU busy p50/p90 5.60/6.10 ms, peak footprint 2742 MiB, peak GPU memory 1259 MiB, thermal 0/0/0, 372 pipelines built (0 failed, 369 prewarm keys). Cold-cache async PSO pop-in hid character portraits on the first match-start screen; portraits rendered normally on rematch and warm relaunch."

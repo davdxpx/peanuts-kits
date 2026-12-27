@@ -1,0 +1,35 @@
+# Game profile of Mario Strikers: Battle League (Switch, update 1.3.2 = v393216).
+# Next Level Games' engine on NVN, SDK 13.3.0, Havok physics, Wwise audio (wwiseaudio/*.pck), NEX / Pia online.
+
+# ---- Identity ----
+title_id	010019401051C000
+program_id	010019401051C000
+
+# ---- App ----
+name	Mario Strikers: Battle League
+ipa	MarioStrikersBattleLeague.ipa
+app_category	public.app-category.sports-games
+
+# ---- Versions ----
+build	v393216	1.3.2	main=2e90f0815b1f92a1cbf013b3f4d358f4	subsdk0=7e9f31f59e001cf5d9b546ffb233f480	sdk=7f7710633c020a32018c8715523ebee7
+package	v393216
+shader_versions	v393216
+
+# ---- Files ----
+# Load order as on Horizon: main, subsdk0 (NintendoSDK_movie), sdk.
+modules	main subsdk0 sdk
+romfs_marker	wwiseaudio/streamedfiles.pck
+zip_store	.data:.patch:.pck:.webm
+
+# ---- Memory ----
+mem_reserve	0x140000000
+mem_alias	0x118000000
+sys_resource	0x2000000
+address_space	39
+
+# ---- Graphics ----
+depth_mode	zero
+
+# ---- Shader split ----
+shader_groups	/init.dict=init /global.dict=global /FrontEnd/Persistent.dict=frontend /ClubStadium/Tutorial_TutorialCommon.dict=tutorial
+shader_note	Mario Strikers: Battle League 1.3.2 shaders
