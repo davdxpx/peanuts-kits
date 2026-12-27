@@ -94,6 +94,43 @@ class Triage(unittest.TestCase):
         self.assertIn('issues/new?', moved['comment'])
         self.assertEqual(triage.command('thanks', '', '', '')['add'], [])
 
+    def test_app_block_falls_back_to_game_version_and_minutes(self):
+        block = ('# Mario Kart 8 Deluxe, 0100152000022000\n[[device_reports]]\ndevice = "AYN Thor"\ngpu = "Adreno 740"\n'
+                 'driver = "Turnip 27.0.0-R2"\nkit_version = "1.4.0"\napp_version = "0.2.3"\nstatus = "ingame"\n'
+                 'tested_on = "2026-12-26"\nlog = ""\nnotes = ""\n')
+        body = form(**{'Report from the app': block, 'Game and version': '1.308e', 'Minutes played': '21', 'What you saw': 'Sprite glitch.'})
+        with tempfile.TemporaryDirectory() as d:
+            title, row = triage.reported(triage.sections(body), root=fake_repo(d))
+        self.assertEqual(title, '0100152000022000')
+        self.assertEqual((row['game_version'], row['minutes']), ('1.308e', 21))
+
+    def test_app_block_extracts_log_from_what_you_saw(self):
+        url = 'https://github.com/user-attachments/files/999/0100152000022000-test.log'
+        block = ('# Mario Kart 8 Deluxe, 0100152000022000\n[[device_reports]]\ndevice = "Phone"\ngpu = "Adreno 650"\n'
+                 'driver = "Turnip"\ngame_version = "4.0.1"\nstatus = "ingame"\ntested_on = "2026-12-26"\nlog = ""\nnotes = ""\n')
+        body = form(**{'Report from the app': block, 'What you saw': f'GPU hung:\n[test.log]({url})', 'Log of the run': '_No response_'})
+        with tempfile.TemporaryDirectory() as d:
+            _, row = triage.reported(triage.sections(body), root=fake_repo(d))
+        self.assertEqual(row['log'], url)
+
+    def test_app_block_keeps_existing_fields_over_form_fallback(self):
+        url_block = 'https://github.com/user-attachments/files/1/from-block.log'
+        url_notes = 'https://github.com/user-attachments/files/2/from-notes.log'
+        block = ('# Mario Kart 8 Deluxe, 0100152000022000\n[[device_reports]]\ndevice = "AYN Thor"\ngpu = "Adreno 740"\n'
+                 'driver = "Turnip"\ngame_version = "4.0.1"\nminutes = 15\nstatus = "playable"\ntested_on = "2026-12-26"\n'
+                 f'log = "{url_block}"\nnotes = ""\n')
+        body = form(**{'Report from the app': block, 'Game and version': '9.9.9', 'Minutes played': '99',
+                       'What you saw': f'Saw {url_notes}', 'Log of the run': '_No response_'})
+        with tempfile.TemporaryDirectory() as d:
+            _, row = triage.reported(triage.sections(body), root=fake_repo(d))
+        self.assertEqual((row['game_version'], row['minutes']), ('4.0.1', 15))
+        # Log of the run is empty, so What you saw link is found before row['log'] as before; test existing Log of the run keeps priority
+        body2 = form(**{'Report from the app': block, 'Game and version': '9.9.9', 'Minutes played': '99',
+                        'What you saw': 'Clean.', 'Log of the run': '_No response_'})
+        with tempfile.TemporaryDirectory() as d:
+            _, row2 = triage.reported(triage.sections(body2), root=fake_repo(d))
+        self.assertEqual((row2['game_version'], row2['minutes'], row2['log']), ('4.0.1', 15, url_block))
+
 
 class Lanes(unittest.TestCase):
     def test_one_kit_is_the_kit_lane_and_asks_the_other_authors(self):
@@ -131,10 +168,33 @@ class Catalog(unittest.TestCase):
             (root / 'kits/0100152000022000/tests.toml').write_text('format = "pnk-tests/1"\n', encoding='utf-8')
             self.assertIn('| 4.0.0, 4.0.1 | Untested |', catalog.page(root))
 
+    def test_game_features_matrix_derives_requirements_and_gpus(self):
+        with tempfile.TemporaryDirectory() as d:
+            root = fake_repo(d)
+            kdir = root / 'kits/0100152000022000'
+            (kdir / 'profile').mkdir(parents=True, exist_ok=True)
+            (kdir / 'profile/game.tsv').write_text('name\tMario Kart 8 Deluxe\nlocal_play\t1\nfps_limit\t60\nneeds_firmware_fonts\ton\noption\tx\n', encoding='utf-8')
+            (kdir / 'profile/patches.tsv').write_text('format\t1\n', encoding='utf-8')
+            (kdir / 'shaders/base').mkdir(parents=True, exist_ok=True)
+            (kdir / 'shaders/base/shader_map.tsv').write_text('a\tb\n', encoding='utf-8')
+            (kdir / 'tests.toml').write_text(
+                'format = "pnk-tests/1"\n[[device_reports]]\ndevice = "AYN Thor"\ngpu = "Adreno 740"\n'
+                'driver = "Turnip 27.0.0-R2"\ngame_version = "4.0.1"\nstatus = "playable"\ntested_on = "2026-12-24"\n',
+                encoding='utf-8',
+            )
+            s = catalog.kit_profile_summary('0100152000022000', root)
+            self.assertEqual(s['requirements'], 'patches,firmware-fonts')
+            self.assertEqual(s['features'], 'options,fps,local-play,shaders')
+            self.assertEqual(s['tested_gpus'], 'Adreno 740 (turnip)')
+            self.assertIn('0100152000022000\tMario Kart 8 Deluxe\tyes', catalog.features_tsv(root))
+            self.assertIn('patches, firmware-fonts', catalog.features_page(root))
+
     def test_the_repository_is_in_step(self):
         self.assertEqual(catalog.problems(), [])
         self.assertEqual(catalog.PAGE.read_text(encoding='utf-8'), catalog.page())
         self.assertEqual((catalog.ROOT / 'README.md').read_text(encoding='utf-8'), catalog.readme())
+        self.assertEqual(catalog.FEATURES_TSV.read_text(encoding='utf-8'), catalog.features_tsv())
+        self.assertEqual(catalog.FEATURES_PAGE.read_text(encoding='utf-8'), catalog.features_page())
         for name, make in issue_forms.FILES.items():
             self.assertEqual((issue_forms.FORMS / name).read_text(encoding='utf-8'), issue_forms.render(make()), name)
 
