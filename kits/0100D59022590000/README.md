@@ -27,6 +27,10 @@ No crash on either. Scene loads show single long frames of 0.2 to 0.5 s.
 
 On a phone whose screen is turned to landscape the game needs two changes in the app, both open as pull requests: [peanuts-native#2344](https://github.com/igawa6/peanuts-native/pull/2344) (without it the picture is sideways) and [peanuts-native#2289](https://github.com/igawa6/peanuts-native/pull/2289) (without it 16:9 is stretched over a wider screen).
 
+## DLC
+
+"Back in the Band" (`0100D59022591001`) is a key: its RomFS holds one marker file, and the content is in the update. The kit needs nothing for it, but the game has to be built again after the DLC is added, or the DLC is not given to it. Checked on the S20 FE up to the story opening: the log reports 1 add-on and the game opens its DLC intro video. The DLC's content itself was not played.
+
 ## Frame rate
 
 FNA's constructor sets `IsFixedTimeStep` and a `TargetElapsedTime` of 166667 ticks at `main+0x4308f4`, the only call of its setter, and the loop (`main+0x430fa0`) sleeps until that time has passed. `patches.tsv` makes it 83333 ticks (1/120 s), and the caps are 60 and 120.
