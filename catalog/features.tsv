@@ -10,3 +10,13 @@ kit.recommend	0.2.3	recommend	A kit's recommended settings
 arch.a32	0.2.4		Games of 32-bit programs
 html.pages	0.2.4		A game's own HTML pages, such as its agreement and its save list
 reader.vfs3-v1	0.2.4		The shaders of a Level-5 VFS3 archive of version 1
+nvn2.mesh	0.3.0		NVN2 mesh shader recording and replay
+nvn2.dlss	0.3.0		NVN2 DLSS stand-in upscaler replay
+kit.code_word	0.3.0	code_word	Startup code_word patch rows
+kit.ram_saver	0.3.0	ram_saver	Automatic RAM saver default on 16 GiB or smaller devices
+arch.arm32	0.3.0		32-bit ARM (AArch32) game execution
+hid.vibration-session	0.3.0		Host hid vibration-session HLE (Begin/EndForcedVibrationSession)
+friends.play-history-key	0.3.0		Host friends play history key without co-op node (peanuts-native#3777)
+rewriter.jump-masked-tbnz	0.3.0		NSO rewriter masked tbnz jump-table recognizer (peanuts-native#856)
+movies.eos-last-time	0.3.0		Movie decoder end-of-stream last frame timestamp fix (peanuts-native#1311)
+kit.guest_vulkan	0.3.0	guest_vulkan,guest_spirv	Guest Vulkan and SPIR-V profile keys preserved in .pnk index overlay (peanuts-native#4010)
