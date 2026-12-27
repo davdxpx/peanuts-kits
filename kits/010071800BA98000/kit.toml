@@ -1,0 +1,34 @@
+format = "pnk/1"
+id = "peanuts/010071800ba98000"
+title_id = "010071800BA98000"
+name = "Darksiders II Deathinitive Edition"
+version = "0.1.2"
+released = "2026-12-27"
+authors = ["Kasderty"]
+license = "GPL-3.0-only"
+
+[abi]
+core_api = 2
+min_app = "0.2.3"
+profile_schema = 8
+shader_chain = 2
+
+[game]
+program_id = "010071800BA98000"
+engine = "unknown"
+romfs_marker = "media/media.upak"
+
+[builds."0"]
+main = "173e2edea9e5d9408b125f2cb3436422"
+sdk = "3ae34e689d7a35f13cbf42bfd672af8b"
+status = "experimental"
+shaders = "base"
+
+[capabilities]
+runtime_tuning = true
+typed_patches = false
+raw_code_cuts = false
+content_recipes = false
+native_screen_fill = false
+custom_readers = false
+anchors = false

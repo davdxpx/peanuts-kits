@@ -1,0 +1,7 @@
+# kit notes	format 1
+version	0.1.2	2026-12-27	0.2.3
+changed	Document initial Android gameplay testing and experimental FPS unlock.	Kasderty	
+version	0.1.1	2026-12-27	0.2.3
+fixed	Adjust mem_used to 82 MiB to address startup heap failure.	Kasderty	
+version	0.1.0	2026-12-27	0.2.3
+new	Initial experimental Darksiders II kit.	Kasderty	
