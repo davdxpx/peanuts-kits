@@ -1,0 +1,11 @@
+format = "pnk-tests/1"
+
+[[device_reports]]
+device = "AYN Thor"
+gpu = "Adreno 740"
+driver = "Turnip_A6xx_A7xx_P1-Fix (Mesa 27.0.0-devel git-2648b2059f)"
+game_version = "1.3.3"
+status = "playable"
+minutes = 10
+tested_on = "2026-12-27"
+notes = "10.6 min cold-cache gameplay (38,088 frames, 8 dropped) at 60 fps cap (median 59.8 fps, p50 16.73 ms, p95 17.43 ms, worst 624.13 ms on cold-start frame 70, median GPU busy 1.50 ms, peak footprint 1347 MiB, GPU memory 651 MiB, 0 audio underruns, 8 save commits, 584 prewarm keys, 0 [RED] lines). Built with an isolated Peanuts Native dev APK (0.1-bringup, 3194b7cdfab9) containing the pending patch_nso.py jump_masked_eq_group fix."
