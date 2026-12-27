@@ -1,0 +1,44 @@
+# Scott Pilgrim EX (Tribute Games), update v393216 over the base game, SDK 20.5.17
+# FNA on .NET NativeAOT (NativeAOT-NX), SDL3, FNA3D on SDL_GPU (Vulkan) with OpenGL as its other driver, FAudio. main imports one Vulkan function, vkGetInstanceProcAddr
+# The memory keys come from Absolum (0100A83022A22000), the same runtime on SDK 18: enough for the story opening, training and the first levels, not measured further
+# ---- Identity ----
+title_id	0100D59022590000
+program_id	0100D59022590000
+# ---- App ----
+name	Scott Pilgrim EX
+ipa	ScottPilgrimEX.ipa
+app_category	public.app-category.action-games
+# ---- Versions ----
+build	v393216	1.0.0.15225	main=a3096b048cdde80016434397c4e496c3	sdk=0023a1b06130cd795f7bc4613772af0a
+package	v393216
+shader_versions	v393216
+# ---- Graphics ----
+# the game makes its SPIR-V at run time (MojoShader, from the D3D9 effects in Content/Shaders/*.fxb): it goes to the phone's driver as it is
+guest_vulkan	a3096b048cdde80016434397c4e496c3
+# ---- Files ----
+# subsdk0 / subsdk1 (NVIDIA's Vulkan and OpenGL drivers) are not loaded
+modules	main sdk
+romfs_marker	Content/Audio/SFXPack.pbn
+zip_store	.dat:.nro:.nrs:.ogg:.ogv:.pbn
+# ---- Memory ----
+# guess (survey)
+mem_reserve	0x140000000
+# guess (survey)
+mem_alias	0x118000000
+mem_stack	0x10000000
+app_pool	0xCD500000
+# the NPDM declares 64 MB of system resource and a 39-bit address space
+sys_resource	0x4000000
+address_space	39
+# the .NET GC's region range (Absolum's 1.5 GB), and SDL_GPU (Vulkan) as FNA3D's driver instead of OpenGL
+game_env	DOTNET_GCRegionRange=60000000 FNA3D_FORCE_DRIVER=SDLGPU
+# guess (Absolum)
+stdalloc_cap	0xa0000000
+# ---- Frame rate ----
+# FNA's fixed step: TargetElapsedTime is set in one place (main+0x4308f4); patches.tsv makes it 1/120 s, and the game draws at the chosen cap
+present_interval	display
+fps_limit	60
+fps_modes	60,120
+fps_limit_max	120
+# ---- Shader split ----
+shader_note	Scott Pilgrim EX has no NVN shaders (its SPIR-V goes through the Vulkan layer)

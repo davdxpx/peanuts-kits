@@ -1,0 +1,21 @@
+format = "pnk-tests/1"
+
+[[device_reports]]
+device = "Motorola Signature"
+gpu = "Adreno 829"
+driver = "Turnip 27.0.0-T31v2"
+game_version = "1.0.0.15225"
+status = "playable"
+tested_on = "2026-12-26"
+by = "mnrv-pantheon"
+notes = "About 12 minutes with the menus: training, the robot lab and its boss, the first street, the beach, at 60 and 120 fps. A test app built from dev with peanuts-native#2344 and #2289."
+
+[[device_reports]]
+device = "Samsung Galaxy S20 FE"
+gpu = "Adreno 650"
+driver = "Turnip 27.0.0-T31v2"
+game_version = "1.0.0.15225"
+status = "playable"
+tested_on = "2026-12-26"
+by = "mnrv-pantheon"
+notes = "A few minutes: the story opening, training, the first lesson, at 60 and 120 fps. The same test app."
