@@ -501,7 +501,7 @@ Machine-readable version: [catalog/game-features.tsv](../../catalog/game-feature
 | The Walking Dead: The Complete First Season | `010029200B6AA000` | Released | 0.2.3 | - | - | Supported | - | shaders | Adreno 750 (turnip), Adreno 750 (qualcomm) |
 | The War of Genesis: Remnants of Gray | `0100276019E96000` | Coming | 0.2.3 | - | - | 1.0.0: Untested, 1.1.0: Supported | - | shaders | Adreno 750 (turnip) |
 | The Witcher 3: Wild Hunt | `0100E67012924000` | Coming | 0.2.3 | - | - | Experimental | - | fps, shaders | Adreno 740 (turnip) |
-| The Witcher 3: Wild Hunt - Complete Edition | `01003D100E9C6000` | Released | 0.2.3 | - | - | Supported | - | fps, shaders, prewarm | Adreno 740 (turnip), Adreno 740 (qualcomm), Adreno 829 (turnip) |
+| The Witcher 3: Wild Hunt - Complete Edition | `01003D100E9C6000` | Released | 0.2.3 | - | - | Supported | - | fps, shaders, prewarm | Adreno 740 (turnip), Adreno 740 (qualcomm), Adreno 829 (turnip), Adreno 725 (turnip) |
 | The Witcher 3: Wild Hunt - Complete Edition | `0100A0800E9C4000` | Coming | 0.2.3 | - | - | Untested | - | fps, shaders | - |
 | The World Ends with You -Final Remix- | `0100C1500B82E000` | Coming | 0.2.3 | - | - | Untested | - | shaders | - |
 | Tiebreak: Official Game of the ATP and WTA | `010008301AA96000` | Released | 0.2.3 | - | - | Supported | - | fps, shaders | Adreno 740 (turnip) |
