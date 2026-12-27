@@ -7,7 +7,6 @@
 # A kit names no feature of the first app that reads kits (core.lock's min_app): every app has those.
 kit.options	0.2.3	option,option_group,option_patch	A signed kit's own switches
 kit.recommend	0.2.3	recommend	A kit's recommended settings
-reader.nxcache	0.3.0		The NVN shaders of a shadercache.nx file, across its zlib blocks
 nvn2.mesh	0.3.0		NVN2 mesh shader recording and replay
 nvn2.dlss	0.3.0		NVN2 DLSS stand-in upscaler replay
 kit.code_word	0.3.0	code_word	Startup code_word patch rows
@@ -18,3 +17,4 @@ friends.play-history-key	0.3.0		Host friends play history key without co-op node
 rewriter.jump-masked-tbnz	0.3.0		NSO rewriter masked tbnz jump-table recognizer (peanuts-native#856)
 movies.eos-last-time	0.3.0		Movie decoder end-of-stream last frame timestamp fix (peanuts-native#1311)
 kit.guest_vulkan	0.3.0	guest_vulkan,guest_spirv	Guest Vulkan and SPIR-V profile keys preserved in .pnk index overlay (peanuts-native#4010)
+reader.nxcache	0.3.0		The NVN shaders of a shadercache.nx file, across its zlib blocks (peanuts-native#3132)
