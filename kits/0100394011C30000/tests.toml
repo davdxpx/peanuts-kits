@@ -1,0 +1,11 @@
+format = "pnk-tests/1"
+
+[[device_reports]]
+device = "Samsung Galaxy S20 FE"
+gpu = "Adreno 650"
+driver = "Turnip 27.0.0-T31v2"
+game_version = "v196608"
+status = "ingame"
+tested_on = "2026-12-26"
+by = "mnrv-pantheon"
+notes = "The intro, the menus and the start of the first level at 60 fps: walking, jumping and attacks, no fight. A test app built from dev."
