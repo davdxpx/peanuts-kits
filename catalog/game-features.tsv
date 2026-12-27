@@ -161,7 +161,7 @@ title_id	name	released	min_app	needs	engine	engine_baseline	tested	requirements	
 0100521017B2A000	HARVESTELLA	no	0.2.3		ue4		Untested		options,recommend,shaders	
 01005270232F2000	OCTOPATH TRAVELER 0	yes	0.2.3		ue4		1.0.5: Experimental, 1.0.6: Untested		fps,aspect,shaders,prewarm	
 0100530012364000	Nonogram Minimal	no	0.2.3		custom		Untested		shaders	
-0100535012974000	Hades	yes	0.2.3		custom		Supported	guest-vulkan	fps,shaders	Adreno 740 (turnip), Adreno 825 (turnip)
+0100535012974000	Hades	yes	0.2.3		custom		Supported	guest-vulkan	fps,shaders	Adreno 740 (turnip), Adreno 825 (turnip), Adreno 735 (turnip)
 0100544020572000	Atelier Yumia: The Alchemist of Memories & the Envisioned Land	no	0.2.3		custom	3	Untested		shaders	
 010054A020574000	Atelier Yumia: The Alchemist of Memories & the Envisioned Land (Japanese version)	no	0.2.3		custom		Untested		shaders	
 010054B01AD92000	Unicorn Overlord (Asia)	yes	0.2.3		custom		Supported		shaders	Adreno 750 (turnip), Adreno 730 (turnip)
