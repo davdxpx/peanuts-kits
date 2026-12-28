@@ -1,0 +1,12 @@
+format = "pnk-tests/1"
+
+[[device_reports]]
+device = "AYN Thor"
+gpu = "Adreno 740"
+driver = "Turnip_A6xx_A7xx_P1-Fix (Mesa 27.0.0-devel git-2648b2059f)"
+game_version = "1.1.36"
+status = "playable"
+minutes = 11
+tested_on = "2026-12-28"
+by = "marcinsz89"
+notes = "Tier B run: 634.33 s (10.57 min wall clock; 125 pace windows totaling 627.4 s including two 6.1 s windows alongside 5.0 s windows). 36,888 counted frames (37,074 presented), 83 dropped (0.22%), 0 [RED] lines. Median 59.8 fps; medians of 123 300-frame window percentiles p50 16.75 ms / p95 18.87 ms; worst 1448.6 ms at frame 27739 (474.86 s, level/scene transition reading 0.7 MB on CPU, GPU 1.8 ms). Tested in Devnuts 0.1-bringup (igawa6/peanuts-native dev 3086b5186177 + pending patch_nso.py fix), not a published release .pnk. Other drivers, stopwatch game-speed check, and smoke.tsv are untested."
