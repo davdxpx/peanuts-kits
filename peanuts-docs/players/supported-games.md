@@ -18,7 +18,7 @@ This is the best of all GPUs. The app shows it for yours. [Tell us how a game ru
 | 13 Sentinels: Aegis Rim (Asia) | `01008D7016438000` | 1.00 | Experimental | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01008D7016438000) | No |  |
 | 13 Sentinels: Aegis Rim (Japan) | `010045C014650000` | 1.00 | Untested | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/010045C014650000) | No |  |
 | 80's OVERDRIVE | `01006B1011B9E000` | 1.1.0 | Supported | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01006B1011B9E000) | No |  |
-| Absolum | `0100A83022A22000` | 1.1.1, 1.1.2 | Untested | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100A83022A22000) | No |  |
+| Absolum | `0100A83022A22000` | 1.1.1, 1.1.2, 1.23 | Untested | [1.1.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100A83022A22000) | No |  |
 | Ace Attorney Investigations Collection | `010005501E68C000` | 1.0.0.2 | Supported | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/010005501E68C000) | No |  |
 | Advance Wars 1+2: Re-Boot Camp | `0100300012F2A000` | 1.0.0 | Verified | [1.0.3](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100300012F2A000) | No | <a href="https://github.com/intermission88"><img src="https://img.shields.io/badge/intermission88-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="intermission88"></a> |
 | AI: THE SOMNIUM FILES | `010089B00D09C000` | 1.0.1 | Untested | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/010089B00D09C000) | No |  |
