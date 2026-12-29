@@ -174,7 +174,7 @@ Machine-readable version: [catalog/game-features.tsv](../../catalog/game-feature
 | FINAL FANTASY V | `0100AA201415C000` | Released | 0.2.3 | - | - | Untested | - | shaders | - |
 | FINAL FANTASY VI (Pixel Remaster) | `0100AA001415E000` | Released | 0.2.3 | - | - | Untested | - | cheats, shaders | - |
 | FINAL FANTASY VIII Remastered | `01008B900DC0A000` | Released | 0.2.3 | - | - | Untested | - | shaders | - |
-| FINAL FANTASY X/X-2 HD Remaster | `0100BC300CB48000` | Released | 0.2.3 | - | - | Supported | - | shaders | Adreno 740 (qualcomm), Adreno 740 (turnip) |
+| FINAL FANTASY X/X-2 HD Remaster | `0100BC300CB48000` | Released | 0.2.3 | - | - | Supported | - | shaders | Adreno 740 (qualcomm), Adreno 740 (turnip), Adreno 810 (turnip) |
 | FINAL FANTASY XII THE ZODIAC AGE | `0100EB100AB42000` | Released | 0.2.3 | - | - | Experimental | - | shaders | Adreno 740 (turnip) |
 | Fire Emblem Engage | `0100A6301214E000` | Released | 0.2.3 | - | - | Supported | patches | options, recommend, fps, shaders | Adreno 740 (turnip), Adreno 840 (qualcomm), Adreno 840 (turnip) |
 | Fire Emblem: Three Houses | `010055D009F78000` | Released | 0.2.3 | - | - | Experimental | patches | fps, aspect, shaders | Adreno 740 (qualcomm), Adreno 740 (turnip) |
