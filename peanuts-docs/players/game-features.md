@@ -119,7 +119,7 @@ Machine-readable version: [catalog/game-features.tsv](../../catalog/game-feature
 | DAVE THE DIVER | `010097F018538000` | Released | 0.2.3 | - | - | Experimental | - | fps, aspect, shaders | Adreno 740 (turnip), Adreno 740 (qualcomm) |
 | Dead Cells | `0100646009FBE000` | Released | 0.2.3 | - | - | Supported | - | shaders | Adreno 650 (turnip), Adreno 740 (qualcomm), Adreno 740 (turnip) |
 | DEAD OR ALIVE Xtreme 3 Scarlet | `01009CC00C97C000` | Released | 0.2.3 | - | - | Supported | patches | shaders | Adreno 829 (qualcomm), Adreno 829 (turnip) |
-| Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles 2 | `0100AD80208A8000` | Released | 0.2.3 | - | - | Experimental | - | fps, aspect, shaders | Adreno 740 (turnip), Adreno 740 (qualcomm) |
+| Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles 2 | `0100AD80208A8000` | Released | 0.2.3 | - | - | Supported | - | fps, aspect, shaders | Adreno 740 (turnip), Adreno 740 (qualcomm), Mali-G610 (panvk) |
 | Depixtion | `0100C9100FAE2000` | Released | 0.2.3 | - | - | Untested | - | shaders | - |
 | Destroy All Humans! | `01009E701356A000` | Released | 0.2.3 | - | 2 | 1.0.0: Untested, 1.0.1: Supported | - | shaders | Adreno 750 (turnip) |
 | Devil May Cry 3 Special Edition | `01007B600D5BC000` | Released | 0.2.3 | - | - | 1.0.0: Untested, 1.0.1: Supported | - | recommend, fps, shaders | Adreno 619 (turnip) |

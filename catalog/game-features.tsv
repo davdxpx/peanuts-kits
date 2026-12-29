@@ -364,7 +364,7 @@ title_id	name	released	min_app	needs	engine	engine_baseline	tested	requirements	
 0100ABF008968000	Pokémon Sword	yes	0.2.3		custom		Supported	patches	fps,aspect,shaders	Adreno 740 (turnip), Adreno 740 (qualcomm)
 0100AC30133EC000	Picross S5	yes	0.2.3		custom	3	Supported		shaders	Adreno 740 (turnip), Adreno 740 (qualcomm)
 0100ACD0163D0000	Batman: Arkham Knight	yes	0.2.3		custom		Supported	patches,ue-malloc	options,shaders	Adreno 750 (qualcomm), Adreno 740 (qualcomm), Adreno 750 (turnip), Adreno 740 (turnip)
-0100AD80208A8000	Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles 2	yes	0.2.3		ue4		Experimental		fps,aspect,shaders	Adreno 740 (turnip), Adreno 740 (qualcomm)
+0100AD80208A8000	Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles 2	yes	0.2.3		ue4		Supported		fps,aspect,shaders	Adreno 740 (turnip), Adreno 740 (qualcomm), Mali-G610 (panvk)
 0100ADE018E72000	Logic Pic	yes	0.2.3		custom		Untested		shaders	
 0100AE0003424000	Shantae: Half-Genie Hero	yes	0.2.3		custom	3	Supported		shaders	Adreno 740 (turnip)
 0100AE00096EA000	Hyrule Warriors: Definitive Edition	yes	0.2.3		custom		Supported	extra-py	fps,shaders	Adreno 740 (turnip), Adreno 740 (qualcomm), Adreno 830 (turnip)
