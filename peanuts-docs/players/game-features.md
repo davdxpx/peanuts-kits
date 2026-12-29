@@ -440,7 +440,7 @@ Machine-readable version: [catalog/game-features.tsv](../../catalog/game-feature
 | Stacklands | `01008B701BEE8000` | Released | 0.2.3 | - | - | Untested | - | shaders | - |
 | STAR OCEAN First Departure R | `0100EBF00E702000` | Released | 0.2.3 | - | - | Untested | - | shaders | - |
 | STAR OCEAN THE SECOND STORY R | `010065301A2E0000` | Released | 0.2.3 | - | - | Supported | - | fps, shaders, prewarm | Adreno 740 (turnip) |
-| Stardew Valley | `0100E65002BB8000` | Released | 0.2.3 | - | - | Untested | - | online-play, shaders | - |
+| Stardew Valley | `0100E65002BB8000` | Released | 0.2.3 | - | - | Supported | - | online-play, shaders | Adreno 740 (turnip) |
 | SteamWorld Dig | `01009320084A4000` | Released | 0.2.3 | - | - | Untested | - | shaders | - |
 | SteamWorld Dig 2 | `0100CA9002322000` | Released | 0.2.3 | - | - | Untested | - | shaders | - |
 | SteamWorld Heist II | `010089C01E9CA000` | Released | 0.2.3 | - | - | Untested | - | shaders | - |

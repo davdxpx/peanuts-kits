@@ -480,7 +480,7 @@ title_id	name	released	min_app	needs	engine	engine_baseline	tested	requirements	
 0100E44016C22000	Patrick's Parabox	yes	0.2.3		unity		Untested		shaders	
 0100E5E01C098000	Darkest Dungeon II	yes	0.2.3		unity		1.0.9: Supported, 1.1.0: Verified		fps,shaders	Adreno 830 (turnip), Adreno 740 (turnip), Adreno 740 (qualcomm), Adreno 650 (turnip)
 0100E63013E60000	ASTRONEER	yes	0.2.3		ue4		Untested		online-play,shaders	
-0100E65002BB8000	Stardew Valley	yes	0.2.3		custom		Untested		online-play,shaders	
+0100E65002BB8000	Stardew Valley	yes	0.2.3		custom		Supported		online-play,shaders	Adreno 740 (turnip)
 0100E67012924000	The Witcher 3: Wild Hunt	yes	0.2.3		custom		Supported		fps,shaders	Adreno 740 (turnip), Adreno 735 (turnip)
 0100E7A019246000	Library Of Ruina	yes	0.2.3		custom		Untested	patches	shaders	
 0100E870163CA000	Batman: Arkham Asylum	yes	0.2.3		custom	3	Verified		fps,shaders	Adreno 735 (qualcomm), Adreno 735 (turnip)

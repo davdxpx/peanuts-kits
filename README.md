@@ -448,7 +448,7 @@ app. In the app, Library › Kits shows each game's kit, its version and what ch
 | Stacklands | `01008B701BEE8000` | 1.4.2.0 | Untested | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01008B701BEE8000) | No |  |
 | STAR OCEAN First Departure R | `0100EBF00E702000` | 1.0.0 | Untested | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100EBF00E702000) | No |  |
 | Star Ocean The Second Story R | `010065301A2E0000` | 1.1.0 | Supported | [1.0.4](https://github.com/davdxpx/peanuts-kits/tree/main/kits/010065301A2E0000) | Yes |  |
-| Stardew Valley | `0100E65002BB8000` | 1.6.15.13 | Untested | [1.0.1](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100E65002BB8000) | No |  |
+| Stardew Valley | `0100E65002BB8000` | 1.6.15.13 | Supported | [1.0.1](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100E65002BB8000) | No |  |
 | SteamWorld Dig | `01009320084A4000` | 1.12.0 | Untested | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01009320084A4000) | No |  |
 | SteamWorld Dig 2 | `0100CA9002322000` | 4.1.1 | Untested | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100CA9002322000) | No |  |
 | SteamWorld Heist II | `010089C01E9CA000` | 1.5.1 | Untested | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/010089C01E9CA000) | No |  |
