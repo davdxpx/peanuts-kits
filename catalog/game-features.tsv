@@ -87,7 +87,7 @@ title_id	name	released	min_app	needs	engine	engine_baseline	tested	requirements	
 01002CE017D26000	Picross S8	yes	0.2.3		custom	3	Supported		shaders	Adreno 740 (turnip), Adreno 740 (qualcomm)
 01002D4007AE0000	Mega Man Legacy Collection	yes	0.2.3		custom		Untested		shaders	
 01002DA013484000	The Legend of Zelda: Skyward Sword HD	yes	0.2.3		custom		Supported		fps,aspect,shaders,prewarm	Adreno 740 (turnip)
-01002E7016C46000	Cult of the Lamb	yes	0.2.3		custom	2	Supported		shaders	Adreno 740 (turnip), Adreno 740 (qualcomm)
+01002E7016C46000	Cult of the Lamb	yes	0.2.3		custom	2	Experimental		shaders	Adreno 740 (turnip), Adreno 740 (qualcomm)
 01002EF01A316000	Brotato	yes	0.2.3		custom		Supported		shaders	Adreno 740 (turnip), Adreno 740 (qualcomm)
 01002F7013224000	Rune Factory 5	yes	0.2.3		unity		Untested		shaders	
 0100300012F2A000	Advance Wars 1+2: Re-Boot Camp	yes	0.2.3		unity		Experimental		fps,shaders	Adreno 740 (turnip)

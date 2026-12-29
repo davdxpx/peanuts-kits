@@ -109,7 +109,7 @@ Machine-readable version: [catalog/game-features.tsv](../../catalog/game-feature
 | Cricket 24 | `010026501B4C6000` | Released | 0.2.3 | - | - | 1.0.0: Supported, 1.2.0: Untested | - | fps, shaders | Adreno 740 (turnip) |
 | CRISIS CORE -FINAL FANTASY VII- REUNION | `01004BC0166CC000` | Released | 0.2.3 | - | - | Supported | - | options, shaders | Adreno 740 (turnip), Adreno 740 (qualcomm), Adreno 840 (turnip) |
 | Cruis'n Blast | `0100B41013C82000` | Released | 0.2.3 | - | - | Supported | - | recommend, shaders | Adreno 740 (turnip) |
-| Cult of the Lamb | `01002E7016C46000` | Released | 0.2.3 | - | 2 | Supported | - | shaders | Adreno 740 (turnip), Adreno 740 (qualcomm) |
+| Cult of the Lamb | `01002E7016C46000` | Released | 0.2.3 | - | 2 | Experimental | - | shaders | Adreno 740 (turnip), Adreno 740 (qualcomm) |
 | Cuphead | `0100A5C00D162000` | Released | 0.2.3 | - | - | Verified | - | shaders | Adreno 740 (turnip), Adreno 740 (qualcomm) |
 | Cytus α | `010063100B2C2000` | Released | 0.2.3 | - | - | Untested | - | shaders | - |
 | DAEMON X MACHINA | `0100B6400CA56000` | Released | 0.2.3 | - | - | Untested | patches | fps, shaders | - |
