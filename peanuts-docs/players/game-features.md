@@ -380,7 +380,7 @@ Machine-readable version: [catalog/game-features.tsv](../../catalog/game-feature
 | Portal 2 | `0100ABD01785C000` | Released | 0.2.3 | - | - | Untested | - | shaders | - |
 | Prince of Persia: The Lost Crown | `0100210019428000` | Released | 0.2.3 | - | 2 | Supported | - | shaders | Adreno 740 (turnip) |
 | Princess Peach: Showtime! | `01007A3009184000` | Released | 0.2.3 | - | 3 | Verified | - | shaders | Adreno 740 (turnip) |
-| Professor Layton and the New World of Steam | `01007E301AA90000` | Released | 0.2.3 | - | - | Experimental | - | fps, shaders | Adreno 740 (turnip) |
+| Professor Layton and the New World of Steam | `01007E301AA90000` | Released | 0.2.3 | - | - | Supported | - | fps, shaders | Adreno 740 (turnip) |
 | Pummel Party | `01007BA01B9B2000` | Released | 0.2.3 | - | - | Supported | - | fps, shaders | Adreno 830 (turnip) |
 | Puppy Cross | `0100A2B013C4E000` | Released | 0.2.3 | - | - | Untested | - | shaders | - |
 | Puyo Puyo Tetris 2 | `010038E011940000` | Released | 0.2.3 | - | - | Supported | - | shaders | Adreno 740 (qualcomm), Adreno 740 (turnip) |
