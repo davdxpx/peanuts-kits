@@ -93,7 +93,7 @@ Machine-readable version: [catalog/game-features.tsv](../../catalog/game-feature
 | Captain Tsubasa: Rise of New Champions | `0100EAE010560000` | Released | 0.2.3 | - | - | Supported | - | fps, shaders | Adreno 825 (turnip), Adreno 740 (turnip), Xclipse 540 (radv) |
 | Cardfight!! Vanguard Dear Days 2 | `0100B6F01DAF6000` | Released | 0.2.3 | - | - | Untested | patches | shaders | - |
 | Castlevania: Belmont's Curse | `0100BA4026E94000` | Released | 0.2.3 | - | - | 1.1.0: Supported, 1.1.4: Untested | - | fps, aspect, shaders | Adreno 740 |
-| Catherine: Full Body | `0100BF00112C0000` | Released | 0.2.3 | - | - | Supported | - | shaders | Adreno 830 (turnip) |
+| Catherine: Full Body | `0100BF00112C0000` | Released | 0.2.3 | - | - | Supported | - | shaders | Adreno 830 (turnip), Adreno 750 (turnip) |
 | Celeste | `01002B30028F6000` | Released | 0.2.3 | - | - | Supported | - | shaders | Adreno 740 (turnip) |
 | Chained Echoes | `0100C510166F0000` | Released | 0.2.3 | - | - | Experimental | - | aspect, shaders | Adreno 740 (turnip) |
 | Circuit Superstars | `010001000EB0C000` | Released | 0.2.3 | - | 3 | Supported | - | shaders | Adreno 650 (turnip) |

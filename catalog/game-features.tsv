@@ -402,7 +402,7 @@ title_id	name	released	min_app	needs	engine	engine_baseline	tested	requirements	
 0100BDE00862A000	Mario Tennis Aces	yes	0.2.3		custom		Supported		online-play,shaders	Adreno 740 (turnip), Adreno 740 (qualcomm)
 0100BDF0197C8000	Once Upon a Katamari	yes	0.2.3		unity		Supported		shaders	Adreno 740 (turnip), Adreno 740 (qualcomm)
 0100BE7013E06000	Ni no Kuni II: Revenant Kingdom	yes	0.2.3		custom		Supported		shaders	Adreno 735 (turnip), Adreno 840 (turnip)
-0100BF00112C0000	Catherine: Full Body	yes	0.2.3		custom		Supported		shaders	Adreno 830 (turnip)
+0100BF00112C0000	Catherine: Full Body	yes	0.2.3		custom		Supported		shaders	Adreno 830 (turnip), Adreno 750 (turnip)
 0100BF500207C000	Bloodstained: Ritual of the Night	yes	0.2.3		ue4		Broken		fps,shaders	Adreno 840 (turnip)
 0100C1101EE5A000	High On Life	yes	0.2.3		ue5	2	Supported		shaders	
 0100C1500B82E000	The World Ends with You -Final Remix-	yes	0.2.3		unity		Untested		shaders	
