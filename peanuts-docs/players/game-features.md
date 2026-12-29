@@ -148,7 +148,7 @@ Machine-readable version: [catalog/game-features.tsv](../../catalog/game-feature
 | DRAGON QUEST III HD-2D Remake | `01003E601E324000` | Released | 0.2.3 | - | - | Supported | - | fps, aspect, shaders | Adreno 740 (turnip) |
 | Dragon Quest Monsters: The Dark Prince | `0100A77018EA0000` | Released | 0.2.3 | - | - | Supported | - | shaders | Adreno 740 (turnip), Adreno 740 (qualcomm) |
 | DRAGON QUEST MONSTERS: The Withered World | `01000F1021FB0000` | Released | 0.2.3 | - | - | Supported | - | fps, shaders | Adreno 740 (turnip) |
-| DRAGON QUEST VII Reimagined | `0100A9D01C446000` | Released | 0.2.3 | - | - | 1.0.0: Untested, 1.1.0: Untested, 1.2.0: Supported | - | fps, shaders | Adreno 750 (turnip), Adreno 840 (turnip) |
+| DRAGON QUEST VII Reimagined | `0100A9D01C446000` | Released | 0.2.3 | - | - | 1.0.0: Untested, 1.1.0: Supported, 1.2.0: Supported | - | fps, shaders | Adreno 750 (turnip), Adreno 840 (turnip), Adreno 740 (turnip) |
 | DRAGON QUEST VII Reimagined (Asian version) | `0100505021440000` | Released | 0.2.3 | - | - | Untested | - | recommend, shaders | - |
 | DRAGON QUEST XI S: Echoes of an Elusive Age - Definitive Edition | `01006C300E9F0000` | Released | 0.2.3 | - | - | 1.0.3: Untested, 1.0.4: Supported | - | fps, shaders | Adreno 740 (turnip) |
 | Dragon's Dogma: Dark Arisen | `010032C00AC58000` | Released | 0.2.3 | - | - | Untested | - | fps, shaders | - |
