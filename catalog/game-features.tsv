@@ -342,7 +342,7 @@ title_id	name	released	min_app	needs	engine	engine_baseline	tested	requirements	
 0100A23026CF6000	Slots & Daggers	yes	0.2.3		unity		Supported		shaders	Adreno 650 (turnip), Adreno 740 (qualcomm)
 0100A250097F0000	DRAGON BALL FighterZ	yes	0.2.3		ue4		Supported	patches	aspect,shaders	Adreno 825 (turnip)
 0100A2B013C4E000	Puppy Cross	yes	0.2.3		custom		Untested		shaders	
-0100A3501946E000	OCTOPATH TRAVELER II	yes	0.2.3		ue4		Supported		fps,shaders	Adreno 740 (qualcomm), Adreno 740 (turnip)
+0100A3501946E000	OCTOPATH TRAVELER II	yes	0.2.3		ue4		Verified		fps,shaders	Adreno 740 (qualcomm), Adreno 740 (turnip), Immortalis-G925 (panvk)
 0100A3900C3E2000	Paper Mario: The Origami King	yes	0.2.3		nintendo		Supported	patches	fps,shaders	Adreno 740 (turnip), Adreno 740 (qualcomm), Adreno 730 (turnip)
 0100A3D008C5C000	Pokémon Scarlet	yes	0.2.3		custom		1.0.0: Untested, 4.0.0: Experimental		fps,shaders,prewarm	Adreno 740 (turnip), Adreno 740
 0100A5C00D162000	Cuphead	yes	0.2.3		unity		Verified		shaders	Adreno 740 (turnip), Adreno 740 (qualcomm)
