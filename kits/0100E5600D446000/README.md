@@ -50,6 +50,6 @@ Preparing on the phone took 7 min 43 s for the three modules, 6 s for the split 
 
 ## Open
 
-- The 32-bit engine of 0.3.0: this kit was not run on it yet. `profile/game.tsv` gets `arch 32` when `kitctl` reads that key.
+- The 32-bit engine of 0.3.0: this kit was not run on it yet.
 - A smoke route, the pipeline keys from a fresh cache.
 - Later parts of the game at 30 fps, docked mode, Qualcomm's driver, other phones.

@@ -5,6 +5,7 @@
 # ---- Identity ----
 title_id	0100E5600D446000
 program_id	0100E5600D446000
+arch	32
 
 # ---- App ----
 name	Ni no Kuni: Wrath of the White Witch
