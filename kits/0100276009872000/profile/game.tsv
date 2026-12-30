@@ -32,3 +32,8 @@ sys_resource	0x0
 # 126 shaders, one BNSH per file: 35 in RomFS (shader/), 91 in main
 shader_groups	/data/=data /shader/=shader
 shader_note	ŌKAMI HD shaders
+
+# ---- Handheld touch ----
+option	DM_TOUCH_ASYNC	Touchscreen brush sampling	Helps the Celestial Brush follow your finger in handheld mode. Requires independent touch sampling in the app. Restart the game to apply.	restart
+# Adreno 740 with Turnip T30 (README.md, Celestial Brush in handheld mode, 3/25 off and 25/25 on).
+recommend	driver.id=18,driver.version=0x06802063,gpu.vendor=0x5143,gpu.device=0x43050a01	option.DM_TOUCH_ASYNC=on

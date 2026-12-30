@@ -17,3 +17,13 @@ game_version = "1.0.0"
 status = "broken"
 tested_on = "2026-11-29"
 notes = "From README.md: Pipeline failure and abort about a minute after start, reproduced twice."
+
+[[device_reports]]
+device = "AYN Thor Pro"
+gpu = "Adreno 740"
+driver = "Turnip T30"
+game_version = "1.0.0"
+status = "playable"
+tested_on = "2026-12-26"
+by = "darth0n3"
+notes = "Custom Android build with PN #1837 and bundled profile. At Inner Hana Valley, 25/25 continuous Celestial Brush strokes with manual activation and 25/25 with automatic activation."

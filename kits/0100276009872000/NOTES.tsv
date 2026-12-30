@@ -1,4 +1,6 @@
 # kit notes	format 1
+version	1.0.3	2026-12-26	0.2.3
+fixed	Adds Touchscreen brush sampling for broken Celestial Brush strokes in handheld mode. Requires an app build with independent touch sampling.	darth0n3
 version	1.0.2	2026-12-20	0.2.3
 changed	Available from Peanuts Native 0.2.3.	davdxpx
 version	1.0.1	2026-12-10	0.2.0	0afef90c3a89faa08ade2135097bf9a6c908e6d660d67c55fe5193876651ec92
