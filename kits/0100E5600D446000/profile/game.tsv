@@ -33,6 +33,7 @@ sys_resource	0x0
 # ---- Options ----
 # the agreement at the first start and the save list are pages of the game's own HTML document (igawa6/peanuts-native#3848)
 option	DM_HTML_PAGES	The game's own pages	Shows the pages the game keeps for its agreement and its save list. Without them it cannot get past its logo. Restart the game to apply.	restart
+# on for every device: without the pages the game stays at its logo. README.md, What it needs
 recommend	any	option.DM_HTML_PAGES=on
 
 # ---- Shader split ----
