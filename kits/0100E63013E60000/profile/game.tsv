@@ -37,3 +37,5 @@ sys_resource	0x5000000
 # the shaders inline in the pak: the engine's (its global shader cache and its own materials) and the game's materials
 shader_groups	#Engine/=engine #Astro/=game
 shader_note	ASTRONEER shaders
+
+online_play	openpak@latest
