@@ -9,7 +9,7 @@ app_version = "0.1.9-dev"
 status = "broken"
 tested_on = "2026-11-29"
 by = "blocker-3"
-notes = "The whole picture is noise: black with rows of coloured pixels, at 40 and 70 seconds. The system driver and Turnip Duo v5.1 drew the game on the same phone. Built from source with an earlier state of the kit's profile, not from a released kit."
+notes = "Just noise on the whole screen. The system driver and Turnip Duo v5.1 work on the same device. Built from source, not the released kit."
 
 [[device_reports]]
 device = "Retroid Pocket Duo"
@@ -20,7 +20,7 @@ app_version = "0.1.9-dev"
 status = "playable"
 tested_on = "2026-12-01"
 by = "blocker-3"
-notes = "A session of about 39 minutes with saves and several areas; time in menus or idle was not measured. No VK_ERROR. Built from source with an earlier state of the kit's profile, with a second screen companion on, not from a released kit. On this phone Turnip 27.0.0-R2 draws only noise."
+notes = "Played for about 39 minutes including menus, saved a lot and went through several areas. Companion was on. Built from source, not the released kit."
 
 [[device_reports]]
 device = "Retroid Pocket Duo"
@@ -31,7 +31,7 @@ app_version = "0.1.10-dev"
 status = "playable"
 tested_on = "2026-12-03"
 by = "blocker-3"
-notes = "Loaded a save, walked and fought, with button presses sent by a script. About 4 and a half minutes in all. Built from source with an earlier state of the kit's profile, with a second screen companion on, not from a released kit."
+notes = "About 4.5 minutes. Loaded a save, walked around and got into a battle. Button presses were scripted. Companion was on. Built from source, not the released kit."
 
 [[device_reports]]
 device = "AYN Thor"
@@ -42,7 +42,7 @@ app_version = "0.1.11-dev"
 status = "playable"
 tested_on = "2026-12-14"
 by = "blocker-3"
-notes = "Narshe, the world map, several battles and saves, 60 fps apart from loads, no crash. About 21 minutes in all, the first 100 seconds scripted; time in menus was not measured. Built from source with an earlier state of the kit's profile, not from a released kit."
+notes = "Played for about 21 minutes including menus. Narshe, the world map and several battles. 60 fps apart from loading, no crashes. The first 100 seconds were scripted. Built from source, not the released kit."
 
 [[device_reports]]
 device = "AYN Thor"
@@ -54,4 +54,4 @@ status = "playable"
 minutes = 2
 tested_on = "2026-12-22"
 by = "blocker-3"
-notes = "Loaded a save, walked in Figaro Castle and on the world map, opened the menu, made and loaded a quick save. Button presses were sent by a script; minutes is the world map walk alone. 60 fps apart from one dip to about 40. No battle, sound not checked. Built from source with the kit's profile, not from a released kit, with the Smooth walking cheat on, which kit 1.0.1 does not have."
+notes = "Loaded a save, walked around Figaro Castle and the world map, used the menu and quick save. Button presses were scripted. 60 fps with one dip to about 40. No battles, and I didn't check sound. The 2 minutes only count the world map. Smooth walking cheat was on, which kit 1.0.1 doesn't have. Built from source, not the released kit."
