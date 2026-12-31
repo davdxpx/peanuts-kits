@@ -1,0 +1,5 @@
+# kit notes	format 1
+known	Played on one Android phone (Turnip) for 27 minutes only. There can be short stutters, and longer ones when a new area loads.
+known	In the Version 2 expansion, some scenery can be missing: the app does not read the shaders of its add-on yet.
+version	1.0.0	2026-12-23	0.2.3
+new	Builds version 2.0.1.	Gh107
