@@ -1,2 +1,6 @@
 # kit notes	format 1
+known	App 0.2.3 cannot build this game on the phone. It waits for a change in the app (peanuts-native#2557).
+version	1.0.1	2026-12-28	0.2.3
+changed	Plays at the game's own 30 fps.	Dooode
+changed	New memory settings, played on a device.	Dooode
 version	1.0.0	2026-12-25	0.2.3

@@ -3,17 +3,17 @@ driver_rules = []
 options = []
 
 [engine]
-family = "ue4"
-preset = "ue4_v1"
+family = "ue5"
+preset = "ue5_v1"
 
 [memory]
-mem_reserve = 69524783104
-mem_alias = 68853694464
+mem_reserve = 69390565376
+mem_alias = 68719476736
 sys_resource = 83886080
 app_pool = 3444572160
 mem_stack = 268435456
 mem_used = 67108864
-address_space_bits = 36
+address_space_bits = 39
 stdalloc_cap = 0
 mem_map_limit = true
 
@@ -21,7 +21,7 @@ mem_map_limit = true
 fps_limit = 0
 fps_limit_max = 0
 fps_limit_min = 0
-fps_target = 0
+fps_target = 30
 fps_modes = []
 present_interval = "game"
 fps_limit_present = false
@@ -82,11 +82,11 @@ thermal_cap_30fps = false
 [metadata]
 title_id = "0100182014022000"
 program_id = "0100182014022000"
-name = "Grand Theft Auto: Vice City – The Definitive Edition"
+name = "Grand Theft Auto: Vice City - The Definitive Edition"
 package = "v524288"
 romfs_marker = "Gameface/Content/Paks/pakchunk0-Switch.pak"
-shader_note = "Grand Theft Auto: Vice City – The Definitive Edition shaders"
-baseline = 0
+shader_note = "Grand Theft Auto: Vice City - The Definitive Edition shaders (Unreal Engine 4, update 1.0.8)"
+baseline = 3
 builds = ["v524288\t1.0.8\tmain=9151e53ee514b03aa85bb950ead11e09\tsubsdk0=84e50460493a12f26100e5150fbff271\tsdk=d9add76fc264863d85fbbd1d70076c76"]
 android_builds = []
 cheats = []
