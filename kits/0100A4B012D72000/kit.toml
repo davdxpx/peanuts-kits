@@ -22,7 +22,7 @@ romfs_marker = "Data/data.unity3d"
 [builds."1.2.0"]
 main = "936ac45ef07b7085b94af256171d0c22"
 sdk = "e8cdceb1e77a8465fe20f21928e8d296"
-status = "untested"
+status = "supported"
 shaders = "base"
 
 [capabilities]
