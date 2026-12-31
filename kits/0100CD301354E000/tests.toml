@@ -1,0 +1,19 @@
+format = "pnk-tests/1"
+
+[[device_reports]]
+device = "OnePlus Pad 2"
+gpu = "Adreno 750"
+driver = "Turnip 26.0.0-R2"
+game_version = "2.2.0"
+status = "playable"
+tested_on = "2026-12-31"
+notes = "peanuts-native 0.2.3, default settings (SGSR 1, 60 fps). 15 min (54,000 frames) past first scene, steady 60.0 fps (p50 16.67 ms, slowest 82.65 ms), peak footprint 2,138 MiB, 0 crashes, save commits working."
+
+[[device_reports]]
+device = "OnePlus Pad 2"
+gpu = "Adreno 750"
+driver = "Qualcomm 512.762.41"
+game_version = "2.2.0"
+status = "playable"
+tested_on = "2026-12-31"
+notes = "peanuts-native 0.2.3, default settings (SGSR 1, 60 fps). 1.75 min (6,300 frames) check, steady 60.0 fps (p50 16.67 ms, slowest 67.61 ms), peak footprint 783 MiB, 0 crashes."
