@@ -1,0 +1,38 @@
+# Game profile of Chicory: A Colorful Tale (Switch, update 1.0.4 = v262144)
+# GameMaker Studio 2 (LLVM-Switch YYC runner, game.win 441 MB + audiogroup1..9.dat + 363 Ogg audio files), SDK 13.3.0.
+# Renders with OpenGL through EGL (main imports EGL and resolves GL via eglGetProcAddress; handled by vka_gl.c on Android),
+# so subsdk0 (NintendoSDK_OpenGL) is not loaded; subsdk1 (NintendoSDK_movie) is loaded.
+
+# ---- Identity ----
+title_id	0100DEC01622A000
+program_id	0100DEC01622A000
+
+# ---- App ----
+name	Chicory: A Colorful Tale
+
+# ---- Versions ----
+build	v262144	1.0.4	main=5d58ce70122f7024ca79114e036239b3	subsdk1=7e9f31f59e001cf5d9b546ffb233f480	sdk=2bf3519216f5b9d3e8ce26863c2e98b6
+package	v262144
+shader_versions	v262144
+
+# ---- Files ----
+# subsdk0 (NintendoSDK_OpenGL) is not loaded; the host GL/EGL layer answers main's EGL imports
+modules	main subsdk1 sdk
+romfs_marker	game.win
+zip_store	.dat:.ogg:.png:.win
+
+# ---- Memory ----
+mem_reserve	0x100000000
+mem_alias	0x10000000
+mem_stack	0x10000000
+app_pool	0xCD500000
+address_space	39
+sys_resource	0x0
+
+# ---- Shader split ----
+shader_groups	/=romfs
+shader_note	Chicory: A Colorful Tale has no NVN shaders (GameMaker OpenGL/EGL; GLSL shaders compile via vka_gl.c on Android)
+
+# ---- After the rewrite ----
+# used memory for the rewritten modules (91.2 MiB without bss -> 96.0 MiB from profile_guess.mem_used)
+mem_used	0x6000000
