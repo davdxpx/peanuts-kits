@@ -1,0 +1,4 @@
+# kit notes	format 1
+known	Rewriting main+0x194af8c needs the open rewriter fix (igawa6/peanuts-native#3161 / #3639); Turnip is recommended over the Qualcomm system driver on Adreno 750.
+version	1.0.0	2026-12-23	0.2.3
+new	Builds base 1.0.0 (v0) at 60 fps with the shared Unreal frame limiter and Turnip driver recommendation.	delusional-png
