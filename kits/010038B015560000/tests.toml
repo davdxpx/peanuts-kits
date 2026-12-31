@@ -8,3 +8,25 @@ game_version = "1.5.0"
 status = "menus"
 minutes = 9
 notes = "From README.md: Reached the first battle turn at Orbonne at 59.5 fps, no crash in 9 minutes."
+
+[[device_reports]]
+device = "AYN Odin 2 Portal"
+gpu = "Adreno 740"
+driver = "Qualcomm 512.676.53"
+game_version = "1.5.1"
+status = "playable"
+minutes = 1
+tested_on = "2026-12-27"
+by = "Dacheng-Wang"
+notes = "Zeklaus Desert battle via direct NSP with Eden save at 59.9 fps (1.6 min in frame loop; dev build with DM_VK_IMG_DECL=2, pd_gfx_forget, tex_cpu_write_inval_locked, and sameMapKeys); intact frosted HUD backdrop, zero sprite swaps, 0 [RED] lines."
+
+[[device_reports]]
+device = "AYN Odin 2 Portal"
+gpu = "Adreno 740"
+driver = "Turnip 27.0.0-R2"
+game_version = "1.5.1"
+status = "playable"
+minutes = 2
+tested_on = "2026-12-27"
+by = "Dacheng-Wang"
+notes = "Loaded Zeklaus Desert battle save at 59.6 to 59.9 fps (2.3 min in frame loop; dev build with tex_cpu_write_inval_locked and sameMapKeys); zero sprite swaps, 0 [RED] lines."

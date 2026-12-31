@@ -178,7 +178,7 @@ Machine-readable version: [catalog/game-features.tsv](../../catalog/game-feature
 | FINAL FANTASY IV (Pixel Remaster) | `01004B301415A000` | Released | 0.2.3 | - | - | Supported | - | shaders | Adreno 740 (turnip) |
 | FINAL FANTASY RESONANCE | `0100606026F12000` | Released | 0.2.3 | - | - | Supported | - | fps, aspect, shaders, prewarm | Adreno 650 (turnip) |
 | FINAL FANTASY RESONANCE (Asian release) | `0100B8A026F14000` | Released | 0.2.3 | - | - | Supported | - | fps, shaders | Adreno 830 (turnip), Adreno 830 (qualcomm) |
-| FINAL FANTASY TACTICS - The Ivalice Chronicles | `010038B015560000` | Released | 0.2.3 | - | 1 | 1.2.0: Untested, 1.4.0: Untested, 1.5.0: Experimental | patches, extra-py | shaders | Adreno 740 (turnip) |
+| FINAL FANTASY TACTICS - The Ivalice Chronicles | `010038B015560000` | Released | 0.3.0 | shaders.same-map-keys | 1 | 1.2.0: Untested, 1.4.0: Untested, 1.5.0: Experimental, 1.5.1: Supported | patches, extra-py | shaders | Adreno 740 (turnip), Adreno 740 (qualcomm) |
 | FINAL FANTASY V | `0100AA201415C000` | Released | 0.2.3 | - | - | Untested | - | shaders | - |
 | FINAL FANTASY VI (Pixel Remaster) | `0100AA001415E000` | Released | 0.2.3 | - | - | Untested | - | shaders | - |
 | FINAL FANTASY VIII Remastered | `01008B900DC0A000` | Released | 0.2.3 | - | - | Broken | - | shaders | Adreno 740 (turnip) |

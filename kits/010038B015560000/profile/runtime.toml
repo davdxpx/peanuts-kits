@@ -83,7 +83,7 @@ thermal_cap_30fps = false
 title_id = "010038B015560000"
 program_id = "010038B015560000"
 name = "FINAL FANTASY TACTICS - The Ivalice Chronicles"
-package = "v458752"
+package = "v524288"
 romfs_marker = "resources/release/master/system/ffto/fftpack.en.bin"
 shader_note = "FINAL FANTASY TACTICS - The Ivalice Chronicles shaders"
 baseline = 1
@@ -91,6 +91,7 @@ builds = [
     "v262144\t1.2.0\tmain=aaaa1ed3b0a458d66ab322e166622286\tsdk=d83a56a5558798414c78ec722867a7da",
     "v393216\t1.4.0\tmain=3cfd457814dd647f4cd0f0ae9f9454d2\tsdk=d83a56a5558798414c78ec722867a7da",
     "v458752\t1.5.0\tmain=1516af3dbe60fd3f206e2e11cbed46a2\tsdk=d83a56a5558798414c78ec722867a7da",
+    "v524288\t1.5.1\tmain=ace351a145c07a51f8e239666640a0d8\tsdk=d83a56a5558798414c78ec722867a7da",
 ]
 android_builds = []
 cheats = []

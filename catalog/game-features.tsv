@@ -114,7 +114,7 @@ title_id	name	released	min_app	needs	engine	engine_baseline	tested	requirements	
 010036B0034E4000	Super Mario Party	no	0.3.0	hid.vibration-session	custom		Supported		shaders	Adreno 740
 010036E00FB20000	The Great Ace Attorney Chronicles	yes	0.2.3		custom		Supported		shaders	Adreno 830 (turnip), Adreno 740 (turnip)
 010038600B27E000	Bastion	yes	0.2.3		custom		Supported		shaders	Adreno 830 (turnip)
-010038B015560000	FINAL FANTASY TACTICS - The Ivalice Chronicles	yes	0.2.3		custom	1	1.2.0: Untested, 1.4.0: Untested, 1.5.0: Experimental	patches,extra-py	shaders	Adreno 740 (turnip)
+010038B015560000	FINAL FANTASY TACTICS - The Ivalice Chronicles	yes	0.3.0	shaders.same-map-keys	custom	1	1.2.0: Untested, 1.4.0: Untested, 1.5.0: Experimental, 1.5.1: Supported	patches,extra-py	shaders	Adreno 740 (turnip), Adreno 740 (qualcomm)
 010038C00EC34000	UNDER NIGHT IN-BIRTH Exe:Late[cl-r]	yes	0.2.3		custom		Untested		shaders	
 010038E011940000	Puyo Puyo Tetris 2	yes	0.2.3		custom		Supported		shaders	Adreno 740 (qualcomm), Adreno 740 (turnip)
 010038E016264000	MEGAMAN BATTLE NETWORK LEGACY COLLECTION Vol.1	yes	0.2.3		custom		Untested		recommend,shaders	
