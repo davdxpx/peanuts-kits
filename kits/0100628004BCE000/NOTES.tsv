@@ -1,0 +1,7 @@
+# kit notes	format 1
+known	Work in progress: only the first area was played, on one phone.
+known	The menus do not work.
+known	Text and voices can be missing in a conversation.
+known	Needs a newer version of the app than 0.2.3: older ones freeze or crash at the start.
+version	1.0.0	2026-12-23	0.2.3
+new	Builds version 1.0.1.	Gh107
