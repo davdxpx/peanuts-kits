@@ -1,0 +1,13 @@
+format = "pnk-tests/1"
+
+[[device_reports]]
+device = "Samsung Galaxy S25 Ultra"
+gpu = "Adreno 830"
+driver = "Turnip T31v2"
+game_version = "1.0.12"
+status = "playable"
+minutes = 11
+tested_on = "2026-12-15"
+log = "https://github.com/user-attachments/files/36387464/dos2-s25ultra-turnip-t31v2-evidence.zip"
+by = "danividanivi"
+notes = "11.4 min opening ship play at 60 fps (57.5 fps median, p50 16.65 ms, p95 19.34 ms, 0 [RED], 0 missing shaders, 209 pipelines / 204 prewarm keys, 31 saves, 1,803 MiB peak); tested on pre-0.2.3 test build carrying igawa6/peanuts-native#3227 and #3228."

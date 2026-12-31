@@ -1,0 +1,36 @@
+format = "pnk/1"
+id = "peanuts/010027400cdc6000"
+title_id = "010027400CDC6000"
+name = "Divinity: Original Sin 2 - Definitive Edition"
+version = "1.0.0"
+released = "2026-12-26"
+authors = ["danividanivi"]
+license = "GPL-3.0-only"
+source = "https://github.com/davdxpx/peanuts-kits/tree/main/kits/010027400CDC6000"
+
+[abi]
+core_api = 2
+min_app = "0.2.3"
+profile_schema = 8
+shader_chain = 2
+engine_baseline = 3
+
+[game]
+program_id = "010027400CDC6000"
+engine = "custom"
+romfs_marker = "Data/SharedSounds.pak"
+
+[builds."1.0.12"]
+main = "4979b200d53bb282e0d11871613286da"
+sdk = "230994acc1eb0f13878dd155361beff3"
+status = "supported"
+shaders = "base"
+
+[capabilities]
+runtime_tuning = true
+typed_patches = false
+raw_code_cuts = false
+content_recipes = false
+native_screen_fill = false
+custom_readers = false
+anchors = false
