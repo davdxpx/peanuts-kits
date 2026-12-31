@@ -1,0 +1,8 @@
+# kit notes	format 1
+known	Played on one device only (Retroid Pocket Nova, 8 GB, Turnip driver).
+known	With Full resolution on, 40 and 60 fps fall to about 36 in parts of the prison. 30 fps is recommended.
+known	With Full resolution on in Console mode, a wheat field in the city runs at about 27 fps instead of 30.
+known	Memory use grows as you visit new areas, until you restart the game.
+known	Played into chapter 2 only.
+version	1.0.0	2026-12-25	0.2.3
+new	Builds update 1.0.2, with frame rate caps of 30 (the default, the game's own rate in the field), 40 and 60 fps. Options: Full resolution, Draw distance and Anisotropic 8x.	buinghia98

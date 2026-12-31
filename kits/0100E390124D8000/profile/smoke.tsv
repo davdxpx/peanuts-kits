@@ -1,0 +1,4 @@
+# Phone only. An empty save, no presses: the logos and the title. On a Retroid Pocket Nova (Turnip) an empty save had presented frame 2064, on the title, 38 s after the start at the 60 fps cap; at the default 30 fps cap a run with a save was at frame 760, also on the title, after 29 s.
+android_save	new
+android_secs	50
+android_reach	900@45

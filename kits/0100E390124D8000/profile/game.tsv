@@ -1,0 +1,81 @@
+# Ys IX: Monstrum Nox (US), Switch update 1.0.2 (v131072), SDK 11.4.3, NVN. The engine of Falcom's Ys VIII and IX (.it3 models, .xtx textures) in NIS America's Switch port
+# (its own engine layer: VfsArchive, FAudio). Not the fdk engine of Ys X. Format: see games/README.md
+title_id	0100E390124D8000
+program_id	0100E390124D8000
+name	Ys IX: Monstrum Nox
+ipa	Ys-IX-Monstrum-Nox.ipa
+app_category	public.app-category.role-playing-games
+
+build	v131072	1.0.2	main=2b2967745a4c4098c199076868f52320	subsdk0=507f19d1240d09d00992248e8a0fd77e	sdk=2d369d9999e3e10e665106f840ffff9b
+package	v131072
+shader_versions	v131072
+# subsdk0 is NintendoSDK_movie (WebM movies). subsdk1 is GLSLC, which main does not import (its shaders are precompiled), so it is not loaded. The host supplies rtld.
+modules	main subsdk0 sdk
+romfs_marker	data.vfs
+zip_store	.ogg:.png:.vfs:.webm
+
+# The NPDM declares no system resource (no virtual address memory); main sets a heap (QueryMemoryInfo, SetMemoryHeapSize). The usual partition for such a game
+# (games/profile_guess.py): a 4 GB block, its heap region 3328 MB, the default stack region and pool. The game ran with it (README.md, "Memory").
+mem_reserve	0x100000000
+mem_alias	0x10000000
+sys_resource	0x0
+
+# Nearly all game data is in one archive, data.vfs (VFS3 version 16 in Falcom's layout: peanuts-docs/reference/shaders.md, "Falcom VFS3 archives without dictionaries").
+# Its 189 .shd members are GLSLC outputs; no other member and no code module holds any. The split labels each member with its folder path, so the inner folders come first:
+# usershd/ and custom/ (with custom/hanabi/) are the game's, the rest of nxshader/ the engine's (README.md, "Shaders and Fast Prepare").
+shader_groups	/nxshader/usershd/=game /nxshader/custom/=game /nxshader/=engine
+shader_note	Ys IX: Monstrum Nox shaders
+
+# The game paces itself only by the present interval it sets: 2 in the field and in cutscenes, 1 on the title and in menus (18 nvnWindowSetPresentInterval sites, for example
+# main+0x36dee4 and +0x371f98). It has no frame limiter of its own and no target-rate variable. Its clock is the measured time: the frame-end function (main+0x4a3904) takes
+# the time since the last frame in whole ms, clamped to [1, 100], and the field loop (main+0x28273c) runs 1 or 2 logic ticks of 1/60 s from it, so game time follows real time
+# at 30, 40 and 60 (README.md, "Frame rate"). The host shows a frame on each refresh of its own tick and its frame limit holds the cap; Game owned keeps the game's interval.
+# 30 by default, the game's own field rate.
+present_interval	display
+fps_limit	30
+# Not below 30: a frame runs at most 2 logic ticks, and one of 39.6 ms or more only 1 (main+0x28273c), so at 20 fps the game would run at a third of its speed.
+fps_limit_min	30
+fps_modes	30,40,60
+# The game steps by measured time in a way the host cannot see (above), so the audio follower counts real time between frames, not frames: the sound keeps real time also
+# when frames come late (README.md, "Audio").
+audio_clock	own
+
+# The size of the 3D scene, kept at [main+0x77e158/15c]. Only two places store it, the mode change (main+0x485bc0) and the start (+0x4963f0), each as "window height 1080 ?
+# 1280x720 : 960x540" (cmp #0x438; csel eq). The option sets both operand pairs to the window size: docked 1920x1080 (was 1280x720), handheld 1280x720 (was 960x540).
+# Off: the game as shipped (README.md, "Resolution").
+option	DM_YS9_RES_NATIVE	Full resolution	3D at screen resolution, sharper but heavier.	restart
+option_patch	DM_YS9_RES_NATIVE	2b2967745a4c4098c199076868f52320	0x485bd4	0aa08052	0af08052
+option_patch	DM_YS9_RES_NATIVE	2b2967745a4c4098c199076868f52320	0x485be0	0b5a8052	0b878052
+option_patch	DM_YS9_RES_NATIVE	2b2967745a4c4098c199076868f52320	0x49641c	08a08052	08f08052
+option_patch	DM_YS9_RES_NATIVE	2b2967745a4c4098c199076868f52320	0x496430	095a8052	09878052
+option_patch	DM_YS9_RES_NATIVE	2b2967745a4c4098c199076868f52320	0x485bd0	09788052	09a08052
+option_patch	DM_YS9_RES_NATIVE	2b2967745a4c4098c199076868f52320	0x485bdc	8a438052	0a5a8052
+option_patch	DM_YS9_RES_NATIVE	2b2967745a4c4098c199076868f52320	0x496400	09788052	09a08052
+option_patch	DM_YS9_RES_NATIVE	2b2967745a4c4098c199076868f52320	0x49642c	88438052	085a8052
+# Recommended on: on the test phone the docked scene at 1920x1080 held 30 fps with every frame at 33.3 ms, GPU busy p90 at most 19.4 ms, and was clearly sharper
+# (README.md, "Resolution").
+recommend	any	option.DM_YS9_RES_NATIVE=on
+# The rate the 1920x1080 scene was measured at: 30 fps, every frame at 33.3 ms (README.md, "Frame rate" and "Resolution").
+recommend	any	fps_cap=30
+
+# The level-of-detail distance of map objects and models: the base radius 10.0 (fmov s1, #10.0) at its three init sites (lodradius.tbb map placement main+0xfd528, model load
+# from bounds +0x5261b4, a third init path +0x37e8f8), times 1.5, 2 or 3. One choice: the members share the three words, and a start takes one member at most
+# (README.md, "Graphics options").
+option_group	ys9_draw	Draw distance	How far detailed models are drawn.
+option	DM_YS9_LOD_HIGH	High	Draws detailed models 1.5 times as far away.	restart group=ys9_draw
+option	DM_YS9_LOD_VHIGH	Very high	Draws detailed models two times as far away.	restart group=ys9_draw
+option	DM_YS9_LOD_ULTRA	Ultra	Draws detailed models three times as far away.	restart group=ys9_draw
+option_patch	DM_YS9_LOD_HIGH	2b2967745a4c4098c199076868f52320	0xfd528	0190241e	01d0251e
+option_patch	DM_YS9_LOD_HIGH	2b2967745a4c4098c199076868f52320	0x5261b4	0190241e	01d0251e
+option_patch	DM_YS9_LOD_HIGH	2b2967745a4c4098c199076868f52320	0x37e8f8	0190241e	01d0251e
+option_patch	DM_YS9_LOD_VHIGH	2b2967745a4c4098c199076868f52320	0xfd528	0190241e	0190261e
+option_patch	DM_YS9_LOD_VHIGH	2b2967745a4c4098c199076868f52320	0x5261b4	0190241e	0190261e
+option_patch	DM_YS9_LOD_VHIGH	2b2967745a4c4098c199076868f52320	0x37e8f8	0190241e	0190261e
+option_patch	DM_YS9_LOD_ULTRA	2b2967745a4c4098c199076868f52320	0xfd528	0190241e	01d0271e
+option_patch	DM_YS9_LOD_ULTRA	2b2967745a4c4098c199076868f52320	0x5261b4	0190241e	01d0271e
+option_patch	DM_YS9_LOD_ULTRA	2b2967745a4c4098c199076868f52320	0x37e8f8	0190241e	01d0271e
+
+# The sampler's largest anisotropy (main+0x64bdbc, csel w23, w9, w10, lo becomes orr w23, w9, #8): every sampler the game makes asks for at least 8x (README.md,
+# "Graphics options").
+option	DM_YS9_ANISO	Anisotropic 8x	Sharper ground textures at a low view angle.	restart
+option_patch	DM_YS9_ANISO	2b2967745a4c4098c199076868f52320	0x64bdbc	37318a1a	37011d32
