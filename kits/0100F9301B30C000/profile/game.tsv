@@ -1,0 +1,39 @@
+# Umamusume: Pretty Derby – Party Dash (Arc System Works' own engine on NVN, SDK 17.5.6), 1.0.5.
+# RomFS: loose files: .pac archives, BNSH shader files under data/shader, MP4 movies, JSON tables.
+# The memory rows are the survey's guess (peanuts-docs/reference/game-profile.md); one session of about 12 minutes ran with them, no limit was measured.
+
+# ---- Identity ----
+title_id	0100F9301B30C000
+program_id	0100F9301B30C000
+
+# ---- App ----
+name	Umamusume: Pretty Derby – Party Dash
+ipa	UmamusumePartyDash.ipa
+app_category	public.app-category.action-games
+
+# ---- Versions ----
+build	v327680	1.0.5	main=ccd6d155ee70019324311cfe9424ec6c	subsdk0=540b08ec046f39a50014ed6cd9117eb9	sdk=38873c89d24e5d11020e8d0aafe51cab
+package	v327680
+shader_versions	v327680
+
+# ---- Files ----
+# every module main imports from; subsdk0 is Nintendo's movie library (NintendoSDK_movie 17.5.6)
+modules	main subsdk0 sdk
+romfs_marker	data/common/ch_b/cmn_ch_b.pac
+zip_store	.hip:.mp4:.pac:.metallib
+
+# ---- Memory ----
+# guess: main sets a heap of at most the pool less 64 MB, a 3328 MB heap region
+mem_reserve	0x100000000
+# guess
+mem_alias	0x10000000
+# the three rewritten modules take 65.3 MiB, more than the default 64 MB; 70 MB is what profile_guess.py makes of them (as Age of Calamity, which did not boot without it)
+mem_used	0x4600000
+# the NPDM declares 0 MB of system resource
+sys_resource	0x0
+# the NPDM declares a 39-bit address space
+address_space	39
+
+# ---- Shader split ----
+shader_groups	/data/=data /tss/=tss
+shader_note	Umamusume: Pretty Derby – Party Dash shaders
