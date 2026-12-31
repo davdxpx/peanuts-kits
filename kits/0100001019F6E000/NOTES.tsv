@@ -1,0 +1,6 @@
+# kit notes	format 1
+known	With the phone's own Qualcomm GPU driver the game has crashed in races and on the World Tour map. Use a Turnip driver.
+known	The countdown "1" sometimes stays on screen after GO (5 of 80 race starts in a test). Pausing and resuming the race removed it.
+known	Played on one device (Retroid Pocket Nova), in the World Tour regions Florida, Vermont and California.
+version	1.0.0	2026-12-23	0.2.3
+new	Builds update 1.6.9, with frame rate caps from 20 to 120 fps (60 fps is the default) and a Full screen option that fills the screen together with Display Fill.	buinghia98
