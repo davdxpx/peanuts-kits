@@ -1,0 +1,35 @@
+format = "pnk/1"
+id = "peanuts/01004890117b2000"
+title_id = "01004890117B2000"
+name = "A Short Hike"
+version = "1.0.0"
+released = "2026-12-24"
+authors = ["Alliance-Sky"]
+license = "GPL-3.0-only"
+source = "https://github.com/davdxpx/peanuts-kits/tree/main/kits/01004890117B2000"
+
+[abi]
+core_api = 2
+min_app = "0.2.3"
+profile_schema = 8
+shader_chain = 2
+
+[game]
+program_id = "01004890117B2000"
+engine = "unity"
+romfs_marker = "Data/sharedassets2.assets"
+
+[builds."1.9.211"]
+main = "a09a7fe78f579b4ca7f97b8a8b9c27cf"
+sdk = "e8cdceb1e77a8465fe20f21928e8d296"
+status = "supported"
+shaders = "base"
+
+[capabilities]
+runtime_tuning = true
+typed_patches = false
+raw_code_cuts = false
+content_recipes = false
+native_screen_fill = false
+custom_readers = false
+anchors = false
