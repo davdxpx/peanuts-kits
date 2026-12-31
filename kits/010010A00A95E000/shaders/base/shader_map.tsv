@@ -1,0 +1,1536 @@
+# kind: evidence  010010A00A95E000 shaders (Unity Shader / GLSLC in RomFS + main) → control section + code area keys (packer/shader_split.py)
+# column 5 records where each key first appears; no PC shader pairing supplied
+package	index	stage	dm_ctl_sha16	source
+vs_data.bin	0	vertex	156ad3716522a12b	/Data/Resources/unity default resources#GUI/Text Shader#var19.0
+vs_data.bin	1	vertex	7720d3d666f0076d	/Data/Resources/unity default resources#GUI/Text Shader#var19.1
+vs_data.bin	2	vertex	73a606790f8c7743	/Data/Resources/unity default resources#GUI/Text Shader#var19.2
+ps_data.bin	0	pixel	98b87efaeed8a610	/Data/Resources/unity default resources#GUI/Text Shader#var19.4
+ps_data.bin	1	pixel	dc059939e8d15c1e	/Data/Resources/unity default resources#GUI/Text Shader#var19.5
+ps_data.bin	2	pixel	0b9e02aa3812276b	/Data/Resources/unity default resources#GUI/Text Shader#var19.6
+vs_data.bin	3	vertex	aab90214282e1041	/Data/Resources/unity default resources#Hidden/FrameDebuggerRenderTargetDisplay#var19.0
+ps_data.bin	3	pixel	08cc53e840082bd9	/Data/Resources/unity default resources#Hidden/FrameDebuggerRenderTargetDisplay#var19.1
+vs_data.bin	4	vertex	9ff948eeb0068a41	/Data/Resources/unity default resources#Hidden/FrameDebuggerRenderTargetDisplay#var19.2
+ps_data.bin	4	pixel	88a98966570fccbd	/Data/Resources/unity default resources#Hidden/FrameDebuggerRenderTargetDisplay#var19.3
+vs_data.bin	5	vertex	294d4aac5f52bc6e	/Data/Resources/unity default resources#Hidden/FrameDebuggerRenderTargetDisplay#var19.4
+ps_data.bin	5	pixel	6fb8d0bbdcfafdcd	/Data/Resources/unity default resources#Hidden/FrameDebuggerRenderTargetDisplay#var19.5
+vs_data.bin	6	vertex	fe2232f052ac0852	/Data/Resources/unity default resources#Hidden/Internal-Colored#var19.0
+vs_data.bin	7	vertex	5483b5a1fc4be4de	/Data/Resources/unity default resources#Hidden/Internal-Colored#var19.1
+vs_data.bin	8	vertex	9e48b3691034ae52	/Data/Resources/unity default resources#Hidden/Internal-Colored#var19.2
+ps_data.bin	6	pixel	231578a4339e9b57	/Data/Resources/unity default resources#Hidden/Internal-Colored#var19.4
+ps_data.bin	7	pixel	5e3d44a4aa940ba1	/Data/Resources/unity default resources#Hidden/Internal-Colored#var19.5
+ps_data.bin	8	pixel	df7f5281bcf40681	/Data/Resources/unity default resources#Hidden/Internal-Colored#var19.6
+vs_data.bin	9	vertex	9621a46dfbaecf3d	/Data/Resources/unity default resources#Hidden/InternalClear#var19.0
+vs_data.bin	10	vertex	a2320fd49fef065b	/Data/Resources/unity default resources#Hidden/InternalClear#var19.1
+vs_data.bin	11	vertex	7436624eb419c779	/Data/Resources/unity default resources#Hidden/InternalClear#var19.2
+ps_data.bin	9	pixel	e84b1de2dee61a47	/Data/Resources/unity default resources#Hidden/InternalClear#var19.4
+ps_data.bin	10	pixel	69f0266e7f5e2e54	/Data/Resources/unity default resources#Hidden/InternalClear#var19.5
+ps_data.bin	11	pixel	200b085e995e1bc7	/Data/Resources/unity default resources#Hidden/InternalClear#var19.6
+vs_data.bin	12	vertex	99b01c6155e64098	/Data/Resources/unity default resources#Hidden/InternalErrorShader#var19.0
+vs_data.bin	13	vertex	ae98c9db9438d02f	/Data/Resources/unity default resources#Hidden/InternalErrorShader#var19.1
+vs_data.bin	14	vertex	6e82d94cde660e20	/Data/Resources/unity default resources#Hidden/InternalErrorShader#var19.2
+ps_data.bin	12	pixel	0486a1690750780c	/Data/Resources/unity default resources#Hidden/InternalErrorShader#var19.4
+ps_data.bin	13	pixel	3a777bada45d5ffe	/Data/Resources/unity default resources#Hidden/InternalErrorShader#var19.5
+ps_data.bin	14	pixel	0db2326708b88eb4	/Data/Resources/unity default resources#Hidden/InternalErrorShader#var19.6
+cs_data.bin	0	compute	0ba791e1185cd93f	/Data/Resources/unity default resources#internalskinning#main.0
+cs_data.bin	1	compute	30157e2cb57d3da6	/Data/Resources/unity default resources#internalskinning#main.0
+cs_data.bin	2	compute	4f12d0d5e16750c3	/Data/Resources/unity default resources#internalskinning#main.0
+cs_data.bin	3	compute	57f887740cd632dd	/Data/Resources/unity default resources#internalskinning#main.0
+cs_data.bin	4	compute	6484f52a4e5e1c7a	/Data/Resources/unity default resources#internalskinning#main.0
+cs_data.bin	5	compute	6e9e53049cfcb19c	/Data/Resources/unity default resources#internalskinning#main.0
+cs_data.bin	6	compute	941b0b4e05cc3ade	/Data/Resources/unity default resources#internalskinning#main.0
+cs_data.bin	7	compute	a5eb1af15b8cc116	/Data/Resources/unity default resources#internalskinning#main.0
+cs_data.bin	8	compute	be04c3e68cf3db09	/Data/Resources/unity default resources#internalskinning#main.0
+cs_data.bin	9	compute	de77e62df2971f59	/Data/Resources/unity default resources#internalskinning#main.0
+cs_data.bin	10	compute	f97747647dfec6a9	/Data/Resources/unity default resources#internalskinning#main.0
+cs_data.bin	11	compute	fdc8e7649f1ff9b7	/Data/Resources/unity default resources#internalskinning#main.0
+vs_data.bin	15	vertex	363a694f2f70f6a9	/Data/Resources/unity_builtin_extra#Hidden/BlendPalettes#var19.0
+ps_data.bin	15	pixel	8e09b2629efa5963	/Data/Resources/unity_builtin_extra#Hidden/BlendPalettes#var19.1
+vs_data.bin	16	vertex	f2e9e99ba02ab818	/Data/Resources/unity_builtin_extra#Hidden/BlitCopy#var19.0
+ps_data.bin	16	pixel	77f20ce77a8130f1	/Data/Resources/unity_builtin_extra#Hidden/BlitCopy#var19.1
+vs_data.bin	17	vertex	537e22ccc4a5528d	/Data/Resources/unity_builtin_extra#Hidden/BlitCopyDepth#var19.0
+ps_data.bin	17	pixel	682eb6e389798296	/Data/Resources/unity_builtin_extra#Hidden/BlitCopyDepth#var19.1
+vs_data.bin	18	vertex	6c98fc6ed2d523b7	/Data/Resources/unity_builtin_extra#Hidden/BlitCopyWithDepth#var19.0
+ps_data.bin	18	pixel	d506786a9bc36271	/Data/Resources/unity_builtin_extra#Hidden/BlitCopyWithDepth#var19.1
+vs_data.bin	19	vertex	ad5c45273f3bdcfc	/Data/Resources/unity_builtin_extra#Hidden/BlitToDepth#var19.0
+ps_data.bin	19	pixel	6e182a99ccd68b3e	/Data/Resources/unity_builtin_extra#Hidden/BlitToDepth#var19.1
+vs_data.bin	20	vertex	92b1fe3ea67a0fb9	/Data/Resources/unity_builtin_extra#Hidden/BlitToDepth_MSAA#var19.0
+ps_data.bin	20	pixel	727aea928f092206	/Data/Resources/unity_builtin_extra#Hidden/BlitToDepth_MSAA#var19.1
+vs_data.bin	21	vertex	7f459e2b4ff59ac7	/Data/Resources/unity_builtin_extra#Hidden/Compositing#var19.0
+ps_data.bin	21	pixel	86be303768b71aeb	/Data/Resources/unity_builtin_extra#Hidden/Compositing#var19.1
+vs_data.bin	22	vertex	bf7d0228dad64587	/Data/Resources/unity_builtin_extra#Hidden/ConvertTexture#var19.0
+ps_data.bin	22	pixel	bf1a084f7ed3dcb8	/Data/Resources/unity_builtin_extra#Hidden/ConvertTexture#var19.1
+vs_data.bin	23	vertex	7d5a55cb566d2ecf	/Data/Resources/unity_builtin_extra#Hidden/CubeBlend#var19.0
+ps_data.bin	23	pixel	40e1479ebdcf28d6	/Data/Resources/unity_builtin_extra#Hidden/CubeBlend#var19.1
+vs_data.bin	24	vertex	c49ecc722fa45efe	/Data/Resources/unity_builtin_extra#Hidden/CubeBlur#var19.0
+ps_data.bin	24	pixel	73aeb5393676829a	/Data/Resources/unity_builtin_extra#Hidden/CubeBlur#var19.1
+vs_data.bin	25	vertex	8823278eeb0b39ee	/Data/Resources/unity_builtin_extra#Hidden/CubeBlur#var19.2
+ps_data.bin	25	pixel	03d6c3924fe0a3b1	/Data/Resources/unity_builtin_extra#Hidden/CubeBlur#var19.3
+vs_data.bin	26	vertex	a051104bcad126b5	/Data/Resources/unity_builtin_extra#Hidden/CubeCopy#var19.0
+ps_data.bin	26	pixel	d2f791ec60fcd9da	/Data/Resources/unity_builtin_extra#Hidden/CubeCopy#var19.1
+vs_data.bin	27	vertex	4178b507c2488b45	/Data/Resources/unity_builtin_extra#Hidden/Internal-CombineDepthNormals#var19.0
+ps_data.bin	27	pixel	8e03aee41cfe97d9	/Data/Resources/unity_builtin_extra#Hidden/Internal-CombineDepthNormals#var19.1
+vs_data.bin	28	vertex	7a2495655c1b8e32	/Data/Resources/unity_builtin_extra#Hidden/Internal-CubemapToEquirect#var19.0
+ps_data.bin	28	pixel	6de5cffefab4904f	/Data/Resources/unity_builtin_extra#Hidden/Internal-CubemapToEquirect#var19.1
+vs_data.bin	29	vertex	fb8982ba620b63a0	/Data/Resources/unity_builtin_extra#Hidden/Internal-DeferredReflections#var19.0
+ps_data.bin	29	pixel	2ccc61c215bdb709	/Data/Resources/unity_builtin_extra#Hidden/Internal-DeferredReflections#var19.1
+vs_data.bin	30	vertex	72faaaa6bec9ee5f	/Data/Resources/unity_builtin_extra#Hidden/Internal-DeferredReflections#var19.2
+vs_data.bin	31	vertex	9a122c3e96f6c965	/Data/Resources/unity_builtin_extra#Hidden/Internal-DeferredReflections#var19.3
+ps_data.bin	30	pixel	fdded9e82b9dacc3	/Data/Resources/unity_builtin_extra#Hidden/Internal-DeferredReflections#var19.4
+ps_data.bin	31	pixel	ca89d94d848e19d6	/Data/Resources/unity_builtin_extra#Hidden/Internal-DeferredReflections#var19.5
+vs_data.bin	32	vertex	bf73b91925f080eb	/Data/Resources/unity_builtin_extra#Hidden/Internal-DeferredShading#var19.0
+vs_data.bin	33	vertex	35fbd5de22a263ed	/Data/Resources/unity_builtin_extra#Hidden/Internal-DeferredShading#var19.1
+vs_data.bin	34	vertex	0cf7ad9c63f968e2	/Data/Resources/unity_builtin_extra#Hidden/Internal-DeferredShading#var19.10
+vs_data.bin	35	vertex	794064ead8c5ceac	/Data/Resources/unity_builtin_extra#Hidden/Internal-DeferredShading#var19.11
+vs_data.bin	36	vertex	de81797ad5f8926a	/Data/Resources/unity_builtin_extra#Hidden/Internal-DeferredShading#var19.12
+vs_data.bin	37	vertex	ce5b32fdaf554327	/Data/Resources/unity_builtin_extra#Hidden/Internal-DeferredShading#var19.13
+vs_data.bin	38	vertex	c47de6d6a429a6b6	/Data/Resources/unity_builtin_extra#Hidden/Internal-DeferredShading#var19.14
+vs_data.bin	39	vertex	99fea29482eca43e	/Data/Resources/unity_builtin_extra#Hidden/Internal-DeferredShading#var19.15
+vs_data.bin	40	vertex	fdfc367663587809	/Data/Resources/unity_builtin_extra#Hidden/Internal-DeferredShading#var19.16
+vs_data.bin	41	vertex	a12a268777af0b3d	/Data/Resources/unity_builtin_extra#Hidden/Internal-DeferredShading#var19.17
+vs_data.bin	42	vertex	e72607d6b7730ee1	/Data/Resources/unity_builtin_extra#Hidden/Internal-DeferredShading#var19.18
+vs_data.bin	43	vertex	6847079e742e4f04	/Data/Resources/unity_builtin_extra#Hidden/Internal-DeferredShading#var19.19
+vs_data.bin	44	vertex	7558d973195e0b23	/Data/Resources/unity_builtin_extra#Hidden/Internal-DeferredShading#var19.2
+vs_data.bin	45	vertex	6349675dfd5ef314	/Data/Resources/unity_builtin_extra#Hidden/Internal-DeferredShading#var19.20
+vs_data.bin	46	vertex	e9d7e7a297d9b55a	/Data/Resources/unity_builtin_extra#Hidden/Internal-DeferredShading#var19.21
+vs_data.bin	47	vertex	87420e0a18141294	/Data/Resources/unity_builtin_extra#Hidden/Internal-DeferredShading#var19.22
+vs_data.bin	48	vertex	b4ad87b1c0570e31	/Data/Resources/unity_builtin_extra#Hidden/Internal-DeferredShading#var19.23
+vs_data.bin	49	vertex	09ad23b6b3f0f1b2	/Data/Resources/unity_builtin_extra#Hidden/Internal-DeferredShading#var19.24
+vs_data.bin	50	vertex	890193f3bdd40413	/Data/Resources/unity_builtin_extra#Hidden/Internal-DeferredShading#var19.25
+ps_data.bin	32	pixel	6e75866179968c11	/Data/Resources/unity_builtin_extra#Hidden/Internal-DeferredShading#var19.26
+ps_data.bin	33	pixel	bcdef9f8c10023f4	/Data/Resources/unity_builtin_extra#Hidden/Internal-DeferredShading#var19.27
+ps_data.bin	34	pixel	19c63f4d68bb6edf	/Data/Resources/unity_builtin_extra#Hidden/Internal-DeferredShading#var19.28
+ps_data.bin	35	pixel	ec492d81747fc417	/Data/Resources/unity_builtin_extra#Hidden/Internal-DeferredShading#var19.29
+vs_data.bin	51	vertex	b0b9ac077cbf2cd9	/Data/Resources/unity_builtin_extra#Hidden/Internal-DeferredShading#var19.3
+ps_data.bin	36	pixel	cd451c5e4052b28c	/Data/Resources/unity_builtin_extra#Hidden/Internal-DeferredShading#var19.30
+ps_data.bin	37	pixel	65b4a8d1b32c0c8b	/Data/Resources/unity_builtin_extra#Hidden/Internal-DeferredShading#var19.31
+ps_data.bin	38	pixel	b9f1c1814f71009e	/Data/Resources/unity_builtin_extra#Hidden/Internal-DeferredShading#var19.32
+ps_data.bin	39	pixel	ef93d4a0cabfce44	/Data/Resources/unity_builtin_extra#Hidden/Internal-DeferredShading#var19.33
+ps_data.bin	40	pixel	7948312b36e32326	/Data/Resources/unity_builtin_extra#Hidden/Internal-DeferredShading#var19.34
+ps_data.bin	41	pixel	b35db4e2eaf5caca	/Data/Resources/unity_builtin_extra#Hidden/Internal-DeferredShading#var19.35
+ps_data.bin	42	pixel	a10f60ce3ec821e7	/Data/Resources/unity_builtin_extra#Hidden/Internal-DeferredShading#var19.36
+ps_data.bin	43	pixel	d30faabf02ee24b7	/Data/Resources/unity_builtin_extra#Hidden/Internal-DeferredShading#var19.37
+ps_data.bin	44	pixel	6e314b1510d899bb	/Data/Resources/unity_builtin_extra#Hidden/Internal-DeferredShading#var19.38
+ps_data.bin	45	pixel	1d48a587ed5c1c90	/Data/Resources/unity_builtin_extra#Hidden/Internal-DeferredShading#var19.39
+vs_data.bin	52	vertex	5717e4be8f72c963	/Data/Resources/unity_builtin_extra#Hidden/Internal-DeferredShading#var19.4
+ps_data.bin	46	pixel	70414b282c34467e	/Data/Resources/unity_builtin_extra#Hidden/Internal-DeferredShading#var19.40
+ps_data.bin	47	pixel	c846da3edb8dc030	/Data/Resources/unity_builtin_extra#Hidden/Internal-DeferredShading#var19.41
+ps_data.bin	48	pixel	bd0758e691fc10d5	/Data/Resources/unity_builtin_extra#Hidden/Internal-DeferredShading#var19.42
+ps_data.bin	49	pixel	7b77a9ea79c3ee78	/Data/Resources/unity_builtin_extra#Hidden/Internal-DeferredShading#var19.43
+ps_data.bin	50	pixel	70101c724a311209	/Data/Resources/unity_builtin_extra#Hidden/Internal-DeferredShading#var19.44
+ps_data.bin	51	pixel	c6aedf1e745e7aeb	/Data/Resources/unity_builtin_extra#Hidden/Internal-DeferredShading#var19.45
+ps_data.bin	52	pixel	6980322fc6ef4d07	/Data/Resources/unity_builtin_extra#Hidden/Internal-DeferredShading#var19.46
+ps_data.bin	53	pixel	f8944ada49bfdf85	/Data/Resources/unity_builtin_extra#Hidden/Internal-DeferredShading#var19.47
+ps_data.bin	54	pixel	f09663d8c18eee80	/Data/Resources/unity_builtin_extra#Hidden/Internal-DeferredShading#var19.48
+ps_data.bin	55	pixel	327d599f68e974a3	/Data/Resources/unity_builtin_extra#Hidden/Internal-DeferredShading#var19.49
+vs_data.bin	53	vertex	e4f4860a14d5651a	/Data/Resources/unity_builtin_extra#Hidden/Internal-DeferredShading#var19.5
+ps_data.bin	56	pixel	4305d8ea091bc29c	/Data/Resources/unity_builtin_extra#Hidden/Internal-DeferredShading#var19.50
+ps_data.bin	57	pixel	3503423cbcb803aa	/Data/Resources/unity_builtin_extra#Hidden/Internal-DeferredShading#var19.51
+vs_data.bin	54	vertex	2dc27d9d8cff94a0	/Data/Resources/unity_builtin_extra#Hidden/Internal-DeferredShading#var19.52
+ps_data.bin	58	pixel	cf29017d1da9de35	/Data/Resources/unity_builtin_extra#Hidden/Internal-DeferredShading#var19.53
+vs_data.bin	55	vertex	250dd36e9f725b97	/Data/Resources/unity_builtin_extra#Hidden/Internal-DeferredShading#var19.6
+vs_data.bin	56	vertex	fb22e93e9be46c64	/Data/Resources/unity_builtin_extra#Hidden/Internal-DeferredShading#var19.7
+vs_data.bin	57	vertex	5108f03bc0e7b55c	/Data/Resources/unity_builtin_extra#Hidden/Internal-DeferredShading#var19.8
+vs_data.bin	58	vertex	c903e86ed9151b9b	/Data/Resources/unity_builtin_extra#Hidden/Internal-DeferredShading#var19.9
+vs_data.bin	59	vertex	12fadfdec16c4427	/Data/Resources/unity_builtin_extra#Hidden/Internal-DepthNormalsTexture#var19.0
+ps_data.bin	59	pixel	ba1a0a3cd0a6d606	/Data/Resources/unity_builtin_extra#Hidden/Internal-DepthNormalsTexture#var19.1
+vs_data.bin	60	vertex	4f12a3c26aaac2e8	/Data/Resources/unity_builtin_extra#Hidden/Internal-DepthNormalsTexture#var19.10
+ps_data.bin	60	pixel	2bc12e0cf76385fe	/Data/Resources/unity_builtin_extra#Hidden/Internal-DepthNormalsTexture#var19.11
+vs_data.bin	61	vertex	d8a54fc3c4353782	/Data/Resources/unity_builtin_extra#Hidden/Internal-DepthNormalsTexture#var19.12
+ps_data.bin	61	pixel	24725da9a6949358	/Data/Resources/unity_builtin_extra#Hidden/Internal-DepthNormalsTexture#var19.13
+vs_data.bin	62	vertex	cd3882fc389f24c8	/Data/Resources/unity_builtin_extra#Hidden/Internal-DepthNormalsTexture#var19.14
+ps_data.bin	62	pixel	37d0b5fc8077b200	/Data/Resources/unity_builtin_extra#Hidden/Internal-DepthNormalsTexture#var19.15
+vs_data.bin	63	vertex	3625d0113408e54a	/Data/Resources/unity_builtin_extra#Hidden/Internal-DepthNormalsTexture#var19.16
+ps_data.bin	63	pixel	d46d7d83119defe9	/Data/Resources/unity_builtin_extra#Hidden/Internal-DepthNormalsTexture#var19.17
+vs_data.bin	64	vertex	39f91f389dc3a225	/Data/Resources/unity_builtin_extra#Hidden/Internal-DepthNormalsTexture#var19.18
+ps_data.bin	64	pixel	057913fd1309f8de	/Data/Resources/unity_builtin_extra#Hidden/Internal-DepthNormalsTexture#var19.19
+vs_data.bin	65	vertex	f5218c959f8ac67f	/Data/Resources/unity_builtin_extra#Hidden/Internal-DepthNormalsTexture#var19.2
+ps_data.bin	65	pixel	2c422433309d607b	/Data/Resources/unity_builtin_extra#Hidden/Internal-DepthNormalsTexture#var19.3
+vs_data.bin	66	vertex	cae9bea3acee111a	/Data/Resources/unity_builtin_extra#Hidden/Internal-DepthNormalsTexture#var19.4
+ps_data.bin	66	pixel	9f5b5fa6ce24973c	/Data/Resources/unity_builtin_extra#Hidden/Internal-DepthNormalsTexture#var19.5
+vs_data.bin	67	vertex	62625f766ab30093	/Data/Resources/unity_builtin_extra#Hidden/Internal-DepthNormalsTexture#var19.6
+ps_data.bin	67	pixel	764c7b65c7a42344	/Data/Resources/unity_builtin_extra#Hidden/Internal-DepthNormalsTexture#var19.7
+vs_data.bin	68	vertex	b11b97b7febb2665	/Data/Resources/unity_builtin_extra#Hidden/Internal-DepthNormalsTexture#var19.8
+ps_data.bin	68	pixel	740f59b3bddb4176	/Data/Resources/unity_builtin_extra#Hidden/Internal-DepthNormalsTexture#var19.9
+vs_data.bin	69	vertex	0b444677aa1d1fd3	/Data/Resources/unity_builtin_extra#Hidden/Internal-Flare#var19.0
+ps_data.bin	69	pixel	b544335a483c978e	/Data/Resources/unity_builtin_extra#Hidden/Internal-Flare#var19.1
+vs_data.bin	70	vertex	339ed0c8b9420523	/Data/Resources/unity_builtin_extra#Hidden/Internal-GUIRoundedRect#var19.0
+ps_data.bin	70	pixel	4daa27fe17387c77	/Data/Resources/unity_builtin_extra#Hidden/Internal-GUIRoundedRect#var19.1
+vs_data.bin	71	vertex	abf1f902c19a639d	/Data/Resources/unity_builtin_extra#Hidden/Internal-GUITexture#var19.0
+ps_data.bin	71	pixel	c21babaed69bdfcf	/Data/Resources/unity_builtin_extra#Hidden/Internal-GUITexture#var19.1
+vs_data.bin	72	vertex	63c502b744faaff6	/Data/Resources/unity_builtin_extra#Hidden/Internal-GUITextureBlit#var19.0
+ps_data.bin	72	pixel	7b84f85f4b6f58fa	/Data/Resources/unity_builtin_extra#Hidden/Internal-GUITextureBlit#var19.1
+vs_data.bin	73	vertex	9971286ec7c8df4e	/Data/Resources/unity_builtin_extra#Hidden/Internal-GUITextureClip#var19.0
+ps_data.bin	73	pixel	75356f4743ad5bc1	/Data/Resources/unity_builtin_extra#Hidden/Internal-GUITextureClip#var19.1
+vs_data.bin	74	vertex	0cf91aa332f5855d	/Data/Resources/unity_builtin_extra#Hidden/Internal-GUITextureClipText#var19.0
+ps_data.bin	74	pixel	88f64b637a6d2a84	/Data/Resources/unity_builtin_extra#Hidden/Internal-GUITextureClipText#var19.1
+vs_data.bin	75	vertex	a4d1b0231fd4ed14	/Data/Resources/unity_builtin_extra#Hidden/Internal-Halo#var19.0
+ps_data.bin	75	pixel	03bc30f273d0056b	/Data/Resources/unity_builtin_extra#Hidden/Internal-Halo#var19.1
+vs_data.bin	76	vertex	4296975661b49691	/Data/Resources/unity_builtin_extra#Hidden/Internal-MotionVectors#var19.0
+ps_data.bin	76	pixel	cc11bc54bea839f0	/Data/Resources/unity_builtin_extra#Hidden/Internal-MotionVectors#var19.1
+vs_data.bin	77	vertex	d3dbcd6613e8f52b	/Data/Resources/unity_builtin_extra#Hidden/Internal-MotionVectors#var19.2
+ps_data.bin	77	pixel	f6f7ed0ee8ed5d67	/Data/Resources/unity_builtin_extra#Hidden/Internal-MotionVectors#var19.3
+vs_data.bin	78	vertex	cf53462e23f659d9	/Data/Resources/unity_builtin_extra#Hidden/Internal-MotionVectors#var19.4
+ps_data.bin	78	pixel	34e513e7439337bc	/Data/Resources/unity_builtin_extra#Hidden/Internal-MotionVectors#var19.5
+vs_data.bin	79	vertex	17bbcda2dd54d4d0	/Data/Resources/unity_builtin_extra#Hidden/Internal-ODSWorldTexture#var19.0
+ps_data.bin	79	pixel	65bb22bb6295901c	/Data/Resources/unity_builtin_extra#Hidden/Internal-ODSWorldTexture#var19.1
+vs_data.bin	80	vertex	713311815d18f9c7	/Data/Resources/unity_builtin_extra#Hidden/Internal-ODSWorldTexture#var19.10
+ps_data.bin	80	pixel	429203cefd44cf9e	/Data/Resources/unity_builtin_extra#Hidden/Internal-ODSWorldTexture#var19.11
+vs_data.bin	81	vertex	35a57ca7f7f6275f	/Data/Resources/unity_builtin_extra#Hidden/Internal-ODSWorldTexture#var19.12
+ps_data.bin	81	pixel	16e03957aed61ded	/Data/Resources/unity_builtin_extra#Hidden/Internal-ODSWorldTexture#var19.13
+vs_data.bin	82	vertex	0562f29437224604	/Data/Resources/unity_builtin_extra#Hidden/Internal-ODSWorldTexture#var19.14
+ps_data.bin	82	pixel	43220d6464a85ea5	/Data/Resources/unity_builtin_extra#Hidden/Internal-ODSWorldTexture#var19.15
+vs_data.bin	83	vertex	7f2613c8f3d8e541	/Data/Resources/unity_builtin_extra#Hidden/Internal-ODSWorldTexture#var19.16
+ps_data.bin	83	pixel	2d87de55c74d0549	/Data/Resources/unity_builtin_extra#Hidden/Internal-ODSWorldTexture#var19.17
+vs_data.bin	84	vertex	d801f052b53c3cc7	/Data/Resources/unity_builtin_extra#Hidden/Internal-ODSWorldTexture#var19.2
+ps_data.bin	84	pixel	9416ef4d6d31a2e0	/Data/Resources/unity_builtin_extra#Hidden/Internal-ODSWorldTexture#var19.3
+vs_data.bin	85	vertex	2ecdc455b3f7fdbc	/Data/Resources/unity_builtin_extra#Hidden/Internal-ODSWorldTexture#var19.4
+ps_data.bin	85	pixel	705300b90dfc67a5	/Data/Resources/unity_builtin_extra#Hidden/Internal-ODSWorldTexture#var19.5
+vs_data.bin	86	vertex	09eeffa9e0846622	/Data/Resources/unity_builtin_extra#Hidden/Internal-ODSWorldTexture#var19.6
+ps_data.bin	86	pixel	ef6e8faac5a0ab17	/Data/Resources/unity_builtin_extra#Hidden/Internal-ODSWorldTexture#var19.7
+vs_data.bin	87	vertex	6d8bf0dd3dbd03c2	/Data/Resources/unity_builtin_extra#Hidden/Internal-ODSWorldTexture#var19.8
+ps_data.bin	87	pixel	1a66259c4cb7a3a0	/Data/Resources/unity_builtin_extra#Hidden/Internal-ODSWorldTexture#var19.9
+vs_data.bin	88	vertex	3131522d599dadef	/Data/Resources/unity_builtin_extra#Hidden/Internal-PrePassLighting#var19.0
+vs_data.bin	89	vertex	3a8651409e17ff40	/Data/Resources/unity_builtin_extra#Hidden/Internal-PrePassLighting#var19.1
+vs_data.bin	90	vertex	da0dec9511d2ac91	/Data/Resources/unity_builtin_extra#Hidden/Internal-PrePassLighting#var19.10
+vs_data.bin	91	vertex	7f7dead3b2fdee49	/Data/Resources/unity_builtin_extra#Hidden/Internal-PrePassLighting#var19.11
+vs_data.bin	92	vertex	9c8acda352109b44	/Data/Resources/unity_builtin_extra#Hidden/Internal-PrePassLighting#var19.12
+ps_data.bin	88	pixel	d6a6238e92a6191c	/Data/Resources/unity_builtin_extra#Hidden/Internal-PrePassLighting#var19.13
+ps_data.bin	89	pixel	369e59d44a3e345c	/Data/Resources/unity_builtin_extra#Hidden/Internal-PrePassLighting#var19.14
+ps_data.bin	90	pixel	de514483dbd48ff1	/Data/Resources/unity_builtin_extra#Hidden/Internal-PrePassLighting#var19.15
+ps_data.bin	91	pixel	00c6b0f318c60000	/Data/Resources/unity_builtin_extra#Hidden/Internal-PrePassLighting#var19.16
+ps_data.bin	92	pixel	e9beea625b0514bb	/Data/Resources/unity_builtin_extra#Hidden/Internal-PrePassLighting#var19.17
+ps_data.bin	93	pixel	8ccff72aaedec95f	/Data/Resources/unity_builtin_extra#Hidden/Internal-PrePassLighting#var19.18
+ps_data.bin	94	pixel	3e163d35dc7462e2	/Data/Resources/unity_builtin_extra#Hidden/Internal-PrePassLighting#var19.19
+vs_data.bin	93	vertex	385ba844a67c8ba7	/Data/Resources/unity_builtin_extra#Hidden/Internal-PrePassLighting#var19.2
+ps_data.bin	95	pixel	e5894afee0aa18a9	/Data/Resources/unity_builtin_extra#Hidden/Internal-PrePassLighting#var19.20
+ps_data.bin	96	pixel	3108c49d80174c9d	/Data/Resources/unity_builtin_extra#Hidden/Internal-PrePassLighting#var19.21
+ps_data.bin	97	pixel	d6538db14eba1a94	/Data/Resources/unity_builtin_extra#Hidden/Internal-PrePassLighting#var19.22
+ps_data.bin	98	pixel	011cab9e2163243e	/Data/Resources/unity_builtin_extra#Hidden/Internal-PrePassLighting#var19.23
+ps_data.bin	99	pixel	e45155ae3b4d2a1a	/Data/Resources/unity_builtin_extra#Hidden/Internal-PrePassLighting#var19.24
+ps_data.bin	100	pixel	a937bc932c65c72b	/Data/Resources/unity_builtin_extra#Hidden/Internal-PrePassLighting#var19.25
+vs_data.bin	94	vertex	2a85d97d352e3d0e	/Data/Resources/unity_builtin_extra#Hidden/Internal-PrePassLighting#var19.26
+vs_data.bin	95	vertex	706dea2200a94c7d	/Data/Resources/unity_builtin_extra#Hidden/Internal-PrePassLighting#var19.27
+vs_data.bin	96	vertex	4700553694d85c3b	/Data/Resources/unity_builtin_extra#Hidden/Internal-PrePassLighting#var19.28
+vs_data.bin	97	vertex	b75262410c5132cf	/Data/Resources/unity_builtin_extra#Hidden/Internal-PrePassLighting#var19.29
+vs_data.bin	98	vertex	83f77a6bc8f4ec8b	/Data/Resources/unity_builtin_extra#Hidden/Internal-PrePassLighting#var19.3
+vs_data.bin	99	vertex	5d74b22f889b5541	/Data/Resources/unity_builtin_extra#Hidden/Internal-PrePassLighting#var19.30
+vs_data.bin	100	vertex	0e0df24ef32e2b46	/Data/Resources/unity_builtin_extra#Hidden/Internal-PrePassLighting#var19.31
+vs_data.bin	101	vertex	a91fbd2b55ddf5cf	/Data/Resources/unity_builtin_extra#Hidden/Internal-PrePassLighting#var19.32
+vs_data.bin	102	vertex	fd2732d6d3ce520f	/Data/Resources/unity_builtin_extra#Hidden/Internal-PrePassLighting#var19.33
+vs_data.bin	103	vertex	fbfedac594f5094a	/Data/Resources/unity_builtin_extra#Hidden/Internal-PrePassLighting#var19.34
+vs_data.bin	104	vertex	d310d28f4c97c55a	/Data/Resources/unity_builtin_extra#Hidden/Internal-PrePassLighting#var19.35
+vs_data.bin	105	vertex	66e4c3aadc9109f6	/Data/Resources/unity_builtin_extra#Hidden/Internal-PrePassLighting#var19.36
+vs_data.bin	106	vertex	249e15ccede7c759	/Data/Resources/unity_builtin_extra#Hidden/Internal-PrePassLighting#var19.37
+vs_data.bin	107	vertex	bc11016e92d1b65c	/Data/Resources/unity_builtin_extra#Hidden/Internal-PrePassLighting#var19.38
+ps_data.bin	101	pixel	390849d686b24c4c	/Data/Resources/unity_builtin_extra#Hidden/Internal-PrePassLighting#var19.39
+vs_data.bin	108	vertex	c4aef2a1391fbeb1	/Data/Resources/unity_builtin_extra#Hidden/Internal-PrePassLighting#var19.4
+ps_data.bin	102	pixel	edb96d514bc7316f	/Data/Resources/unity_builtin_extra#Hidden/Internal-PrePassLighting#var19.40
+ps_data.bin	103	pixel	8d376a3d50f6218b	/Data/Resources/unity_builtin_extra#Hidden/Internal-PrePassLighting#var19.41
+ps_data.bin	104	pixel	e5e135ffdca113ef	/Data/Resources/unity_builtin_extra#Hidden/Internal-PrePassLighting#var19.42
+ps_data.bin	105	pixel	edfe90e9858ea645	/Data/Resources/unity_builtin_extra#Hidden/Internal-PrePassLighting#var19.43
+ps_data.bin	106	pixel	a0ea588486e96da1	/Data/Resources/unity_builtin_extra#Hidden/Internal-PrePassLighting#var19.44
+ps_data.bin	107	pixel	601f91839064d4d3	/Data/Resources/unity_builtin_extra#Hidden/Internal-PrePassLighting#var19.45
+ps_data.bin	108	pixel	1155f5aff6d9574b	/Data/Resources/unity_builtin_extra#Hidden/Internal-PrePassLighting#var19.46
+ps_data.bin	109	pixel	19cb66f3c23b4dda	/Data/Resources/unity_builtin_extra#Hidden/Internal-PrePassLighting#var19.47
+ps_data.bin	110	pixel	2a9438674870b18c	/Data/Resources/unity_builtin_extra#Hidden/Internal-PrePassLighting#var19.48
+ps_data.bin	111	pixel	8b891632a5c5d6e2	/Data/Resources/unity_builtin_extra#Hidden/Internal-PrePassLighting#var19.49
+vs_data.bin	109	vertex	52367cc76c8acabe	/Data/Resources/unity_builtin_extra#Hidden/Internal-PrePassLighting#var19.5
+ps_data.bin	112	pixel	fcb2f9e8dc1a4089	/Data/Resources/unity_builtin_extra#Hidden/Internal-PrePassLighting#var19.50
+ps_data.bin	113	pixel	45c20b36b23fd005	/Data/Resources/unity_builtin_extra#Hidden/Internal-PrePassLighting#var19.51
+vs_data.bin	110	vertex	242dba75916de3df	/Data/Resources/unity_builtin_extra#Hidden/Internal-PrePassLighting#var19.6
+vs_data.bin	111	vertex	8923df5cc8bffa05	/Data/Resources/unity_builtin_extra#Hidden/Internal-PrePassLighting#var19.7
+vs_data.bin	112	vertex	9e97b1572b70ad3c	/Data/Resources/unity_builtin_extra#Hidden/Internal-PrePassLighting#var19.8
+vs_data.bin	113	vertex	9b784fd441017330	/Data/Resources/unity_builtin_extra#Hidden/Internal-PrePassLighting#var19.9
+vs_data.bin	114	vertex	b99abfc7e398f9f8	/Data/Resources/unity_builtin_extra#Hidden/Internal-ScreenSpaceShadows#var19.0
+vs_data.bin	115	vertex	cf58eabb94ce727f	/Data/Resources/unity_builtin_extra#Hidden/Internal-ScreenSpaceShadows#var19.1
+vs_data.bin	116	vertex	a0ae4311e4a1f170	/Data/Resources/unity_builtin_extra#Hidden/Internal-ScreenSpaceShadows#var19.10
+ps_data.bin	114	pixel	47ff9dd14a69fc12	/Data/Resources/unity_builtin_extra#Hidden/Internal-ScreenSpaceShadows#var19.12
+ps_data.bin	115	pixel	c7a82a61b12a7ebc	/Data/Resources/unity_builtin_extra#Hidden/Internal-ScreenSpaceShadows#var19.13
+ps_data.bin	116	pixel	cb30929afc7d3ac6	/Data/Resources/unity_builtin_extra#Hidden/Internal-ScreenSpaceShadows#var19.14
+vs_data.bin	117	vertex	410e0951e3c90602	/Data/Resources/unity_builtin_extra#Hidden/Internal-ScreenSpaceShadows#var19.16
+vs_data.bin	118	vertex	989409567dc044fb	/Data/Resources/unity_builtin_extra#Hidden/Internal-ScreenSpaceShadows#var19.17
+vs_data.bin	119	vertex	8b4b4fa39ee1ac64	/Data/Resources/unity_builtin_extra#Hidden/Internal-ScreenSpaceShadows#var19.18
+vs_data.bin	120	vertex	562bba89e3c2f547	/Data/Resources/unity_builtin_extra#Hidden/Internal-ScreenSpaceShadows#var19.2
+ps_data.bin	117	pixel	6bece0acb698389c	/Data/Resources/unity_builtin_extra#Hidden/Internal-ScreenSpaceShadows#var19.20
+ps_data.bin	118	pixel	24b6f08819124f64	/Data/Resources/unity_builtin_extra#Hidden/Internal-ScreenSpaceShadows#var19.21
+ps_data.bin	119	pixel	9d54a52f048342ec	/Data/Resources/unity_builtin_extra#Hidden/Internal-ScreenSpaceShadows#var19.22
+vs_data.bin	121	vertex	cc1bb4b86c2eaaa3	/Data/Resources/unity_builtin_extra#Hidden/Internal-ScreenSpaceShadows#var19.24
+vs_data.bin	122	vertex	f97db75070059b88	/Data/Resources/unity_builtin_extra#Hidden/Internal-ScreenSpaceShadows#var19.25
+vs_data.bin	123	vertex	d16abedbfb1156ad	/Data/Resources/unity_builtin_extra#Hidden/Internal-ScreenSpaceShadows#var19.26
+ps_data.bin	120	pixel	d2e9a5ba4fbb0f52	/Data/Resources/unity_builtin_extra#Hidden/Internal-ScreenSpaceShadows#var19.28
+ps_data.bin	121	pixel	7fac73cd80799cc1	/Data/Resources/unity_builtin_extra#Hidden/Internal-ScreenSpaceShadows#var19.29
+ps_data.bin	122	pixel	496a6c46c54f46a6	/Data/Resources/unity_builtin_extra#Hidden/Internal-ScreenSpaceShadows#var19.30
+ps_data.bin	123	pixel	0960c732010ee941	/Data/Resources/unity_builtin_extra#Hidden/Internal-ScreenSpaceShadows#var19.4
+ps_data.bin	124	pixel	037cbd5fa7cb9649	/Data/Resources/unity_builtin_extra#Hidden/Internal-ScreenSpaceShadows#var19.5
+ps_data.bin	125	pixel	445734448f96b0fe	/Data/Resources/unity_builtin_extra#Hidden/Internal-ScreenSpaceShadows#var19.6
+vs_data.bin	124	vertex	a414f34813e91444	/Data/Resources/unity_builtin_extra#Hidden/Internal-ScreenSpaceShadows#var19.8
+vs_data.bin	125	vertex	9c32c71371b1a55a	/Data/Resources/unity_builtin_extra#Hidden/Internal-ScreenSpaceShadows#var19.9
+vs_data.bin	126	vertex	c7c502e41b566608	/Data/Resources/unity_builtin_extra#Hidden/Internal-StencilWrite#var19.0
+ps_data.bin	126	pixel	f530ee450ab3c854	/Data/Resources/unity_builtin_extra#Hidden/Internal-StencilWrite#var19.1
+vs_data.bin	127	vertex	691e794fa174b3cb	/Data/Resources/unity_builtin_extra#Hidden/VideoDecode#var19.0
+ps_data.bin	127	pixel	db47aff11c598f2a	/Data/Resources/unity_builtin_extra#Hidden/VideoDecode#var19.1
+vs_data.bin	128	vertex	c1bce7e4f5a6f224	/Data/Resources/unity_builtin_extra#Hidden/VideoDecode#var19.10
+ps_data.bin	128	pixel	ebd36a179c7788dc	/Data/Resources/unity_builtin_extra#Hidden/VideoDecode#var19.11
+vs_data.bin	129	vertex	9316d61382a24ad4	/Data/Resources/unity_builtin_extra#Hidden/VideoDecode#var19.12
+ps_data.bin	129	pixel	2d6c9b45a72e5e0f	/Data/Resources/unity_builtin_extra#Hidden/VideoDecode#var19.13
+vs_data.bin	130	vertex	8992556a52533673	/Data/Resources/unity_builtin_extra#Hidden/VideoDecode#var19.14
+ps_data.bin	130	pixel	a9913137e5171bbf	/Data/Resources/unity_builtin_extra#Hidden/VideoDecode#var19.15
+vs_data.bin	131	vertex	f5cae71030cbdd67	/Data/Resources/unity_builtin_extra#Hidden/VideoDecode#var19.16
+ps_data.bin	131	pixel	8836fe536a32c12a	/Data/Resources/unity_builtin_extra#Hidden/VideoDecode#var19.17
+vs_data.bin	132	vertex	e56b50c51e8a5ae7	/Data/Resources/unity_builtin_extra#Hidden/VideoDecode#var19.18
+ps_data.bin	132	pixel	841f4fd3ddcaa77d	/Data/Resources/unity_builtin_extra#Hidden/VideoDecode#var19.19
+vs_data.bin	133	vertex	5356f57548408c8d	/Data/Resources/unity_builtin_extra#Hidden/VideoDecode#var19.2
+ps_data.bin	133	pixel	f940003fd97b92bb	/Data/Resources/unity_builtin_extra#Hidden/VideoDecode#var19.3
+vs_data.bin	134	vertex	996290fb968fc216	/Data/Resources/unity_builtin_extra#Hidden/VideoDecode#var19.4
+ps_data.bin	134	pixel	306a70c01360dc0c	/Data/Resources/unity_builtin_extra#Hidden/VideoDecode#var19.5
+vs_data.bin	135	vertex	7375d077b85e258d	/Data/Resources/unity_builtin_extra#Hidden/VideoDecode#var19.6
+ps_data.bin	135	pixel	384bb5ae2e3c2aa1	/Data/Resources/unity_builtin_extra#Hidden/VideoDecode#var19.7
+vs_data.bin	136	vertex	d496198e38a8ad2a	/Data/Resources/unity_builtin_extra#Hidden/VideoDecode#var19.8
+ps_data.bin	136	pixel	6d018b7a0b6d5c9b	/Data/Resources/unity_builtin_extra#Hidden/VideoDecode#var19.9
+vs_data.bin	137	vertex	6e170fd73b30a7f5	/Data/Resources/unity_builtin_extra#Legacy Shaders/Diffuse#var19.0
+vs_data.bin	138	vertex	806e3d411d11efb3	/Data/Resources/unity_builtin_extra#Legacy Shaders/Diffuse#var19.1
+ps_data.bin	137	pixel	d9fd8ec2bc43cf1c	/Data/Resources/unity_builtin_extra#Legacy Shaders/Diffuse#var19.10
+ps_data.bin	138	pixel	425e8812526826ea	/Data/Resources/unity_builtin_extra#Legacy Shaders/Diffuse#var19.11
+vs_data.bin	139	vertex	ed6fffd63a6af878	/Data/Resources/unity_builtin_extra#Legacy Shaders/Diffuse#var19.12
+vs_data.bin	140	vertex	451255d134f5dc78	/Data/Resources/unity_builtin_extra#Legacy Shaders/Diffuse#var19.13
+vs_data.bin	141	vertex	eba817933413520a	/Data/Resources/unity_builtin_extra#Legacy Shaders/Diffuse#var19.14
+vs_data.bin	142	vertex	43e307d328ba9958	/Data/Resources/unity_builtin_extra#Legacy Shaders/Diffuse#var19.15
+vs_data.bin	143	vertex	e0e29eb06e8c1a5a	/Data/Resources/unity_builtin_extra#Legacy Shaders/Diffuse#var19.16
+ps_data.bin	139	pixel	c42c0780d0896f2a	/Data/Resources/unity_builtin_extra#Legacy Shaders/Diffuse#var19.17
+ps_data.bin	140	pixel	3d9d4f39f98f89c5	/Data/Resources/unity_builtin_extra#Legacy Shaders/Diffuse#var19.18
+ps_data.bin	141	pixel	5b8f43295d25b771	/Data/Resources/unity_builtin_extra#Legacy Shaders/Diffuse#var19.19
+vs_data.bin	144	vertex	39b78f5777233f0b	/Data/Resources/unity_builtin_extra#Legacy Shaders/Diffuse#var19.2
+ps_data.bin	142	pixel	91cf88f477434ca7	/Data/Resources/unity_builtin_extra#Legacy Shaders/Diffuse#var19.20
+ps_data.bin	143	pixel	18757f1dca3dc403	/Data/Resources/unity_builtin_extra#Legacy Shaders/Diffuse#var19.21
+vs_data.bin	145	vertex	ea06039b0450a32e	/Data/Resources/unity_builtin_extra#Legacy Shaders/Diffuse#var19.22
+ps_data.bin	144	pixel	7a88beb495ac9db4	/Data/Resources/unity_builtin_extra#Legacy Shaders/Diffuse#var19.23
+vs_data.bin	146	vertex	909dbdd80608e541	/Data/Resources/unity_builtin_extra#Legacy Shaders/Diffuse#var19.24
+vs_data.bin	147	vertex	2b2f9383b05988c5	/Data/Resources/unity_builtin_extra#Legacy Shaders/Diffuse#var19.26
+ps_data.bin	145	pixel	7b87f1a2c0415ea5	/Data/Resources/unity_builtin_extra#Legacy Shaders/Diffuse#var19.27
+ps_data.bin	146	pixel	0f3832111cddbf67	/Data/Resources/unity_builtin_extra#Legacy Shaders/Diffuse#var19.29
+vs_data.bin	148	vertex	2dd59e2e1ed2dffc	/Data/Resources/unity_builtin_extra#Legacy Shaders/Diffuse#var19.3
+vs_data.bin	149	vertex	f00e7b5dc4fc4145	/Data/Resources/unity_builtin_extra#Legacy Shaders/Diffuse#var19.30
+vs_data.bin	150	vertex	6c1dd1db6985b7b0	/Data/Resources/unity_builtin_extra#Legacy Shaders/Diffuse#var19.31
+vs_data.bin	151	vertex	35cdf1e31d6374dd	/Data/Resources/unity_builtin_extra#Legacy Shaders/Diffuse#var19.32
+ps_data.bin	147	pixel	3df5ff0073e45714	/Data/Resources/unity_builtin_extra#Legacy Shaders/Diffuse#var19.33
+ps_data.bin	148	pixel	1de8b87371d46f4e	/Data/Resources/unity_builtin_extra#Legacy Shaders/Diffuse#var19.34
+ps_data.bin	149	pixel	d03ce1f5dda55a34	/Data/Resources/unity_builtin_extra#Legacy Shaders/Diffuse#var19.35
+vs_data.bin	152	vertex	64e1d61c19b2f065	/Data/Resources/unity_builtin_extra#Legacy Shaders/Diffuse#var19.36
+vs_data.bin	153	vertex	3ab624bf0a41ac27	/Data/Resources/unity_builtin_extra#Legacy Shaders/Diffuse#var19.37
+ps_data.bin	150	pixel	c17264230f73d5b7	/Data/Resources/unity_builtin_extra#Legacy Shaders/Diffuse#var19.38
+ps_data.bin	151	pixel	fe31d921ec6418ff	/Data/Resources/unity_builtin_extra#Legacy Shaders/Diffuse#var19.39
+vs_data.bin	154	vertex	3667c4e2636a02a3	/Data/Resources/unity_builtin_extra#Legacy Shaders/Diffuse#var19.5
+vs_data.bin	155	vertex	bd686c3bec3704af	/Data/Resources/unity_builtin_extra#Legacy Shaders/Diffuse#var19.7
+ps_data.bin	152	pixel	7220cafeacfe7963	/Data/Resources/unity_builtin_extra#Legacy Shaders/Diffuse#var19.8
+ps_data.bin	153	pixel	151fec162c2fec57	/Data/Resources/unity_builtin_extra#Legacy Shaders/Diffuse#var19.9
+vs_data.bin	156	vertex	3f868ab25e14a1af	/Data/Resources/unity_builtin_extra#Legacy Shaders/VertexLit#var19.0
+vs_data.bin	157	vertex	ee36751253cd810a	/Data/Resources/unity_builtin_extra#Legacy Shaders/VertexLit#var19.1
+ps_data.bin	154	pixel	8520cfca4be24b13	/Data/Resources/unity_builtin_extra#Legacy Shaders/VertexLit#var19.10
+ps_data.bin	155	pixel	c8faf011fa726796	/Data/Resources/unity_builtin_extra#Legacy Shaders/VertexLit#var19.11
+vs_data.bin	158	vertex	90db8acea3c5736f	/Data/Resources/unity_builtin_extra#Legacy Shaders/VertexLit#var19.2
+ps_data.bin	156	pixel	a715dc14f88017d9	/Data/Resources/unity_builtin_extra#Legacy Shaders/VertexLit#var19.3
+ps_data.bin	157	pixel	3c42967370c401a9	/Data/Resources/unity_builtin_extra#Legacy Shaders/VertexLit#var19.4
+ps_data.bin	158	pixel	62ca79f46fa148a7	/Data/Resources/unity_builtin_extra#Legacy Shaders/VertexLit#var19.5
+vs_data.bin	159	vertex	b15adb90e647aa9d	/Data/Resources/unity_builtin_extra#Legacy Shaders/VertexLit#var19.6
+ps_data.bin	159	pixel	9bbd2c19c9fa4111	/Data/Resources/unity_builtin_extra#Legacy Shaders/VertexLit#var19.7
+vs_data.bin	160	vertex	a80269c2927de9ee	/Data/Resources/unity_builtin_extra#Legacy Shaders/VertexLit#var19.8
+vs_data.bin	161	vertex	0cdf55a61a0561c4	/Data/Resources/unity_builtin_extra#Legacy Shaders/VertexLit#var19.9
+vs_data.bin	162	vertex	c5bf2d8317005caf	/Data/Resources/unity_builtin_extra#Sprites/Mask#var19.0
+vs_data.bin	163	vertex	503faafd7826e5b0	/Data/Resources/unity_builtin_extra#Sprites/Mask#var19.1
+ps_data.bin	160	pixel	b0b61e66a451d606	/Data/Resources/unity_builtin_extra#Sprites/Mask#var19.2
+ps_data.bin	161	pixel	606b0ffd8a35023e	/Data/Resources/unity_builtin_extra#Sprites/Mask#var19.3
+vs_data.bin	164	vertex	258b8fb7688c1da7	/Data/Resources/unity_builtin_extra#UI/Default#var19.0
+vs_data.bin	165	vertex	c65a429265a910f1	/Data/Resources/unity_builtin_extra#UI/Default#var19.1
+vs_data.bin	166	vertex	fed4e9b45f6204fe	/Data/Resources/unity_builtin_extra#UI/Default#var19.2
+vs_data.bin	167	vertex	ce060ef402a889ef	/Data/Resources/unity_builtin_extra#UI/Default#var19.3
+ps_data.bin	162	pixel	fd54f34b224a61d6	/Data/Resources/unity_builtin_extra#UI/Default#var19.4
+ps_data.bin	163	pixel	af80868174c5c274	/Data/Resources/unity_builtin_extra#UI/Default#var19.5
+ps_data.bin	164	pixel	5aee1e8087a5ac3e	/Data/Resources/unity_builtin_extra#UI/Default#var19.6
+ps_data.bin	165	pixel	d7f1cded7f19065f	/Data/Resources/unity_builtin_extra#UI/Default#var19.7
+vs_data.bin	168	vertex	5ffcedff213e557f	/Data/globalgamemanagers.assets#Custom/GameView#var19.0
+vs_data.bin	169	vertex	7bd716fff0c9ea94	/Data/globalgamemanagers.assets#Custom/GameView#var19.10
+ps_data.bin	166	pixel	696fc939e7f09fc7	/Data/globalgamemanagers.assets#Custom/GameView#var19.100
+ps_data.bin	167	pixel	98ea7f04e3ba2d73	/Data/globalgamemanagers.assets#Custom/GameView#var19.101
+ps_data.bin	168	pixel	83a27a81b06885b8	/Data/globalgamemanagers.assets#Custom/GameView#var19.102
+ps_data.bin	169	pixel	df1ac7f3e47984a0	/Data/globalgamemanagers.assets#Custom/GameView#var19.104
+ps_data.bin	170	pixel	c90640506b7b522a	/Data/globalgamemanagers.assets#Custom/GameView#var19.105
+ps_data.bin	171	pixel	179c74862336a3a2	/Data/globalgamemanagers.assets#Custom/GameView#var19.106
+ps_data.bin	172	pixel	4b5cc707df858638	/Data/globalgamemanagers.assets#Custom/GameView#var19.112
+ps_data.bin	173	pixel	f9c053cb189db1ea	/Data/globalgamemanagers.assets#Custom/GameView#var19.113
+ps_data.bin	174	pixel	ce1dd07ea57bdb67	/Data/globalgamemanagers.assets#Custom/GameView#var19.114
+ps_data.bin	175	pixel	158c036b73433d2d	/Data/globalgamemanagers.assets#Custom/GameView#var19.116
+ps_data.bin	176	pixel	523071c664f6993b	/Data/globalgamemanagers.assets#Custom/GameView#var19.117
+ps_data.bin	177	pixel	87483ea278d44cba	/Data/globalgamemanagers.assets#Custom/GameView#var19.118
+ps_data.bin	178	pixel	7e6c9b4b73f0a4fe	/Data/globalgamemanagers.assets#Custom/GameView#var19.120
+ps_data.bin	179	pixel	876669410be8732c	/Data/globalgamemanagers.assets#Custom/GameView#var19.121
+ps_data.bin	180	pixel	265d2e83186aada2	/Data/globalgamemanagers.assets#Custom/GameView#var19.122
+vs_data.bin	170	vertex	3dc6f5cb2d441688	/Data/globalgamemanagers.assets#Custom/GameView#var19.16
+vs_data.bin	171	vertex	f4011cd84e9e8991	/Data/globalgamemanagers.assets#Custom/GameView#var19.18
+vs_data.bin	172	vertex	f2788c21b8e5834f	/Data/globalgamemanagers.assets#Custom/GameView#var19.2
+vs_data.bin	173	vertex	64bf920ca96a6a12	/Data/globalgamemanagers.assets#Custom/GameView#var19.20
+vs_data.bin	174	vertex	a1e22b068ebac422	/Data/globalgamemanagers.assets#Custom/GameView#var19.22
+vs_data.bin	175	vertex	539a85d4c7ff4abe	/Data/globalgamemanagers.assets#Custom/GameView#var19.24
+vs_data.bin	176	vertex	5d252a477168abc0	/Data/globalgamemanagers.assets#Custom/GameView#var19.26
+vs_data.bin	177	vertex	fe52e720da55e083	/Data/globalgamemanagers.assets#Custom/GameView#var19.32
+vs_data.bin	178	vertex	36ff58faae215161	/Data/globalgamemanagers.assets#Custom/GameView#var19.33
+vs_data.bin	179	vertex	8e5c4e997b3d67d1	/Data/globalgamemanagers.assets#Custom/GameView#var19.34
+vs_data.bin	180	vertex	3ff78b551785eb0e	/Data/globalgamemanagers.assets#Custom/GameView#var19.36
+vs_data.bin	181	vertex	4281899d2c2e0438	/Data/globalgamemanagers.assets#Custom/GameView#var19.37
+vs_data.bin	182	vertex	67f1f79270c167bd	/Data/globalgamemanagers.assets#Custom/GameView#var19.38
+vs_data.bin	183	vertex	f498527f24450812	/Data/globalgamemanagers.assets#Custom/GameView#var19.4
+vs_data.bin	184	vertex	565d2ef6d282b748	/Data/globalgamemanagers.assets#Custom/GameView#var19.40
+vs_data.bin	185	vertex	b3d9252df9c37267	/Data/globalgamemanagers.assets#Custom/GameView#var19.41
+vs_data.bin	186	vertex	c10e0b86ad45fa2b	/Data/globalgamemanagers.assets#Custom/GameView#var19.42
+vs_data.bin	187	vertex	fec5c78e96eb3978	/Data/globalgamemanagers.assets#Custom/GameView#var19.48
+vs_data.bin	188	vertex	50937f6b85b8cec5	/Data/globalgamemanagers.assets#Custom/GameView#var19.49
+vs_data.bin	189	vertex	5b684c0f0e82eb92	/Data/globalgamemanagers.assets#Custom/GameView#var19.50
+vs_data.bin	190	vertex	0ddeb442ed475cc0	/Data/globalgamemanagers.assets#Custom/GameView#var19.52
+vs_data.bin	191	vertex	aaf560a2504b84af	/Data/globalgamemanagers.assets#Custom/GameView#var19.53
+vs_data.bin	192	vertex	1cd614655fd70740	/Data/globalgamemanagers.assets#Custom/GameView#var19.54
+vs_data.bin	193	vertex	d4fb448ac3e70e7e	/Data/globalgamemanagers.assets#Custom/GameView#var19.56
+vs_data.bin	194	vertex	9a6893c297691a8e	/Data/globalgamemanagers.assets#Custom/GameView#var19.57
+vs_data.bin	195	vertex	d84eea37294b46a8	/Data/globalgamemanagers.assets#Custom/GameView#var19.58
+vs_data.bin	196	vertex	0de73eb33059a88f	/Data/globalgamemanagers.assets#Custom/GameView#var19.6
+ps_data.bin	181	pixel	c1a5da9c639c48fa	/Data/globalgamemanagers.assets#Custom/GameView#var19.64
+ps_data.bin	182	pixel	e186ed68adef3321	/Data/globalgamemanagers.assets#Custom/GameView#var19.66
+ps_data.bin	183	pixel	c36a2f11fd6986ee	/Data/globalgamemanagers.assets#Custom/GameView#var19.68
+ps_data.bin	184	pixel	76ed17e05686a932	/Data/globalgamemanagers.assets#Custom/GameView#var19.70
+ps_data.bin	185	pixel	f82a3a6c3cb0b9e0	/Data/globalgamemanagers.assets#Custom/GameView#var19.72
+ps_data.bin	186	pixel	704d4d692c2530e8	/Data/globalgamemanagers.assets#Custom/GameView#var19.74
+vs_data.bin	197	vertex	1f5d92531f0803ac	/Data/globalgamemanagers.assets#Custom/GameView#var19.8
+ps_data.bin	187	pixel	f817dd9502c9955a	/Data/globalgamemanagers.assets#Custom/GameView#var19.80
+ps_data.bin	188	pixel	4cb23af65cf5ff39	/Data/globalgamemanagers.assets#Custom/GameView#var19.82
+ps_data.bin	189	pixel	93fe5a27c95ceb92	/Data/globalgamemanagers.assets#Custom/GameView#var19.84
+ps_data.bin	190	pixel	e4dc8077b40dde8f	/Data/globalgamemanagers.assets#Custom/GameView#var19.86
+ps_data.bin	191	pixel	4ea4082d3fb32a17	/Data/globalgamemanagers.assets#Custom/GameView#var19.88
+ps_data.bin	192	pixel	a2ce20502f39bd31	/Data/globalgamemanagers.assets#Custom/GameView#var19.90
+ps_data.bin	193	pixel	5c03995f26f88ab0	/Data/globalgamemanagers.assets#Custom/GameView#var19.96
+ps_data.bin	194	pixel	d5eecc131be8fd92	/Data/globalgamemanagers.assets#Custom/GameView#var19.97
+ps_data.bin	195	pixel	799520befd0b507d	/Data/globalgamemanagers.assets#Custom/GameView#var19.98
+vs_data.bin	198	vertex	8a78041e957b2368	/Data/globalgamemanagers.assets#Custom/Menu#var19.0
+vs_data.bin	199	vertex	5fa9d87d67df8833	/Data/globalgamemanagers.assets#Custom/Menu#var19.1
+ps_data.bin	196	pixel	d2c61f23d0b2a979	/Data/globalgamemanagers.assets#Custom/Menu#var19.2
+ps_data.bin	197	pixel	ea4f4f95ded106f8	/Data/globalgamemanagers.assets#Custom/Menu#var19.3
+vs_data.bin	200	vertex	71a27eb1622474ea	/Data/globalgamemanagers.assets#Custom/SGParticles/Additive#var19.0
+vs_data.bin	201	vertex	8ccb247228ff25c0	/Data/globalgamemanagers.assets#Custom/SGParticles/Additive#var19.1
+ps_data.bin	198	pixel	37c6fb64465986e0	/Data/globalgamemanagers.assets#Custom/SGParticles/Additive#var19.2
+ps_data.bin	199	pixel	be7d7ed61607ec41	/Data/globalgamemanagers.assets#Custom/SGParticles/Additive#var19.3
+vs_data.bin	202	vertex	62be2ce6d275634f	/Data/globalgamemanagers.assets#Custom/SGParticles/Alpha Blended#var19.0
+vs_data.bin	203	vertex	7e0473df50609ae3	/Data/globalgamemanagers.assets#Custom/SGParticles/Alpha Blended#var19.1
+ps_data.bin	200	pixel	e7ec10a5c7f50d8e	/Data/globalgamemanagers.assets#Custom/SGParticles/Alpha Blended#var19.2
+ps_data.bin	201	pixel	16117225263abfe8	/Data/globalgamemanagers.assets#Custom/SGParticles/Alpha Blended#var19.3
+vs_data.bin	204	vertex	f0bc868a423dc3c4	/Data/globalgamemanagers.assets#Custom/SGParticles/Dissolve#var19.0
+vs_data.bin	205	vertex	ef7cb93c92ae5f02	/Data/globalgamemanagers.assets#Custom/SGParticles/Dissolve#var19.1
+ps_data.bin	202	pixel	c7de528c2f728256	/Data/globalgamemanagers.assets#Custom/SGParticles/Dissolve#var19.2
+ps_data.bin	203	pixel	ce525fe6883760dc	/Data/globalgamemanagers.assets#Custom/SGParticles/Dissolve#var19.3
+vs_data.bin	206	vertex	0e4bce2d0e78c669	/Data/globalgamemanagers.assets#Custom/SGParticles/Invert#var19.0
+vs_data.bin	207	vertex	9edc1a87fa35a849	/Data/globalgamemanagers.assets#Custom/SGParticles/Invert#var19.1
+ps_data.bin	204	pixel	7c185c1907df4c32	/Data/globalgamemanagers.assets#Custom/SGParticles/Invert#var19.2
+ps_data.bin	205	pixel	2e1659f7ee2cb151	/Data/globalgamemanagers.assets#Custom/SGParticles/Invert#var19.3
+vs_data.bin	208	vertex	67e6fd3978069cce	/Data/globalgamemanagers.assets#Custom/SGParticles/Multiply#var19.0
+vs_data.bin	209	vertex	5ca4d40a048bab5c	/Data/globalgamemanagers.assets#Custom/SGParticles/Multiply#var19.1
+ps_data.bin	206	pixel	cabfc4f4fd78ce60	/Data/globalgamemanagers.assets#Custom/SGParticles/Multiply#var19.2
+ps_data.bin	207	pixel	e16d335d7b31ceb9	/Data/globalgamemanagers.assets#Custom/SGParticles/Multiply#var19.3
+vs_data.bin	210	vertex	df84c67228f9746f	/Data/globalgamemanagers.assets#Hidden/AdditiveBlend#var19.0
+ps_data.bin	208	pixel	019f95d2cfa17651	/Data/globalgamemanagers.assets#Hidden/AdditiveBlend#var19.1
+vs_data.bin	211	vertex	c6a117f30fe3621e	/Data/globalgamemanagers.assets#Hidden/BlendFog#var19.0
+vs_data.bin	212	vertex	e57f210b69e3b9df	/Data/globalgamemanagers.assets#Hidden/BlendFog#var19.1
+ps_data.bin	209	pixel	09862a7106bac0c0	/Data/globalgamemanagers.assets#Hidden/BlendFog#var19.2
+ps_data.bin	210	pixel	263e8d7eccdabc53	/Data/globalgamemanagers.assets#Hidden/BlendFog#var19.3
+vs_data.bin	213	vertex	4c9d7e87fd5e1ea7	/Data/globalgamemanagers.assets#Hidden/BlendFogAlpha#var19.0
+ps_data.bin	211	pixel	49a12b1cc5319edf	/Data/globalgamemanagers.assets#Hidden/BlendFogAlpha#var19.1
+vs_data.bin	214	vertex	d372154849738c48	/Data/globalgamemanagers.assets#Hidden/FXAA3#var19.0
+ps_data.bin	212	pixel	077dc49b55bc0580	/Data/globalgamemanagers.assets#Hidden/FXAA3#var19.1
+vs_data.bin	215	vertex	ebfeeb3fb9851737	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.0
+vs_data.bin	216	vertex	381765ac497dabce	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.1
+ps_data.bin	213	pixel	e1436ed1d79a0236	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.100
+ps_data.bin	214	pixel	3e22f5f1534aed15	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.101
+ps_data.bin	215	pixel	d84b0839c8d67347	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.102
+ps_data.bin	216	pixel	f039edae159c28af	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.103
+ps_data.bin	217	pixel	2c377aa80d35e21c	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.104
+ps_data.bin	218	pixel	71190d8005037ce5	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.105
+ps_data.bin	219	pixel	886fe9f763164c78	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.106
+ps_data.bin	220	pixel	356753a1824d9405	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.107
+ps_data.bin	221	pixel	6d7a481237cb5b58	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.108
+ps_data.bin	222	pixel	bbdf24516190d239	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.109
+ps_data.bin	223	pixel	00e41df45833c4da	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.110
+ps_data.bin	224	pixel	620dfaf56eb43922	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.111
+ps_data.bin	225	pixel	37fb13fa9a9157d8	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.112
+ps_data.bin	226	pixel	11fee21277e175bc	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.113
+ps_data.bin	227	pixel	214bba368cbd4607	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.114
+ps_data.bin	228	pixel	04c408c1625ffe91	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.115
+ps_data.bin	229	pixel	7e25ab21ea61e1a5	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.116
+ps_data.bin	230	pixel	7530ec72dfa089c0	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.117
+ps_data.bin	231	pixel	3a1ffade93190d46	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.118
+ps_data.bin	232	pixel	d1585c1299d3cdef	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.119
+ps_data.bin	233	pixel	06be6e5490247c1a	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.120
+ps_data.bin	234	pixel	d79dfdab3d787aca	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.121
+ps_data.bin	235	pixel	2db74e4c61b62fa5	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.122
+ps_data.bin	236	pixel	97b1a8d21d025d18	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.123
+ps_data.bin	237	pixel	c9a0c46bfbfd132f	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.124
+ps_data.bin	238	pixel	c7de1b70ff82757e	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.125
+ps_data.bin	239	pixel	b9a3a5be7d9d8c3c	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.126
+ps_data.bin	240	pixel	5f3e509f3be1d8b4	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.127
+ps_data.bin	241	pixel	bd0233d0cca9a15d	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.128
+ps_data.bin	242	pixel	ab34ffdeb3fcff77	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.129
+ps_data.bin	243	pixel	1cbfdf936e488b69	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.130
+ps_data.bin	244	pixel	0b8f7acebc94b317	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.131
+ps_data.bin	245	pixel	dd23e2da8ef3a486	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.132
+ps_data.bin	246	pixel	a8492cd4aebd1ff3	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.133
+ps_data.bin	247	pixel	ba8ba9da1c0a90b2	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.134
+ps_data.bin	248	pixel	7edd1a0d21fbb585	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.135
+ps_data.bin	249	pixel	09ec749f8453a4e0	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.136
+ps_data.bin	250	pixel	b356f00546150b6a	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.137
+ps_data.bin	251	pixel	92203795d1de20f4	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.138
+ps_data.bin	252	pixel	9c3254dd2540eb67	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.139
+ps_data.bin	253	pixel	d090890d60bcacc9	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.140
+ps_data.bin	254	pixel	e32cf75833868a87	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.141
+ps_data.bin	255	pixel	93a57d6dc1bdf2f7	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.142
+ps_data.bin	256	pixel	cfbbd52d4145e080	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.143
+ps_data.bin	257	pixel	d23a135df88c289b	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.144
+ps_data.bin	258	pixel	f6afc5b8cd93bdfe	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.145
+ps_data.bin	259	pixel	ec53bb2f342ab853	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.146
+ps_data.bin	260	pixel	45b97a98879ee210	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.147
+ps_data.bin	261	pixel	1ffec8d5ca264ba5	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.148
+ps_data.bin	262	pixel	ca57bc9823b26c6a	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.149
+ps_data.bin	263	pixel	8360cb651c978156	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.150
+ps_data.bin	264	pixel	c6876c2cdf704986	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.151
+vs_data.bin	217	vertex	2d6711edd124a912	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.152
+vs_data.bin	218	vertex	78aeb7529a70ec72	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.153
+vs_data.bin	219	vertex	6354adb7082ee1b1	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.154
+vs_data.bin	220	vertex	a629d81bb18cdf18	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.155
+ps_data.bin	265	pixel	7f08d4fe31ecf886	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.156
+ps_data.bin	266	pixel	60ac9b56e7caf836	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.157
+ps_data.bin	267	pixel	ca8c12b33a14a30e	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.158
+ps_data.bin	268	pixel	69c22db058028e1e	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.159
+vs_data.bin	221	vertex	34eddf56a3d0981c	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.16
+vs_data.bin	222	vertex	f4bddf110732e557	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.17
+vs_data.bin	223	vertex	4890f906bbe8378d	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.19
+vs_data.bin	224	vertex	b752aac411b55c86	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.20
+vs_data.bin	225	vertex	a74b868fedd32822	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.3
+ps_data.bin	269	pixel	b192f0bf73f3131f	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.32
+ps_data.bin	270	pixel	65912fd08146bad1	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.33
+ps_data.bin	271	pixel	9f142bbf5b5a1618	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.35
+ps_data.bin	272	pixel	e669ba681cf7c367	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.36
+vs_data.bin	226	vertex	dd0331cca68d22fe	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.4
+ps_data.bin	273	pixel	c9d5d00f96b9bed2	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.40
+ps_data.bin	274	pixel	eb7f4bc3449d853f	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.41
+ps_data.bin	275	pixel	f2b1cbfa85056531	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.43
+ps_data.bin	276	pixel	2818e6ec77bac033	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.44
+vs_data.bin	227	vertex	02457fa61b0c6fcb	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.48
+vs_data.bin	228	vertex	7b173d3a3fcf8090	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.49
+vs_data.bin	229	vertex	7b2a95849dd489b5	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.50
+vs_data.bin	230	vertex	e4cd683c67baa0ab	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.51
+vs_data.bin	231	vertex	74fa3f550c6d2a3b	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.52
+vs_data.bin	232	vertex	5bc3f1d8f81ca75e	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.53
+vs_data.bin	233	vertex	878b41d14c777a89	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.54
+vs_data.bin	234	vertex	833d943c1c070020	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.55
+vs_data.bin	235	vertex	9e1a191c69030083	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.56
+vs_data.bin	236	vertex	530673fa1ee1ab67	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.57
+vs_data.bin	237	vertex	fb67261bb44386e6	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.58
+vs_data.bin	238	vertex	731e9e53deef74ab	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.59
+vs_data.bin	239	vertex	13fc1f99ef6c6ad7	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.60
+vs_data.bin	240	vertex	dd71298366674af8	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.61
+vs_data.bin	241	vertex	6f0fe3e9cd8f3708	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.62
+vs_data.bin	242	vertex	9229a99b461bddf6	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.63
+vs_data.bin	243	vertex	80b9012e64d06e24	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.64
+vs_data.bin	244	vertex	6ac09e3537054900	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.65
+vs_data.bin	245	vertex	547b57a30b5f6827	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.66
+vs_data.bin	246	vertex	31b419a26e1569c6	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.67
+vs_data.bin	247	vertex	b1c92b9cf6cd98d1	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.68
+vs_data.bin	248	vertex	f0772d4981364ec8	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.69
+vs_data.bin	249	vertex	4f554072ef7a878d	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.70
+vs_data.bin	250	vertex	dac68dcfaf1c7c5b	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.71
+vs_data.bin	251	vertex	03c6152d7fe520d0	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.72
+vs_data.bin	252	vertex	d57af5762d37d02b	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.73
+vs_data.bin	253	vertex	51bc538f1ff0b93e	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.74
+vs_data.bin	254	vertex	a1ff8dc70d184e3b	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.75
+vs_data.bin	255	vertex	93ad26dd70215bf4	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.76
+vs_data.bin	256	vertex	0909b64fbe693faf	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.77
+vs_data.bin	257	vertex	7917d9bbfe7e6ee8	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.78
+vs_data.bin	258	vertex	0f0af66f4781a7dd	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.79
+vs_data.bin	259	vertex	7944b413c524d634	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.80
+vs_data.bin	260	vertex	4689a407dc40d3b6	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.81
+vs_data.bin	261	vertex	7c54cd470155f618	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.82
+vs_data.bin	262	vertex	b56ef0ce73cf1cdf	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.83
+vs_data.bin	263	vertex	f178512d8a2e56e7	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.84
+vs_data.bin	264	vertex	5ac779568be0d2d4	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.85
+vs_data.bin	265	vertex	95800e050be2c96f	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.86
+vs_data.bin	266	vertex	8c4098ba5e3d2c12	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.87
+vs_data.bin	267	vertex	c22e34dafa6daf21	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.88
+vs_data.bin	268	vertex	d37989542d71a477	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.89
+vs_data.bin	269	vertex	8a5401d756c18c5d	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.90
+vs_data.bin	270	vertex	341e2ab150ba3935	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.91
+vs_data.bin	271	vertex	02dd107e11ddd4d1	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.92
+vs_data.bin	272	vertex	3812889edd20559d	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.93
+vs_data.bin	273	vertex	44635c877dd4d607	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.94
+vs_data.bin	274	vertex	7c9245702602dc28	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.95
+vs_data.bin	275	vertex	51820823c5fe58a2	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.96
+vs_data.bin	276	vertex	e6a92d59bbaaa050	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.97
+vs_data.bin	277	vertex	ed51614dd6908ef7	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.98
+vs_data.bin	278	vertex	7ec7e68c07a4f140	/Data/globalgamemanagers.assets#Shader Forge/Character#var19.99
+vs_data.bin	279	vertex	88117b00db5380a0	/Data/globalgamemanagers.assets#Shader Forge/Environment#var19.0
+vs_data.bin	280	vertex	e10d5d43739b355c	/Data/globalgamemanagers.assets#Shader Forge/Environment#var19.12
+vs_data.bin	281	vertex	6d65bc2634ab0485	/Data/globalgamemanagers.assets#Shader Forge/Environment#var19.13
+vs_data.bin	282	vertex	33d44ee06d23793c	/Data/globalgamemanagers.assets#Shader Forge/Environment#var19.14
+vs_data.bin	283	vertex	373a5be6c26a683d	/Data/globalgamemanagers.assets#Shader Forge/Environment#var19.15
+vs_data.bin	284	vertex	62cbee470ccb52eb	/Data/globalgamemanagers.assets#Shader Forge/Environment#var19.16
+vs_data.bin	285	vertex	f258f8ac77c534c6	/Data/globalgamemanagers.assets#Shader Forge/Environment#var19.17
+vs_data.bin	286	vertex	a2b0bd69ad9cfb20	/Data/globalgamemanagers.assets#Shader Forge/Environment#var19.18
+vs_data.bin	287	vertex	27b21d9d02add735	/Data/globalgamemanagers.assets#Shader Forge/Environment#var19.19
+vs_data.bin	288	vertex	ba73fa1fa85a09b1	/Data/globalgamemanagers.assets#Shader Forge/Environment#var19.20
+vs_data.bin	289	vertex	af6f22733196ffad	/Data/globalgamemanagers.assets#Shader Forge/Environment#var19.21
+vs_data.bin	290	vertex	7c10f738485412d5	/Data/globalgamemanagers.assets#Shader Forge/Environment#var19.22
+vs_data.bin	291	vertex	cd38cf4ab4b06be5	/Data/globalgamemanagers.assets#Shader Forge/Environment#var19.23
+vs_data.bin	292	vertex	612bb67d4bed166c	/Data/globalgamemanagers.assets#Shader Forge/Environment#var19.24
+ps_data.bin	277	pixel	ab83ca39df5aec6d	/Data/globalgamemanagers.assets#Shader Forge/Environment#var19.25
+ps_data.bin	278	pixel	acf8dcb6da55d66f	/Data/globalgamemanagers.assets#Shader Forge/Environment#var19.26
+ps_data.bin	279	pixel	6f6f4bf19f69b7a6	/Data/globalgamemanagers.assets#Shader Forge/Environment#var19.27
+ps_data.bin	280	pixel	272cfbec88d945d8	/Data/globalgamemanagers.assets#Shader Forge/Environment#var19.28
+ps_data.bin	281	pixel	2acb6f6a263967fe	/Data/globalgamemanagers.assets#Shader Forge/Environment#var19.29
+ps_data.bin	282	pixel	d7876ee37b47b430	/Data/globalgamemanagers.assets#Shader Forge/Environment#var19.30
+ps_data.bin	283	pixel	02f99aad48be3a53	/Data/globalgamemanagers.assets#Shader Forge/Environment#var19.31
+ps_data.bin	284	pixel	d6248e293f14d505	/Data/globalgamemanagers.assets#Shader Forge/Environment#var19.32
+ps_data.bin	285	pixel	ed0196bf3bd1e8b9	/Data/globalgamemanagers.assets#Shader Forge/Environment#var19.33
+ps_data.bin	286	pixel	127b9044750a6323	/Data/globalgamemanagers.assets#Shader Forge/Environment#var19.34
+ps_data.bin	287	pixel	d44a35028d3d13de	/Data/globalgamemanagers.assets#Shader Forge/Environment#var19.35
+ps_data.bin	288	pixel	3dbcc36758a26c25	/Data/globalgamemanagers.assets#Shader Forge/Environment#var19.36
+ps_data.bin	289	pixel	80fa221e61a37eda	/Data/globalgamemanagers.assets#Shader Forge/Environment#var19.37
+ps_data.bin	290	pixel	b58c119424790d74	/Data/globalgamemanagers.assets#Shader Forge/Environment#var19.8
+vs_data.bin	293	vertex	529057b2d568b016	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.0
+vs_data.bin	294	vertex	bba50eda25c9eeab	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.1
+vs_data.bin	295	vertex	f1a2113248904cd0	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.10
+vs_data.bin	296	vertex	f6a4e8bed042a211	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.100
+vs_data.bin	297	vertex	359d3925e7668213	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.101
+vs_data.bin	298	vertex	8595dd334a6bc013	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.102
+vs_data.bin	299	vertex	bf3b3ce90ca01c7a	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.103
+vs_data.bin	300	vertex	5097e592bbc24795	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.104
+vs_data.bin	301	vertex	1f9f2a8899f09bc0	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.105
+vs_data.bin	302	vertex	3663c725ed596834	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.106
+vs_data.bin	303	vertex	4c67e1422f488ba2	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.107
+vs_data.bin	304	vertex	37ed5c56621a94e1	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.108
+vs_data.bin	305	vertex	922ff82bc9115e3a	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.109
+vs_data.bin	306	vertex	2261e8d4ba23ecc3	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.11
+vs_data.bin	307	vertex	ee7d8bedad3c98ad	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.110
+vs_data.bin	308	vertex	288903c58ef90757	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.111
+vs_data.bin	309	vertex	0a47529e1dd9ce01	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.112
+vs_data.bin	310	vertex	39f72056e8073d5d	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.113
+vs_data.bin	311	vertex	75c44dcac0ce9e04	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.114
+vs_data.bin	312	vertex	e32d152ceaaf2dd7	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.115
+vs_data.bin	313	vertex	9a6220a56ff88c61	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.116
+vs_data.bin	314	vertex	981c38bb3fb81f7b	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.117
+vs_data.bin	315	vertex	877c4353171f166d	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.118
+vs_data.bin	316	vertex	345754ac58d2b06d	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.119
+vs_data.bin	317	vertex	60b28b7bbd9ff4b2	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.12
+vs_data.bin	318	vertex	757d4e5d35d605f1	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.120
+vs_data.bin	319	vertex	cb0ba76e82df7a15	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.121
+vs_data.bin	320	vertex	9d11c996c3bbd751	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.122
+vs_data.bin	321	vertex	856d1a627ddb850d	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.123
+vs_data.bin	322	vertex	e077328968ed35d6	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.124
+vs_data.bin	323	vertex	c06a4ac4db285a86	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.125
+vs_data.bin	324	vertex	ab9c09bce5cb3848	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.126
+vs_data.bin	325	vertex	81947475d41cca5f	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.127
+vs_data.bin	326	vertex	20083bebdcc2ef08	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.128
+vs_data.bin	327	vertex	e0fd9ddf18733477	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.129
+vs_data.bin	328	vertex	c540d8998e9c5664	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.130
+vs_data.bin	329	vertex	464aeac31c6c8acc	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.131
+vs_data.bin	330	vertex	191ab3f165166dca	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.132
+vs_data.bin	331	vertex	15f10a52d55db93d	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.133
+vs_data.bin	332	vertex	6c1e7554147c2eaa	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.134
+vs_data.bin	333	vertex	5baf66cae27b390a	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.135
+vs_data.bin	334	vertex	f8814c094b385fee	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.136
+vs_data.bin	335	vertex	0935f5c5299cde73	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.137
+vs_data.bin	336	vertex	c765f86f40785168	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.138
+vs_data.bin	337	vertex	12e8519054ebd782	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.139
+vs_data.bin	338	vertex	39224aeb87916d09	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.140
+vs_data.bin	339	vertex	5d8878b677d8aa5b	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.141
+vs_data.bin	340	vertex	811afe10a6ea012c	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.142
+vs_data.bin	341	vertex	df145221f1d4acb5	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.143
+vs_data.bin	342	vertex	9d3b48b75256c8a6	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.144
+vs_data.bin	343	vertex	882a8c82262704d5	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.145
+vs_data.bin	344	vertex	654568ff3d204995	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.146
+vs_data.bin	345	vertex	f16e22c8f716296b	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.147
+vs_data.bin	346	vertex	95a40f7b2f92eeaa	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.148
+vs_data.bin	347	vertex	e382b08e36831a8b	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.149
+ps_data.bin	291	pixel	f8e9bf83385d4f64	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.150
+ps_data.bin	292	pixel	05c0cb5517358121	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.151
+ps_data.bin	293	pixel	7c03324b65d4b4a3	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.152
+ps_data.bin	294	pixel	b83ef6d31ea5652a	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.153
+ps_data.bin	295	pixel	70a69b0661832bc7	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.154
+ps_data.bin	296	pixel	86cd6819aebbc176	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.155
+ps_data.bin	297	pixel	4bc2f91c1344ec11	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.156
+ps_data.bin	298	pixel	b19251b6800a2411	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.157
+ps_data.bin	299	pixel	44680345457f0e09	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.158
+ps_data.bin	300	pixel	ab5a19b2bdfb6498	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.159
+ps_data.bin	301	pixel	3be551da37d9d8fb	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.160
+ps_data.bin	302	pixel	63cb879200a9ba7a	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.161
+ps_data.bin	303	pixel	469b89c5d01a2d0f	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.162
+ps_data.bin	304	pixel	783dce926901b0ed	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.163
+ps_data.bin	305	pixel	33bf355df4bf856c	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.164
+ps_data.bin	306	pixel	968613b1f6fa93e3	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.165
+ps_data.bin	307	pixel	4d5ee74669652096	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.166
+ps_data.bin	308	pixel	6df69c1727553a84	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.167
+ps_data.bin	309	pixel	444a221cb1bb41a2	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.168
+ps_data.bin	310	pixel	d50be454f2afd3ef	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.169
+ps_data.bin	311	pixel	d46386e1e9eb6b77	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.170
+ps_data.bin	312	pixel	0d19c84675414078	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.171
+ps_data.bin	313	pixel	23774b1a5e75fd1e	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.172
+ps_data.bin	314	pixel	f54babae3c9189f0	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.173
+ps_data.bin	315	pixel	4e162f394fffcf22	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.174
+ps_data.bin	316	pixel	a2f9e0aec4d291c3	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.175
+ps_data.bin	317	pixel	bf51312a9cbef7e4	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.176
+ps_data.bin	318	pixel	e00f3b91a19052fd	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.177
+ps_data.bin	319	pixel	9416772668505b8b	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.178
+ps_data.bin	320	pixel	c6a319f425351892	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.179
+ps_data.bin	321	pixel	b7a90182569525c5	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.180
+ps_data.bin	322	pixel	4cffdd4dfa165f90	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.181
+ps_data.bin	323	pixel	0da0867cdfa4314e	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.182
+ps_data.bin	324	pixel	7531dc688a516995	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.183
+ps_data.bin	325	pixel	c6839c12b6c15aa6	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.184
+ps_data.bin	326	pixel	15e8072e3f606580	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.185
+ps_data.bin	327	pixel	7c5889ce9825fd6c	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.186
+ps_data.bin	328	pixel	3fa159305656a364	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.187
+ps_data.bin	329	pixel	85113f1fd3625c8f	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.188
+ps_data.bin	330	pixel	c81c28430bbdffb1	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.189
+ps_data.bin	331	pixel	dc4121d3599e86b0	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.190
+ps_data.bin	332	pixel	36cd83b6488a557b	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.191
+ps_data.bin	333	pixel	793754c8c7f588e8	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.192
+ps_data.bin	334	pixel	917ec7cc322d5149	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.193
+ps_data.bin	335	pixel	80f9c29bec62b726	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.194
+ps_data.bin	336	pixel	79447920fd2903bf	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.195
+ps_data.bin	337	pixel	9bc6e8917968759e	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.196
+ps_data.bin	338	pixel	5df1bf62d4dea514	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.197
+ps_data.bin	339	pixel	75b53f19eb483b43	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.198
+ps_data.bin	340	pixel	819a0b9ba479c92d	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.199
+vs_data.bin	348	vertex	7a3848f5ff5cb0eb	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.2
+ps_data.bin	341	pixel	da77d7c2eda50985	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.200
+ps_data.bin	342	pixel	0abbf031fe86cb37	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.201
+ps_data.bin	343	pixel	f27ffa61dd8ed71c	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.202
+ps_data.bin	344	pixel	f12bae7982bc03dd	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.203
+ps_data.bin	345	pixel	74cf6c69f1930af3	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.204
+ps_data.bin	346	pixel	75ec244e3afd66e8	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.205
+ps_data.bin	347	pixel	72141e13ebb3e4f1	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.206
+ps_data.bin	348	pixel	3880e45fcaac9d2c	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.207
+ps_data.bin	349	pixel	bf57bf2fce039ac2	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.208
+ps_data.bin	350	pixel	3e91e3c39069f9a0	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.209
+ps_data.bin	351	pixel	67342c9093fd5fda	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.210
+ps_data.bin	352	pixel	80bc001190afd047	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.211
+ps_data.bin	353	pixel	f1c92f1126267ebe	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.212
+ps_data.bin	354	pixel	9a430536f605e083	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.213
+ps_data.bin	355	pixel	8a8e4e3058ed5144	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.214
+ps_data.bin	356	pixel	65aa1bba77630efc	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.215
+ps_data.bin	357	pixel	f77b92bed64f87aa	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.216
+ps_data.bin	358	pixel	cc0aeed56ec6f408	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.217
+ps_data.bin	359	pixel	e0d4b77d73628f65	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.218
+ps_data.bin	360	pixel	7719fce5804514e1	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.219
+ps_data.bin	361	pixel	ac2bdf4161fb054b	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.220
+ps_data.bin	362	pixel	69603b4d49eace0c	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.221
+ps_data.bin	363	pixel	95be10adb3990f89	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.222
+ps_data.bin	364	pixel	c3be7cadfd381186	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.223
+ps_data.bin	365	pixel	36974f380a46f882	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.224
+ps_data.bin	366	pixel	63168b4654f329f0	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.225
+ps_data.bin	367	pixel	0ae7eac8ea205f77	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.226
+ps_data.bin	368	pixel	b3834655cc58fdfc	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.227
+vs_data.bin	349	vertex	19fadb669aee32ad	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.228
+vs_data.bin	350	vertex	18f23db00a19d370	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.229
+vs_data.bin	351	vertex	68fbe26f12fc5f80	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.230
+vs_data.bin	352	vertex	58795410464be296	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.231
+vs_data.bin	353	vertex	ddb4811ce3032f1c	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.232
+vs_data.bin	354	vertex	55fc26f2d0fc70d4	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.233
+ps_data.bin	369	pixel	0f7b1d56fc1ae005	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.234
+ps_data.bin	370	pixel	5584cea86b4e196a	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.235
+ps_data.bin	371	pixel	8f1bf4306cc0e0a8	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.236
+ps_data.bin	372	pixel	7efb6c255f875fc0	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.237
+ps_data.bin	373	pixel	5d421a68244ce23b	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.238
+ps_data.bin	374	pixel	d5a7d905b07d4e55	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.239
+vs_data.bin	355	vertex	ec88777149e87b6c	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.3
+vs_data.bin	356	vertex	bb91cc3af5a8c788	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.4
+ps_data.bin	375	pixel	bd47ab70b84e9cc0	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.48
+ps_data.bin	376	pixel	a7ec9c57130ed117	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.49
+vs_data.bin	357	vertex	ba3cccad43a379fe	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.5
+ps_data.bin	377	pixel	2cc39ff0d68f0927	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.50
+ps_data.bin	378	pixel	eb0794904bdc0f2c	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.51
+ps_data.bin	379	pixel	e773e65373074e5f	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.52
+ps_data.bin	380	pixel	04f0ff97c869d7f8	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.53
+ps_data.bin	381	pixel	4743a6ad45bbdd00	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.55
+ps_data.bin	382	pixel	61d0953e5f71cae6	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.56
+ps_data.bin	383	pixel	5d7114272bb3920e	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.57
+ps_data.bin	384	pixel	986ca6a724a1d153	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.58
+ps_data.bin	385	pixel	3c7501d2f4c54779	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.59
+ps_data.bin	386	pixel	d31168dcb09d3b20	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.60
+vs_data.bin	358	vertex	4dffcd32a67dda72	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.7
+vs_data.bin	359	vertex	530cac4a08e60253	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.72
+vs_data.bin	360	vertex	9e8ef3562b7ca72a	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.73
+vs_data.bin	361	vertex	9507b087e3af0027	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.74
+vs_data.bin	362	vertex	f0737b600efd5227	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.75
+vs_data.bin	363	vertex	789a86bf8a2e35d9	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.76
+vs_data.bin	364	vertex	703ba8b3e28ad67a	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.77
+vs_data.bin	365	vertex	182b6485603f9e61	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.78
+vs_data.bin	366	vertex	3a6fac770bc76040	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.79
+vs_data.bin	367	vertex	efe4548d91870ded	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.8
+vs_data.bin	368	vertex	d77477606db34387	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.80
+vs_data.bin	369	vertex	5b1edd47d8e6edfe	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.81
+vs_data.bin	370	vertex	78972d5e39bf0188	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.82
+vs_data.bin	371	vertex	c27f54f70b8fa06f	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.83
+vs_data.bin	372	vertex	cbea7460618c57f8	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.84
+vs_data.bin	373	vertex	c67dcbeb445aaa10	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.85
+vs_data.bin	374	vertex	058f5fe7d30cc07c	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.86
+vs_data.bin	375	vertex	c62dd95c49e94571	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.87
+vs_data.bin	376	vertex	aabecee5a3c4b5a0	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.88
+vs_data.bin	377	vertex	712d86b554a7b39f	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.89
+vs_data.bin	378	vertex	201dc2bc90e56b32	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.9
+vs_data.bin	379	vertex	b960d39c1a5e9090	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.90
+vs_data.bin	380	vertex	c8d8eae05c6b8101	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.91
+vs_data.bin	381	vertex	8cbda313e39d6019	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.92
+vs_data.bin	382	vertex	f32a09ff967695dc	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.93
+vs_data.bin	383	vertex	4e7797a425fd6d1a	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.94
+vs_data.bin	384	vertex	63581c3367154a74	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.95
+vs_data.bin	385	vertex	17b725e677ef4a64	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.96
+vs_data.bin	386	vertex	3d57c397b378f640	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.97
+vs_data.bin	387	vertex	0bd3ccaee2b2a11c	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.98
+vs_data.bin	388	vertex	49dd0b30ec8dd2c1	/Data/globalgamemanagers.assets#Shader Forge/EnvironmentPortal#var19.99
+vs_data.bin	389	vertex	10176af3d41e1878	/Data/globalgamemanagers.assets#Shader Forge/Environment_FogPlane#var19.0
+ps_data.bin	387	pixel	3c48137b35665895	/Data/globalgamemanagers.assets#Shader Forge/Environment_FogPlane#var19.1
+vs_data.bin	390	vertex	850bdaeb85ee7c4d	/Data/globalgamemanagers.assets#Shader Forge/Pickup#var19.0
+ps_data.bin	388	pixel	0735bf33646e6e95	/Data/globalgamemanagers.assets#Shader Forge/Pickup#var19.1
+vs_data.bin	391	vertex	1d59194745ba7f93	/Data/globalgamemanagers.assets#Shader Forge/Portal/PortalBorder#var19.0
+vs_data.bin	392	vertex	e05af99a5f313e36	/Data/globalgamemanagers.assets#Shader Forge/Portal/PortalBorder#var19.1
+ps_data.bin	389	pixel	5c7dab0232e72ca5	/Data/globalgamemanagers.assets#Shader Forge/Portal/PortalBorder#var19.2
+ps_data.bin	390	pixel	397ecc8e94cea650	/Data/globalgamemanagers.assets#Shader Forge/Portal/PortalBorder#var19.3
+vs_data.bin	393	vertex	03f9b5976f60258a	/Data/globalgamemanagers.assets#Shader Forge/Portal/PortalInside#var19.0
+ps_data.bin	391	pixel	32f8a275a8b92583	/Data/globalgamemanagers.assets#Shader Forge/Portal/PortalInside#var19.1
+vs_data.bin	394	vertex	b51dad43b8032508	/Data/globalgamemanagers.assets#Shader Forge/Portal/PortalInside#var19.2
+vs_data.bin	395	vertex	b063d8af733ed0ce	/Data/globalgamemanagers.assets#Shader Forge/Portal/PortalInside#var19.3
+ps_data.bin	392	pixel	ffeb1e2b3f901ae0	/Data/globalgamemanagers.assets#Shader Forge/Portal/PortalInside#var19.4
+ps_data.bin	393	pixel	917483601d270d1c	/Data/globalgamemanagers.assets#Shader Forge/Portal/PortalInside#var19.5
+vs_data.bin	396	vertex	a3096fa5c94354b4	/Data/globalgamemanagers.assets#Shader Forge/Portal/PortalMask#var19.0
+ps_data.bin	394	pixel	40ca35aec6a61940	/Data/globalgamemanagers.assets#Shader Forge/Portal/PortalMask#var19.1
+vs_data.bin	397	vertex	efce3654f3788dfa	/Data/globalgamemanagers.assets#Shader Forge/SFFallback#var19.0
+ps_data.bin	395	pixel	e9693019995197a8	/Data/globalgamemanagers.assets#Shader Forge/SFFallback#var19.1
+vs_data.bin	398	vertex	7f5dec372c899a33	/Data/globalgamemanagers.assets#Shader Forge/ScreenspaceEffect#var19.0
+ps_data.bin	396	pixel	69a0582ef16c31c7	/Data/globalgamemanagers.assets#Shader Forge/ScreenspaceEffect#var19.1
+vs_data.bin	399	vertex	149541a4a4c33faa	/Data/globalgamemanagers.assets#Shader Forge/StreakRainbow#var19.0
+ps_data.bin	397	pixel	27509df965c16020	/Data/globalgamemanagers.assets#Shader Forge/StreakRainbow#var19.1
+vs_data.bin	400	vertex	91ddaf899cb1762f	/Data/globalgamemanagers.assets#Shader Forge/VanishEffect#var19.0
+ps_data.bin	398	pixel	5af982c3847bdfa9	/Data/globalgamemanagers.assets#Shader Forge/VanishEffect#var19.1
+vs_data.bin	401	vertex	8ca99d6f01ce400a	/Data/globalgamemanagers.assets#Shader Forge/WheelParticle#var19.0
+ps_data.bin	399	pixel	6e82c55cb0bdea5b	/Data/globalgamemanagers.assets#Shader Forge/WheelParticle#var19.1
+vs_data.bin	402	vertex	4be79bfe82c9905c	/Data/globalgamemanagers.assets#Sprites/Default#var19.0
+vs_data.bin	403	vertex	863239b6fc441367	/Data/globalgamemanagers.assets#Sprites/Default#var19.1
+ps_data.bin	400	pixel	10125ddf47945872	/Data/globalgamemanagers.assets#Sprites/Default#var19.2
+ps_data.bin	401	pixel	694f82d19c51f67c	/Data/globalgamemanagers.assets#Sprites/Default#var19.3
+vs_data.bin	404	vertex	9a6e16b90879fb12	/Data/globalgamemanagers.assets#Standard#var19.0
+vs_data.bin	405	vertex	74972a00d6a8e2e6	/Data/globalgamemanagers.assets#Standard#var19.1
+ps_data.bin	402	pixel	5bb686a2d0bea9d7	/Data/globalgamemanagers.assets#Standard#var19.10
+ps_data.bin	403	pixel	c8d2e7ab04d3cd7e	/Data/globalgamemanagers.assets#Standard#var19.11
+vs_data.bin	406	vertex	350a2a7e969741cb	/Data/globalgamemanagers.assets#Standard#var19.12
+vs_data.bin	407	vertex	5879e62d13276f25	/Data/globalgamemanagers.assets#Standard#var19.13
+vs_data.bin	408	vertex	5cd2203d4333090a	/Data/globalgamemanagers.assets#Standard#var19.14
+vs_data.bin	409	vertex	2c26b7e60912656a	/Data/globalgamemanagers.assets#Standard#var19.15
+vs_data.bin	410	vertex	7ebf2fd1b3e96635	/Data/globalgamemanagers.assets#Standard#var19.16
+vs_data.bin	411	vertex	ca485c815674a2a4	/Data/globalgamemanagers.assets#Standard#var19.17
+vs_data.bin	412	vertex	4baba9b9e1094e8e	/Data/globalgamemanagers.assets#Standard#var19.18
+vs_data.bin	413	vertex	6b3344d395c3b4fd	/Data/globalgamemanagers.assets#Standard#var19.19
+vs_data.bin	414	vertex	6fe662c68e8d09c2	/Data/globalgamemanagers.assets#Standard#var19.2
+vs_data.bin	415	vertex	a573c4382be26b6b	/Data/globalgamemanagers.assets#Standard#var19.20
+vs_data.bin	416	vertex	e48a7f5c5b12fc2b	/Data/globalgamemanagers.assets#Standard#var19.21
+vs_data.bin	417	vertex	920d93b8b42bd573	/Data/globalgamemanagers.assets#Standard#var19.22
+vs_data.bin	418	vertex	2b6c5d69b0156374	/Data/globalgamemanagers.assets#Standard#var19.23
+vs_data.bin	419	vertex	f91b53ca4bd8efe1	/Data/globalgamemanagers.assets#Standard#var19.24
+ps_data.bin	404	pixel	0d3cf11877405f15	/Data/globalgamemanagers.assets#Standard#var19.25
+ps_data.bin	405	pixel	8df1c7149e293e5d	/Data/globalgamemanagers.assets#Standard#var19.26
+ps_data.bin	406	pixel	e365832f830c0cca	/Data/globalgamemanagers.assets#Standard#var19.27
+ps_data.bin	407	pixel	b8733d53faae0d57	/Data/globalgamemanagers.assets#Standard#var19.28
+ps_data.bin	408	pixel	d84c3a5d74117e45	/Data/globalgamemanagers.assets#Standard#var19.29
+vs_data.bin	420	vertex	c61b97f7db057b32	/Data/globalgamemanagers.assets#Standard#var19.3
+ps_data.bin	409	pixel	f9804468b6dfdd84	/Data/globalgamemanagers.assets#Standard#var19.30
+ps_data.bin	410	pixel	895aaa891e85c1f8	/Data/globalgamemanagers.assets#Standard#var19.31
+ps_data.bin	411	pixel	da7fe403be04e62f	/Data/globalgamemanagers.assets#Standard#var19.32
+ps_data.bin	412	pixel	d9224d0592fb5c9a	/Data/globalgamemanagers.assets#Standard#var19.33
+ps_data.bin	413	pixel	09ec3a4638624e75	/Data/globalgamemanagers.assets#Standard#var19.34
+ps_data.bin	414	pixel	0835708c819fb27c	/Data/globalgamemanagers.assets#Standard#var19.35
+ps_data.bin	415	pixel	04c4f4f12ffd248c	/Data/globalgamemanagers.assets#Standard#var19.36
+ps_data.bin	416	pixel	7bf49f36fac135c5	/Data/globalgamemanagers.assets#Standard#var19.37
+vs_data.bin	421	vertex	1c5172e8e4fa2cc3	/Data/globalgamemanagers.assets#Standard#var19.38
+vs_data.bin	422	vertex	8c85a850d0c278a7	/Data/globalgamemanagers.assets#Standard#var19.39
+ps_data.bin	417	pixel	c8ab9021bcb9b9d2	/Data/globalgamemanagers.assets#Standard#var19.40
+ps_data.bin	418	pixel	9dff79a2e6b778c3	/Data/globalgamemanagers.assets#Standard#var19.41
+vs_data.bin	423	vertex	e17cebd3d77f7e00	/Data/globalgamemanagers.assets#Standard#var19.42
+vs_data.bin	424	vertex	bfeb22a34663f250	/Data/globalgamemanagers.assets#Standard#var19.43
+vs_data.bin	425	vertex	bb1150b39101e616	/Data/globalgamemanagers.assets#Standard#var19.44
+ps_data.bin	419	pixel	9117419de5e6aa69	/Data/globalgamemanagers.assets#Standard#var19.45
+ps_data.bin	420	pixel	881181228bec0654	/Data/globalgamemanagers.assets#Standard#var19.46
+ps_data.bin	421	pixel	64788ceb42687a40	/Data/globalgamemanagers.assets#Standard#var19.47
+vs_data.bin	426	vertex	158179f3bfd4c97b	/Data/globalgamemanagers.assets#Standard#var19.48
+ps_data.bin	422	pixel	2b8bd917d7ca1dc6	/Data/globalgamemanagers.assets#Standard#var19.49
+vs_data.bin	427	vertex	9261e3ba19767f04	/Data/globalgamemanagers.assets#Standard#var19.5
+vs_data.bin	428	vertex	9b0d1ed0c885eccc	/Data/globalgamemanagers.assets#Standard#var19.50
+vs_data.bin	429	vertex	1e51d3eae15cc7f8	/Data/globalgamemanagers.assets#Standard#var19.51
+vs_data.bin	430	vertex	e1f69f16a1f56393	/Data/globalgamemanagers.assets#Standard#var19.53
+ps_data.bin	423	pixel	bf0bebfbd73cff91	/Data/globalgamemanagers.assets#Standard#var19.54
+ps_data.bin	424	pixel	6bb0bc97195a70de	/Data/globalgamemanagers.assets#Standard#var19.55
+vs_data.bin	431	vertex	6a019bf7a4c8d354	/Data/globalgamemanagers.assets#Standard#var19.56
+vs_data.bin	432	vertex	14558c9e2fa1362e	/Data/globalgamemanagers.assets#Standard#var19.57
+vs_data.bin	433	vertex	f9c580fb25843f4b	/Data/globalgamemanagers.assets#Standard#var19.58
+vs_data.bin	434	vertex	aaaa0f1f0b9cd466	/Data/globalgamemanagers.assets#Standard#var19.59
+vs_data.bin	435	vertex	0965278d1645f7b6	/Data/globalgamemanagers.assets#Standard#var19.60
+vs_data.bin	436	vertex	fd09f1ab21d992a9	/Data/globalgamemanagers.assets#Standard#var19.61
+vs_data.bin	437	vertex	9c26f1b28882a61e	/Data/globalgamemanagers.assets#Standard#var19.62
+vs_data.bin	438	vertex	f2c19c03ad7b89bb	/Data/globalgamemanagers.assets#Standard#var19.63
+ps_data.bin	425	pixel	69ac7d136163cf34	/Data/globalgamemanagers.assets#Standard#var19.64
+ps_data.bin	426	pixel	bb71721467efa3e2	/Data/globalgamemanagers.assets#Standard#var19.65
+ps_data.bin	427	pixel	fc8fef3da436afa7	/Data/globalgamemanagers.assets#Standard#var19.66
+ps_data.bin	428	pixel	999fd1b1c65ded25	/Data/globalgamemanagers.assets#Standard#var19.67
+ps_data.bin	429	pixel	41967eb24fd0f303	/Data/globalgamemanagers.assets#Standard#var19.68
+ps_data.bin	430	pixel	37c334886473f5f7	/Data/globalgamemanagers.assets#Standard#var19.69
+vs_data.bin	439	vertex	e852dcbf61865345	/Data/globalgamemanagers.assets#Standard#var19.7
+ps_data.bin	431	pixel	957c8f87da2bd9b3	/Data/globalgamemanagers.assets#Standard#var19.70
+ps_data.bin	432	pixel	ee08b28a1d995b4e	/Data/globalgamemanagers.assets#Standard#var19.71
+ps_data.bin	433	pixel	d7f4d6a224972fba	/Data/globalgamemanagers.assets#Standard#var19.8
+ps_data.bin	434	pixel	618d2b526ed95399	/Data/globalgamemanagers.assets#Standard#var19.9
+vs_data.bin	440	vertex	a3b2ccdbd9196988	/Data/globalgamemanagers.assets#Unlit/Transparent#var19.0
+ps_data.bin	435	pixel	ea35814a9729ba74	/Data/globalgamemanagers.assets#Unlit/Transparent#var19.1
+vs_data.bin	441	vertex	d7d26fca43ccb301	/Data/resources.assets#Custom/EditorObject#var19.0
+ps_data.bin	436	pixel	8d96349f3e8cb1e1	/Data/resources.assets#Custom/EditorObject#var19.1
+vs_data.bin	442	vertex	7c0bcee18a410ad0	/Data/resources.assets#Custom/Hermit2DLevelDisplay#var19.0
+vs_data.bin	443	vertex	2f98f5772f914837	/Data/resources.assets#Custom/Hermit2DLevelDisplay#var19.1
+ps_data.bin	437	pixel	44b41a19b2bce118	/Data/resources.assets#Custom/Hermit2DLevelDisplay#var19.10
+ps_data.bin	438	pixel	1d991811c738e91b	/Data/resources.assets#Custom/Hermit2DLevelDisplay#var19.11
+ps_data.bin	439	pixel	c0acc123a1e2ec78	/Data/resources.assets#Custom/Hermit2DLevelDisplay#var19.12
+ps_data.bin	440	pixel	bbc7cb1cefa49636	/Data/resources.assets#Custom/Hermit2DLevelDisplay#var19.13
+ps_data.bin	441	pixel	5c1af82adf23c3e6	/Data/resources.assets#Custom/Hermit2DLevelDisplay#var19.14
+ps_data.bin	442	pixel	d700e072f8eb3528	/Data/resources.assets#Custom/Hermit2DLevelDisplay#var19.15
+vs_data.bin	444	vertex	1bedbedfc981fa76	/Data/resources.assets#Custom/Hermit2DLevelDisplay#var19.2
+vs_data.bin	445	vertex	aa1ccdee5141232f	/Data/resources.assets#Custom/Hermit2DLevelDisplay#var19.3
+vs_data.bin	446	vertex	2fee001462e083d5	/Data/resources.assets#Custom/Hermit2DLevelDisplay#var19.4
+vs_data.bin	447	vertex	fb4b68bdb78b7975	/Data/resources.assets#Custom/Hermit2DLevelDisplay#var19.5
+vs_data.bin	448	vertex	a3835b96f5a057f6	/Data/resources.assets#Custom/Hermit2DLevelDisplay#var19.6
+vs_data.bin	449	vertex	0af32b67d10a6454	/Data/resources.assets#Custom/Hermit2DLevelDisplay#var19.7
+ps_data.bin	443	pixel	0dfe52f099027a35	/Data/resources.assets#Custom/Hermit2DLevelDisplay#var19.8
+ps_data.bin	444	pixel	9fd6cd9a50f1f992	/Data/resources.assets#Custom/Hermit2DLevelDisplay#var19.9
+vs_data.bin	450	vertex	e7006bdf484ae7ca	/Data/resources.assets#Hidden/Amplify Color/Base#var19.0
+vs_data.bin	451	vertex	4b6e763bdc3a49fa	/Data/resources.assets#Hidden/Amplify Color/Base#var19.1
+ps_data.bin	445	pixel	eed5ce1bd6e463e8	/Data/resources.assets#Hidden/Amplify Color/Base#var19.10
+vs_data.bin	452	vertex	9bde67285c30b41d	/Data/resources.assets#Hidden/Amplify Color/Base#var19.100
+vs_data.bin	453	vertex	0148fb83ae2bf5fe	/Data/resources.assets#Hidden/Amplify Color/Base#var19.101
+vs_data.bin	454	vertex	04e1dbce9412ef90	/Data/resources.assets#Hidden/Amplify Color/Base#var19.102
+vs_data.bin	455	vertex	e7ede7ad930d355b	/Data/resources.assets#Hidden/Amplify Color/Base#var19.103
+vs_data.bin	456	vertex	70f001586da6e2bf	/Data/resources.assets#Hidden/Amplify Color/Base#var19.104
+vs_data.bin	457	vertex	6a232e8affdf0886	/Data/resources.assets#Hidden/Amplify Color/Base#var19.105
+vs_data.bin	458	vertex	92ca7f061ccda1f2	/Data/resources.assets#Hidden/Amplify Color/Base#var19.106
+vs_data.bin	459	vertex	0e4d287f78b4e852	/Data/resources.assets#Hidden/Amplify Color/Base#var19.107
+vs_data.bin	460	vertex	72fe2415a9da8ad1	/Data/resources.assets#Hidden/Amplify Color/Base#var19.108
+vs_data.bin	461	vertex	75c9f3e50f9d59ba	/Data/resources.assets#Hidden/Amplify Color/Base#var19.109
+ps_data.bin	446	pixel	46dc25c0d7f9e49c	/Data/resources.assets#Hidden/Amplify Color/Base#var19.11
+vs_data.bin	462	vertex	5a5bbc8c2782eb0c	/Data/resources.assets#Hidden/Amplify Color/Base#var19.110
+vs_data.bin	463	vertex	5c006607082ec08f	/Data/resources.assets#Hidden/Amplify Color/Base#var19.111
+vs_data.bin	464	vertex	42a81ab03f64ace1	/Data/resources.assets#Hidden/Amplify Color/Base#var19.112
+vs_data.bin	465	vertex	9a398827ff89d458	/Data/resources.assets#Hidden/Amplify Color/Base#var19.113
+vs_data.bin	466	vertex	a498a8680dfccc9e	/Data/resources.assets#Hidden/Amplify Color/Base#var19.114
+vs_data.bin	467	vertex	79cef3157c4ae28e	/Data/resources.assets#Hidden/Amplify Color/Base#var19.115
+vs_data.bin	468	vertex	bd7da1c2d50d9135	/Data/resources.assets#Hidden/Amplify Color/Base#var19.116
+vs_data.bin	469	vertex	56826a6fff15eae3	/Data/resources.assets#Hidden/Amplify Color/Base#var19.117
+vs_data.bin	470	vertex	5613ac738c469df9	/Data/resources.assets#Hidden/Amplify Color/Base#var19.118
+vs_data.bin	471	vertex	c2a48cdf60857ea1	/Data/resources.assets#Hidden/Amplify Color/Base#var19.119
+ps_data.bin	447	pixel	7194adc15071b787	/Data/resources.assets#Hidden/Amplify Color/Base#var19.12
+vs_data.bin	472	vertex	961b870dc894a23d	/Data/resources.assets#Hidden/Amplify Color/Base#var19.120
+vs_data.bin	473	vertex	14acbb3f37778967	/Data/resources.assets#Hidden/Amplify Color/Base#var19.121
+vs_data.bin	474	vertex	11d0c1f77a6a43e4	/Data/resources.assets#Hidden/Amplify Color/Base#var19.122
+vs_data.bin	475	vertex	75b0978d3ae597cc	/Data/resources.assets#Hidden/Amplify Color/Base#var19.123
+vs_data.bin	476	vertex	1cf9f5e8bd35df41	/Data/resources.assets#Hidden/Amplify Color/Base#var19.124
+vs_data.bin	477	vertex	60ee7671d714b127	/Data/resources.assets#Hidden/Amplify Color/Base#var19.125
+vs_data.bin	478	vertex	6e10d406ee684c5e	/Data/resources.assets#Hidden/Amplify Color/Base#var19.126
+vs_data.bin	479	vertex	fcb32c5a05abcac0	/Data/resources.assets#Hidden/Amplify Color/Base#var19.127
+ps_data.bin	448	pixel	5174e8aae4063356	/Data/resources.assets#Hidden/Amplify Color/Base#var19.128
+ps_data.bin	449	pixel	3c3a68dd61f61579	/Data/resources.assets#Hidden/Amplify Color/Base#var19.129
+ps_data.bin	450	pixel	0389d74d5b85ebc1	/Data/resources.assets#Hidden/Amplify Color/Base#var19.13
+ps_data.bin	451	pixel	4ef1675e0c9f5616	/Data/resources.assets#Hidden/Amplify Color/Base#var19.130
+ps_data.bin	452	pixel	4856a7c5d0c31762	/Data/resources.assets#Hidden/Amplify Color/Base#var19.131
+ps_data.bin	453	pixel	54b1c4d0a5850b36	/Data/resources.assets#Hidden/Amplify Color/Base#var19.132
+ps_data.bin	454	pixel	7cd2f2c44c6e01a3	/Data/resources.assets#Hidden/Amplify Color/Base#var19.133
+ps_data.bin	455	pixel	96049e1789e9a518	/Data/resources.assets#Hidden/Amplify Color/Base#var19.134
+ps_data.bin	456	pixel	5c23211a4cc75f56	/Data/resources.assets#Hidden/Amplify Color/Base#var19.135
+ps_data.bin	457	pixel	1490c7b41b3d2e7e	/Data/resources.assets#Hidden/Amplify Color/Base#var19.136
+ps_data.bin	458	pixel	af997db1bde46001	/Data/resources.assets#Hidden/Amplify Color/Base#var19.137
+ps_data.bin	459	pixel	b498d061a547b06e	/Data/resources.assets#Hidden/Amplify Color/Base#var19.138
+ps_data.bin	460	pixel	85df349b896589aa	/Data/resources.assets#Hidden/Amplify Color/Base#var19.139
+ps_data.bin	461	pixel	cf91fc7444831837	/Data/resources.assets#Hidden/Amplify Color/Base#var19.14
+ps_data.bin	462	pixel	f79deeb89144d703	/Data/resources.assets#Hidden/Amplify Color/Base#var19.140
+ps_data.bin	463	pixel	3e48e0520627ffb8	/Data/resources.assets#Hidden/Amplify Color/Base#var19.141
+ps_data.bin	464	pixel	b7552158568e34a2	/Data/resources.assets#Hidden/Amplify Color/Base#var19.142
+ps_data.bin	465	pixel	53afb722fcdc236a	/Data/resources.assets#Hidden/Amplify Color/Base#var19.143
+ps_data.bin	466	pixel	0a4ae5588f8f069f	/Data/resources.assets#Hidden/Amplify Color/Base#var19.144
+ps_data.bin	467	pixel	5e301dca414e3cf8	/Data/resources.assets#Hidden/Amplify Color/Base#var19.145
+ps_data.bin	468	pixel	e16d2fff757565c3	/Data/resources.assets#Hidden/Amplify Color/Base#var19.146
+ps_data.bin	469	pixel	0560b96e3009ca41	/Data/resources.assets#Hidden/Amplify Color/Base#var19.147
+ps_data.bin	470	pixel	8019b04c37b36bbb	/Data/resources.assets#Hidden/Amplify Color/Base#var19.148
+ps_data.bin	471	pixel	db758ea0f394b5ff	/Data/resources.assets#Hidden/Amplify Color/Base#var19.149
+ps_data.bin	472	pixel	3afbef6947483c77	/Data/resources.assets#Hidden/Amplify Color/Base#var19.15
+ps_data.bin	473	pixel	1a3267dd3ffad32c	/Data/resources.assets#Hidden/Amplify Color/Base#var19.150
+ps_data.bin	474	pixel	383e4b57a505733f	/Data/resources.assets#Hidden/Amplify Color/Base#var19.151
+ps_data.bin	475	pixel	66a9671300371650	/Data/resources.assets#Hidden/Amplify Color/Base#var19.152
+ps_data.bin	476	pixel	bc6e0f93d462bcd4	/Data/resources.assets#Hidden/Amplify Color/Base#var19.153
+ps_data.bin	477	pixel	cdababf095b30c6c	/Data/resources.assets#Hidden/Amplify Color/Base#var19.154
+ps_data.bin	478	pixel	70450702ce5067bb	/Data/resources.assets#Hidden/Amplify Color/Base#var19.155
+ps_data.bin	479	pixel	f36189cdf3a259ce	/Data/resources.assets#Hidden/Amplify Color/Base#var19.156
+ps_data.bin	480	pixel	021d1a65c1f275f6	/Data/resources.assets#Hidden/Amplify Color/Base#var19.157
+ps_data.bin	481	pixel	207c2e65802998ba	/Data/resources.assets#Hidden/Amplify Color/Base#var19.158
+ps_data.bin	482	pixel	0e8187692eb3e183	/Data/resources.assets#Hidden/Amplify Color/Base#var19.159
+vs_data.bin	480	vertex	dc62a3bab0287ec7	/Data/resources.assets#Hidden/Amplify Color/Base#var19.16
+vs_data.bin	481	vertex	c24a98f9fcd24b2c	/Data/resources.assets#Hidden/Amplify Color/Base#var19.17
+vs_data.bin	482	vertex	86e9d86540071fe5	/Data/resources.assets#Hidden/Amplify Color/Base#var19.18
+vs_data.bin	483	vertex	c11485e706bef554	/Data/resources.assets#Hidden/Amplify Color/Base#var19.19
+vs_data.bin	484	vertex	6e69c553c8a7557c	/Data/resources.assets#Hidden/Amplify Color/Base#var19.2
+vs_data.bin	485	vertex	f9b81e4d1e198c05	/Data/resources.assets#Hidden/Amplify Color/Base#var19.20
+vs_data.bin	486	vertex	3fdf69c2d173371d	/Data/resources.assets#Hidden/Amplify Color/Base#var19.21
+vs_data.bin	487	vertex	74abf0db3c42a639	/Data/resources.assets#Hidden/Amplify Color/Base#var19.22
+vs_data.bin	488	vertex	5bf097b1c8f95b90	/Data/resources.assets#Hidden/Amplify Color/Base#var19.23
+vs_data.bin	489	vertex	57722b18ef1f95f8	/Data/resources.assets#Hidden/Amplify Color/Base#var19.24
+vs_data.bin	490	vertex	5d2942e1a3b81ed4	/Data/resources.assets#Hidden/Amplify Color/Base#var19.25
+vs_data.bin	491	vertex	4aa8ab514e4ed70c	/Data/resources.assets#Hidden/Amplify Color/Base#var19.26
+vs_data.bin	492	vertex	30d45664141bb2a5	/Data/resources.assets#Hidden/Amplify Color/Base#var19.27
+vs_data.bin	493	vertex	68e8e0229f4ac09b	/Data/resources.assets#Hidden/Amplify Color/Base#var19.28
+vs_data.bin	494	vertex	b8441003e12585db	/Data/resources.assets#Hidden/Amplify Color/Base#var19.29
+vs_data.bin	495	vertex	18fc7675dcc0b0d5	/Data/resources.assets#Hidden/Amplify Color/Base#var19.3
+vs_data.bin	496	vertex	1082b3563c4305f7	/Data/resources.assets#Hidden/Amplify Color/Base#var19.30
+vs_data.bin	497	vertex	57add53f15c2b534	/Data/resources.assets#Hidden/Amplify Color/Base#var19.31
+vs_data.bin	498	vertex	aa990e11063aee2d	/Data/resources.assets#Hidden/Amplify Color/Base#var19.32
+vs_data.bin	499	vertex	b74aaf2fc62acc11	/Data/resources.assets#Hidden/Amplify Color/Base#var19.33
+vs_data.bin	500	vertex	0bbb96e4b6e89aff	/Data/resources.assets#Hidden/Amplify Color/Base#var19.34
+vs_data.bin	501	vertex	771d9bddd2e90091	/Data/resources.assets#Hidden/Amplify Color/Base#var19.35
+vs_data.bin	502	vertex	e588393d160894f9	/Data/resources.assets#Hidden/Amplify Color/Base#var19.36
+vs_data.bin	503	vertex	aebf62f1793d54a9	/Data/resources.assets#Hidden/Amplify Color/Base#var19.37
+vs_data.bin	504	vertex	754076bfeada0646	/Data/resources.assets#Hidden/Amplify Color/Base#var19.38
+vs_data.bin	505	vertex	125d54088a95840c	/Data/resources.assets#Hidden/Amplify Color/Base#var19.39
+vs_data.bin	506	vertex	988bb57b558440ca	/Data/resources.assets#Hidden/Amplify Color/Base#var19.4
+vs_data.bin	507	vertex	0ec6bc45ecb826ac	/Data/resources.assets#Hidden/Amplify Color/Base#var19.40
+vs_data.bin	508	vertex	0c5c6947d0db002e	/Data/resources.assets#Hidden/Amplify Color/Base#var19.41
+vs_data.bin	509	vertex	d5c9f047e446e019	/Data/resources.assets#Hidden/Amplify Color/Base#var19.42
+vs_data.bin	510	vertex	eb7ea300bae1a431	/Data/resources.assets#Hidden/Amplify Color/Base#var19.43
+vs_data.bin	511	vertex	b20bf4852498a3e4	/Data/resources.assets#Hidden/Amplify Color/Base#var19.44
+vs_data.bin	512	vertex	e301f1ec0912117b	/Data/resources.assets#Hidden/Amplify Color/Base#var19.45
+vs_data.bin	513	vertex	272a2b60f919aaa6	/Data/resources.assets#Hidden/Amplify Color/Base#var19.46
+vs_data.bin	514	vertex	427a5268e49b1a87	/Data/resources.assets#Hidden/Amplify Color/Base#var19.47
+ps_data.bin	483	pixel	0db94761c6457467	/Data/resources.assets#Hidden/Amplify Color/Base#var19.48
+ps_data.bin	484	pixel	847e3dddc5c51d77	/Data/resources.assets#Hidden/Amplify Color/Base#var19.49
+vs_data.bin	515	vertex	b39b6b93fa44d6b4	/Data/resources.assets#Hidden/Amplify Color/Base#var19.5
+ps_data.bin	485	pixel	b2b1c144f55cb5f2	/Data/resources.assets#Hidden/Amplify Color/Base#var19.50
+ps_data.bin	486	pixel	3708c15c54e57318	/Data/resources.assets#Hidden/Amplify Color/Base#var19.51
+ps_data.bin	487	pixel	2b7084f4bea2d08f	/Data/resources.assets#Hidden/Amplify Color/Base#var19.52
+ps_data.bin	488	pixel	c86fbb244dcc09c9	/Data/resources.assets#Hidden/Amplify Color/Base#var19.53
+ps_data.bin	489	pixel	4d6ac262dd54f243	/Data/resources.assets#Hidden/Amplify Color/Base#var19.54
+ps_data.bin	490	pixel	f7a6d241371e0ff4	/Data/resources.assets#Hidden/Amplify Color/Base#var19.55
+ps_data.bin	491	pixel	ba76a9b0b6ed8151	/Data/resources.assets#Hidden/Amplify Color/Base#var19.56
+ps_data.bin	492	pixel	b99db53dc835a381	/Data/resources.assets#Hidden/Amplify Color/Base#var19.57
+ps_data.bin	493	pixel	a8a72b310216e92a	/Data/resources.assets#Hidden/Amplify Color/Base#var19.58
+ps_data.bin	494	pixel	bd58ef2cfad14fe6	/Data/resources.assets#Hidden/Amplify Color/Base#var19.59
+vs_data.bin	516	vertex	b890211e541f605b	/Data/resources.assets#Hidden/Amplify Color/Base#var19.6
+ps_data.bin	495	pixel	2ddfdab5ca397068	/Data/resources.assets#Hidden/Amplify Color/Base#var19.60
+ps_data.bin	496	pixel	2979f6256dd980d9	/Data/resources.assets#Hidden/Amplify Color/Base#var19.61
+ps_data.bin	497	pixel	a57f3389c1525e12	/Data/resources.assets#Hidden/Amplify Color/Base#var19.62
+ps_data.bin	498	pixel	a938bb1389b753a3	/Data/resources.assets#Hidden/Amplify Color/Base#var19.63
+ps_data.bin	499	pixel	b350a001bdd9a00d	/Data/resources.assets#Hidden/Amplify Color/Base#var19.64
+ps_data.bin	500	pixel	0c2ec4671fa1467d	/Data/resources.assets#Hidden/Amplify Color/Base#var19.65
+ps_data.bin	501	pixel	f99d60aedda849e8	/Data/resources.assets#Hidden/Amplify Color/Base#var19.66
+ps_data.bin	502	pixel	e71ad502602f0333	/Data/resources.assets#Hidden/Amplify Color/Base#var19.67
+ps_data.bin	503	pixel	92b5b2d0721b7ba9	/Data/resources.assets#Hidden/Amplify Color/Base#var19.68
+ps_data.bin	504	pixel	7aadd927c729bac9	/Data/resources.assets#Hidden/Amplify Color/Base#var19.69
+vs_data.bin	517	vertex	abbb5091b66f6dbb	/Data/resources.assets#Hidden/Amplify Color/Base#var19.7
+ps_data.bin	505	pixel	16fc1f17c18fefe5	/Data/resources.assets#Hidden/Amplify Color/Base#var19.70
+ps_data.bin	506	pixel	6f803566be29d3f9	/Data/resources.assets#Hidden/Amplify Color/Base#var19.71
+ps_data.bin	507	pixel	448d9b0330ec09c6	/Data/resources.assets#Hidden/Amplify Color/Base#var19.72
+ps_data.bin	508	pixel	702019319be6d2e8	/Data/resources.assets#Hidden/Amplify Color/Base#var19.73
+ps_data.bin	509	pixel	e8c9bb9f3255a350	/Data/resources.assets#Hidden/Amplify Color/Base#var19.74
+ps_data.bin	510	pixel	5442c5a459526b55	/Data/resources.assets#Hidden/Amplify Color/Base#var19.75
+ps_data.bin	511	pixel	515763fa4dba1a00	/Data/resources.assets#Hidden/Amplify Color/Base#var19.76
+ps_data.bin	512	pixel	608afb6e9a4f7db6	/Data/resources.assets#Hidden/Amplify Color/Base#var19.77
+ps_data.bin	513	pixel	654f4a6a21960753	/Data/resources.assets#Hidden/Amplify Color/Base#var19.78
+ps_data.bin	514	pixel	50bedfb1a82c5207	/Data/resources.assets#Hidden/Amplify Color/Base#var19.79
+ps_data.bin	515	pixel	e356e245185ceea3	/Data/resources.assets#Hidden/Amplify Color/Base#var19.8
+vs_data.bin	518	vertex	bab6a7403363f1f7	/Data/resources.assets#Hidden/Amplify Color/Base#var19.80
+vs_data.bin	519	vertex	434705e1d81172b9	/Data/resources.assets#Hidden/Amplify Color/Base#var19.81
+vs_data.bin	520	vertex	bc94111159b5bc5c	/Data/resources.assets#Hidden/Amplify Color/Base#var19.82
+vs_data.bin	521	vertex	072039ca6859d7b6	/Data/resources.assets#Hidden/Amplify Color/Base#var19.83
+vs_data.bin	522	vertex	b5646532334b78ad	/Data/resources.assets#Hidden/Amplify Color/Base#var19.84
+vs_data.bin	523	vertex	4b46d0e34188b0c7	/Data/resources.assets#Hidden/Amplify Color/Base#var19.85
+vs_data.bin	524	vertex	d9fd1b4dee3da1a6	/Data/resources.assets#Hidden/Amplify Color/Base#var19.86
+vs_data.bin	525	vertex	08ab34c9804dcc96	/Data/resources.assets#Hidden/Amplify Color/Base#var19.87
+ps_data.bin	516	pixel	c9db93c51bfd26d2	/Data/resources.assets#Hidden/Amplify Color/Base#var19.88
+ps_data.bin	517	pixel	69ed265b48bbdd96	/Data/resources.assets#Hidden/Amplify Color/Base#var19.89
+ps_data.bin	518	pixel	687e80c83453ddb5	/Data/resources.assets#Hidden/Amplify Color/Base#var19.9
+ps_data.bin	519	pixel	17e2536ad948aa6c	/Data/resources.assets#Hidden/Amplify Color/Base#var19.90
+ps_data.bin	520	pixel	418a19713623033e	/Data/resources.assets#Hidden/Amplify Color/Base#var19.91
+ps_data.bin	521	pixel	7392b6b2bb59f6fd	/Data/resources.assets#Hidden/Amplify Color/Base#var19.92
+ps_data.bin	522	pixel	013f16da1aa8adc1	/Data/resources.assets#Hidden/Amplify Color/Base#var19.93
+ps_data.bin	523	pixel	500e03b0f20dd775	/Data/resources.assets#Hidden/Amplify Color/Base#var19.94
+ps_data.bin	524	pixel	220f4d62531ac718	/Data/resources.assets#Hidden/Amplify Color/Base#var19.95
+vs_data.bin	526	vertex	ee43c287b1a05765	/Data/resources.assets#Hidden/Amplify Color/Base#var19.96
+vs_data.bin	527	vertex	ca53160de0b97e79	/Data/resources.assets#Hidden/Amplify Color/Base#var19.97
+vs_data.bin	528	vertex	f5298290c220dc90	/Data/resources.assets#Hidden/Amplify Color/Base#var19.98
+vs_data.bin	529	vertex	4eca78c2473b5504	/Data/resources.assets#Hidden/Amplify Color/Base#var19.99
+vs_data.bin	530	vertex	781f272c9112629c	/Data/resources.assets#Hidden/Amplify Color/Blend#var19.0
+vs_data.bin	531	vertex	ec07563cb1062fbf	/Data/resources.assets#Hidden/Amplify Color/Blend#var19.1
+vs_data.bin	532	vertex	ed1282ec70244927	/Data/resources.assets#Hidden/Amplify Color/Blend#var19.10
+vs_data.bin	533	vertex	33b003f13f0ba9a7	/Data/resources.assets#Hidden/Amplify Color/Blend#var19.11
+ps_data.bin	525	pixel	8430bf399e27071b	/Data/resources.assets#Hidden/Amplify Color/Blend#var19.12
+ps_data.bin	526	pixel	be7451ca52b7ef1f	/Data/resources.assets#Hidden/Amplify Color/Blend#var19.13
+ps_data.bin	527	pixel	9ee4ee4e5e8f95cb	/Data/resources.assets#Hidden/Amplify Color/Blend#var19.14
+ps_data.bin	528	pixel	60d2612a0c199dc8	/Data/resources.assets#Hidden/Amplify Color/Blend#var19.15
+ps_data.bin	529	pixel	fe5c29c062121fc6	/Data/resources.assets#Hidden/Amplify Color/Blend#var19.16
+ps_data.bin	530	pixel	cb00844a65898009	/Data/resources.assets#Hidden/Amplify Color/Blend#var19.17
+ps_data.bin	531	pixel	23aaee41c7eb98e8	/Data/resources.assets#Hidden/Amplify Color/Blend#var19.18
+ps_data.bin	532	pixel	24736adc5c0e7d19	/Data/resources.assets#Hidden/Amplify Color/Blend#var19.19
+ps_data.bin	533	pixel	cc350c2d05b31f2a	/Data/resources.assets#Hidden/Amplify Color/Blend#var19.2
+vs_data.bin	534	vertex	fa016b0464e3355c	/Data/resources.assets#Hidden/Amplify Color/Blend#var19.20
+vs_data.bin	535	vertex	0566446372a56020	/Data/resources.assets#Hidden/Amplify Color/Blend#var19.21
+ps_data.bin	534	pixel	361b60a976db7e3a	/Data/resources.assets#Hidden/Amplify Color/Blend#var19.22
+ps_data.bin	535	pixel	5d54a693e0fffeaa	/Data/resources.assets#Hidden/Amplify Color/Blend#var19.23
+vs_data.bin	536	vertex	ca2959c562025614	/Data/resources.assets#Hidden/Amplify Color/Blend#var19.24
+vs_data.bin	537	vertex	7f804b0fce22bbcc	/Data/resources.assets#Hidden/Amplify Color/Blend#var19.25
+vs_data.bin	538	vertex	cadfe3757e0cc129	/Data/resources.assets#Hidden/Amplify Color/Blend#var19.26
+vs_data.bin	539	vertex	d91791267c98abd0	/Data/resources.assets#Hidden/Amplify Color/Blend#var19.27
+vs_data.bin	540	vertex	e9110ac33b8b0bae	/Data/resources.assets#Hidden/Amplify Color/Blend#var19.28
+vs_data.bin	541	vertex	bf33ffc38d5cdebe	/Data/resources.assets#Hidden/Amplify Color/Blend#var19.29
+ps_data.bin	536	pixel	db4ddbb55e1f2aae	/Data/resources.assets#Hidden/Amplify Color/Blend#var19.3
+vs_data.bin	542	vertex	e3ffa058561c7eaf	/Data/resources.assets#Hidden/Amplify Color/Blend#var19.30
+vs_data.bin	543	vertex	34dc749906378cae	/Data/resources.assets#Hidden/Amplify Color/Blend#var19.31
+ps_data.bin	537	pixel	3fef86d8652d92e4	/Data/resources.assets#Hidden/Amplify Color/Blend#var19.32
+ps_data.bin	538	pixel	943aed57dfb16135	/Data/resources.assets#Hidden/Amplify Color/Blend#var19.33
+ps_data.bin	539	pixel	fc5a17d033f3316f	/Data/resources.assets#Hidden/Amplify Color/Blend#var19.34
+ps_data.bin	540	pixel	8a551e8aa1e4d13d	/Data/resources.assets#Hidden/Amplify Color/Blend#var19.35
+ps_data.bin	541	pixel	de719905831f8e42	/Data/resources.assets#Hidden/Amplify Color/Blend#var19.36
+ps_data.bin	542	pixel	82d51668cf2068eb	/Data/resources.assets#Hidden/Amplify Color/Blend#var19.37
+ps_data.bin	543	pixel	2a5cb1d6fa0f8b95	/Data/resources.assets#Hidden/Amplify Color/Blend#var19.38
+ps_data.bin	544	pixel	1a586f20413ac4a3	/Data/resources.assets#Hidden/Amplify Color/Blend#var19.39
+vs_data.bin	544	vertex	5f7b612d538ba04b	/Data/resources.assets#Hidden/Amplify Color/Blend#var19.4
+vs_data.bin	545	vertex	d3bbcde25820831f	/Data/resources.assets#Hidden/Amplify Color/Blend#var19.5
+vs_data.bin	546	vertex	4c0a0b0994546d73	/Data/resources.assets#Hidden/Amplify Color/Blend#var19.6
+vs_data.bin	547	vertex	79d705e28897687e	/Data/resources.assets#Hidden/Amplify Color/Blend#var19.7
+vs_data.bin	548	vertex	503048fb0ece5a13	/Data/resources.assets#Hidden/Amplify Color/Blend#var19.8
+vs_data.bin	549	vertex	fe55369f86d33efb	/Data/resources.assets#Hidden/Amplify Color/Blend#var19.9
+vs_data.bin	550	vertex	4079e637ab91fdde	/Data/resources.assets#Hidden/Amplify Color/BlendCache#var19.0
+ps_data.bin	545	pixel	0cd5cd64b9b6e413	/Data/resources.assets#Hidden/Amplify Color/BlendCache#var19.2
+vs_data.bin	551	vertex	ead84d1e7f788edc	/Data/resources.assets#Hidden/Amplify Color/DepthMask#var19.0
+vs_data.bin	552	vertex	ac0c6f2e32256138	/Data/resources.assets#Hidden/Amplify Color/DepthMask#var19.1
+vs_data.bin	553	vertex	f12f83ca27c15b64	/Data/resources.assets#Hidden/Amplify Color/DepthMask#var19.10
+vs_data.bin	554	vertex	7d9d8ed3a0d99a54	/Data/resources.assets#Hidden/Amplify Color/DepthMask#var19.11
+ps_data.bin	546	pixel	ca4a09598cadfe41	/Data/resources.assets#Hidden/Amplify Color/DepthMask#var19.12
+ps_data.bin	547	pixel	d87a227275773947	/Data/resources.assets#Hidden/Amplify Color/DepthMask#var19.13
+ps_data.bin	548	pixel	37ebc31ba1cd1bb1	/Data/resources.assets#Hidden/Amplify Color/DepthMask#var19.14
+ps_data.bin	549	pixel	5f5dbf95948a300a	/Data/resources.assets#Hidden/Amplify Color/DepthMask#var19.15
+ps_data.bin	550	pixel	0775788e11182c15	/Data/resources.assets#Hidden/Amplify Color/DepthMask#var19.16
+ps_data.bin	551	pixel	6425c20b8cbbc46d	/Data/resources.assets#Hidden/Amplify Color/DepthMask#var19.17
+ps_data.bin	552	pixel	bf992bd19defba46	/Data/resources.assets#Hidden/Amplify Color/DepthMask#var19.18
+ps_data.bin	553	pixel	895964ea2ffdd2b0	/Data/resources.assets#Hidden/Amplify Color/DepthMask#var19.19
+ps_data.bin	554	pixel	46cb846f40bf3799	/Data/resources.assets#Hidden/Amplify Color/DepthMask#var19.2
+vs_data.bin	555	vertex	ecf671e8bddfd60e	/Data/resources.assets#Hidden/Amplify Color/DepthMask#var19.20
+vs_data.bin	556	vertex	524e284a9d620874	/Data/resources.assets#Hidden/Amplify Color/DepthMask#var19.21
+ps_data.bin	555	pixel	d078f4649e313a71	/Data/resources.assets#Hidden/Amplify Color/DepthMask#var19.22
+ps_data.bin	556	pixel	ff3d948114fd85a9	/Data/resources.assets#Hidden/Amplify Color/DepthMask#var19.23
+vs_data.bin	557	vertex	4ed5e5726eb3097e	/Data/resources.assets#Hidden/Amplify Color/DepthMask#var19.24
+vs_data.bin	558	vertex	b634f8b91559a759	/Data/resources.assets#Hidden/Amplify Color/DepthMask#var19.25
+vs_data.bin	559	vertex	72b2d6356d3cb7c8	/Data/resources.assets#Hidden/Amplify Color/DepthMask#var19.26
+vs_data.bin	560	vertex	ef43d51077541fa4	/Data/resources.assets#Hidden/Amplify Color/DepthMask#var19.27
+vs_data.bin	561	vertex	727143bde17ea5eb	/Data/resources.assets#Hidden/Amplify Color/DepthMask#var19.28
+vs_data.bin	562	vertex	f81770b85348e572	/Data/resources.assets#Hidden/Amplify Color/DepthMask#var19.29
+ps_data.bin	557	pixel	40bdca85ed4d9231	/Data/resources.assets#Hidden/Amplify Color/DepthMask#var19.3
+vs_data.bin	563	vertex	9448c2a3f17372c3	/Data/resources.assets#Hidden/Amplify Color/DepthMask#var19.30
+vs_data.bin	564	vertex	a976355dbf65b2ff	/Data/resources.assets#Hidden/Amplify Color/DepthMask#var19.31
+ps_data.bin	558	pixel	db9481e6f692c79c	/Data/resources.assets#Hidden/Amplify Color/DepthMask#var19.32
+ps_data.bin	559	pixel	1939d8d8601ae4b7	/Data/resources.assets#Hidden/Amplify Color/DepthMask#var19.33
+ps_data.bin	560	pixel	e793c33851465523	/Data/resources.assets#Hidden/Amplify Color/DepthMask#var19.34
+ps_data.bin	561	pixel	6ba255e32567c4a3	/Data/resources.assets#Hidden/Amplify Color/DepthMask#var19.35
+ps_data.bin	562	pixel	c2c77b5b48530a3c	/Data/resources.assets#Hidden/Amplify Color/DepthMask#var19.36
+ps_data.bin	563	pixel	3d44caf3d3926569	/Data/resources.assets#Hidden/Amplify Color/DepthMask#var19.37
+ps_data.bin	564	pixel	108e55dfc1b5839c	/Data/resources.assets#Hidden/Amplify Color/DepthMask#var19.38
+ps_data.bin	565	pixel	f3316358a4c0b924	/Data/resources.assets#Hidden/Amplify Color/DepthMask#var19.39
+vs_data.bin	565	vertex	4ebb412e4ba98fa1	/Data/resources.assets#Hidden/Amplify Color/DepthMask#var19.4
+vs_data.bin	566	vertex	cacf4a078fe66c31	/Data/resources.assets#Hidden/Amplify Color/DepthMask#var19.5
+vs_data.bin	567	vertex	df29a1ebb89affe8	/Data/resources.assets#Hidden/Amplify Color/DepthMask#var19.6
+vs_data.bin	568	vertex	5a72b3d6bdc59413	/Data/resources.assets#Hidden/Amplify Color/DepthMask#var19.7
+vs_data.bin	569	vertex	9e609fa90b75e026	/Data/resources.assets#Hidden/Amplify Color/DepthMask#var19.8
+vs_data.bin	570	vertex	35896e8d10f5a9ae	/Data/resources.assets#Hidden/Amplify Color/DepthMask#var19.9
+vs_data.bin	571	vertex	2a873d05c18ed16f	/Data/resources.assets#Hidden/Amplify Color/DepthMaskBlend#var19.0
+vs_data.bin	572	vertex	1130b4cfc394dda6	/Data/resources.assets#Hidden/Amplify Color/DepthMaskBlend#var19.1
+vs_data.bin	573	vertex	2726d482001f2567	/Data/resources.assets#Hidden/Amplify Color/DepthMaskBlend#var19.10
+vs_data.bin	574	vertex	c0d60f072b07c8b2	/Data/resources.assets#Hidden/Amplify Color/DepthMaskBlend#var19.11
+ps_data.bin	566	pixel	ef571779fb0939c1	/Data/resources.assets#Hidden/Amplify Color/DepthMaskBlend#var19.12
+ps_data.bin	567	pixel	813032e296308109	/Data/resources.assets#Hidden/Amplify Color/DepthMaskBlend#var19.13
+ps_data.bin	568	pixel	3c33503582985317	/Data/resources.assets#Hidden/Amplify Color/DepthMaskBlend#var19.14
+ps_data.bin	569	pixel	0c3ae722da6da7a8	/Data/resources.assets#Hidden/Amplify Color/DepthMaskBlend#var19.15
+ps_data.bin	570	pixel	ea1326937a97225f	/Data/resources.assets#Hidden/Amplify Color/DepthMaskBlend#var19.16
+ps_data.bin	571	pixel	84aaf7dfa797f71a	/Data/resources.assets#Hidden/Amplify Color/DepthMaskBlend#var19.17
+ps_data.bin	572	pixel	a9a43159225f1794	/Data/resources.assets#Hidden/Amplify Color/DepthMaskBlend#var19.18
+ps_data.bin	573	pixel	3a37482083c8e975	/Data/resources.assets#Hidden/Amplify Color/DepthMaskBlend#var19.19
+ps_data.bin	574	pixel	96f0c549edf25144	/Data/resources.assets#Hidden/Amplify Color/DepthMaskBlend#var19.2
+vs_data.bin	575	vertex	0e29ed8444c64376	/Data/resources.assets#Hidden/Amplify Color/DepthMaskBlend#var19.20
+vs_data.bin	576	vertex	a1b3e8ce63f78532	/Data/resources.assets#Hidden/Amplify Color/DepthMaskBlend#var19.21
+ps_data.bin	575	pixel	d4a86e738761f3d4	/Data/resources.assets#Hidden/Amplify Color/DepthMaskBlend#var19.22
+ps_data.bin	576	pixel	075d263c0b3bed14	/Data/resources.assets#Hidden/Amplify Color/DepthMaskBlend#var19.23
+vs_data.bin	577	vertex	7b6d747c37ea1840	/Data/resources.assets#Hidden/Amplify Color/DepthMaskBlend#var19.24
+vs_data.bin	578	vertex	ac43026438c7e9d0	/Data/resources.assets#Hidden/Amplify Color/DepthMaskBlend#var19.25
+vs_data.bin	579	vertex	b61e6d058969dab0	/Data/resources.assets#Hidden/Amplify Color/DepthMaskBlend#var19.26
+vs_data.bin	580	vertex	2cebe14a834059a8	/Data/resources.assets#Hidden/Amplify Color/DepthMaskBlend#var19.27
+vs_data.bin	581	vertex	15c52de45c5f24d2	/Data/resources.assets#Hidden/Amplify Color/DepthMaskBlend#var19.28
+vs_data.bin	582	vertex	3f9d657c86eb3a12	/Data/resources.assets#Hidden/Amplify Color/DepthMaskBlend#var19.29
+ps_data.bin	577	pixel	3b31f61880930759	/Data/resources.assets#Hidden/Amplify Color/DepthMaskBlend#var19.3
+vs_data.bin	583	vertex	e25960e8daf3d881	/Data/resources.assets#Hidden/Amplify Color/DepthMaskBlend#var19.30
+vs_data.bin	584	vertex	7109979e238a2c19	/Data/resources.assets#Hidden/Amplify Color/DepthMaskBlend#var19.31
+ps_data.bin	578	pixel	d51d3b241e888e79	/Data/resources.assets#Hidden/Amplify Color/DepthMaskBlend#var19.32
+ps_data.bin	579	pixel	90bdda1c83dcd4f1	/Data/resources.assets#Hidden/Amplify Color/DepthMaskBlend#var19.33
+ps_data.bin	580	pixel	c840c92f1f37ddbb	/Data/resources.assets#Hidden/Amplify Color/DepthMaskBlend#var19.34
+ps_data.bin	581	pixel	79f677b34c6f0966	/Data/resources.assets#Hidden/Amplify Color/DepthMaskBlend#var19.35
+ps_data.bin	582	pixel	eb3b8a8590029cbb	/Data/resources.assets#Hidden/Amplify Color/DepthMaskBlend#var19.36
+ps_data.bin	583	pixel	273900e3824c423b	/Data/resources.assets#Hidden/Amplify Color/DepthMaskBlend#var19.37
+ps_data.bin	584	pixel	87281fd6a75b652f	/Data/resources.assets#Hidden/Amplify Color/DepthMaskBlend#var19.38
+ps_data.bin	585	pixel	bcf83d42253bc621	/Data/resources.assets#Hidden/Amplify Color/DepthMaskBlend#var19.39
+vs_data.bin	585	vertex	5b3d58483d50f229	/Data/resources.assets#Hidden/Amplify Color/DepthMaskBlend#var19.4
+vs_data.bin	586	vertex	5657d2f86e74f1b0	/Data/resources.assets#Hidden/Amplify Color/DepthMaskBlend#var19.5
+vs_data.bin	587	vertex	3c389670be2b265f	/Data/resources.assets#Hidden/Amplify Color/DepthMaskBlend#var19.6
+vs_data.bin	588	vertex	c64e367cc175a594	/Data/resources.assets#Hidden/Amplify Color/DepthMaskBlend#var19.7
+vs_data.bin	589	vertex	f5ef6b6447c675df	/Data/resources.assets#Hidden/Amplify Color/DepthMaskBlend#var19.8
+vs_data.bin	590	vertex	899f295dcb3aae0c	/Data/resources.assets#Hidden/Amplify Color/DepthMaskBlend#var19.9
+vs_data.bin	591	vertex	56aefcfd0a189582	/Data/resources.assets#Hidden/Amplify Color/Mask#var19.0
+vs_data.bin	592	vertex	88b4759facfb4cff	/Data/resources.assets#Hidden/Amplify Color/Mask#var19.1
+vs_data.bin	593	vertex	9ae53628fc21d229	/Data/resources.assets#Hidden/Amplify Color/Mask#var19.10
+vs_data.bin	594	vertex	a46ddcd00e229299	/Data/resources.assets#Hidden/Amplify Color/Mask#var19.11
+ps_data.bin	586	pixel	a894237a0187ada3	/Data/resources.assets#Hidden/Amplify Color/Mask#var19.12
+ps_data.bin	587	pixel	9907575811ba1db3	/Data/resources.assets#Hidden/Amplify Color/Mask#var19.13
+ps_data.bin	588	pixel	185c71a4684ea1fd	/Data/resources.assets#Hidden/Amplify Color/Mask#var19.14
+ps_data.bin	589	pixel	f016b8ee0a234d19	/Data/resources.assets#Hidden/Amplify Color/Mask#var19.15
+ps_data.bin	590	pixel	98fdf42908c1edd9	/Data/resources.assets#Hidden/Amplify Color/Mask#var19.16
+ps_data.bin	591	pixel	28bf3cc8d2683cb1	/Data/resources.assets#Hidden/Amplify Color/Mask#var19.17
+ps_data.bin	592	pixel	a38c76be5589fdf2	/Data/resources.assets#Hidden/Amplify Color/Mask#var19.18
+ps_data.bin	593	pixel	447736dae30a5a0e	/Data/resources.assets#Hidden/Amplify Color/Mask#var19.19
+ps_data.bin	594	pixel	b5ac3cbb2f28d0b2	/Data/resources.assets#Hidden/Amplify Color/Mask#var19.2
+vs_data.bin	595	vertex	682bd0f67fb211b0	/Data/resources.assets#Hidden/Amplify Color/Mask#var19.20
+vs_data.bin	596	vertex	a999667bacc30c49	/Data/resources.assets#Hidden/Amplify Color/Mask#var19.21
+ps_data.bin	595	pixel	39cf80e39aa1adac	/Data/resources.assets#Hidden/Amplify Color/Mask#var19.22
+ps_data.bin	596	pixel	ee20d567eaed81d1	/Data/resources.assets#Hidden/Amplify Color/Mask#var19.23
+vs_data.bin	597	vertex	a51c48f257bfa874	/Data/resources.assets#Hidden/Amplify Color/Mask#var19.24
+vs_data.bin	598	vertex	5381a86de4faae5c	/Data/resources.assets#Hidden/Amplify Color/Mask#var19.25
+vs_data.bin	599	vertex	58488a3c88f118c6	/Data/resources.assets#Hidden/Amplify Color/Mask#var19.26
+vs_data.bin	600	vertex	175e0c1895234996	/Data/resources.assets#Hidden/Amplify Color/Mask#var19.27
+vs_data.bin	601	vertex	af023a7c75ddff4b	/Data/resources.assets#Hidden/Amplify Color/Mask#var19.28
+vs_data.bin	602	vertex	e402b0fcfbc38b14	/Data/resources.assets#Hidden/Amplify Color/Mask#var19.29
+ps_data.bin	597	pixel	a89eb82907c6822f	/Data/resources.assets#Hidden/Amplify Color/Mask#var19.3
+vs_data.bin	603	vertex	3dbfbc37bbea9bb1	/Data/resources.assets#Hidden/Amplify Color/Mask#var19.30
+vs_data.bin	604	vertex	fb92ae09c8b98b72	/Data/resources.assets#Hidden/Amplify Color/Mask#var19.31
+ps_data.bin	598	pixel	00af038a183a7263	/Data/resources.assets#Hidden/Amplify Color/Mask#var19.32
+ps_data.bin	599	pixel	708a46cfde88af35	/Data/resources.assets#Hidden/Amplify Color/Mask#var19.33
+ps_data.bin	600	pixel	c6dd8bc28b8dc4c8	/Data/resources.assets#Hidden/Amplify Color/Mask#var19.34
+ps_data.bin	601	pixel	9db3af814231efc9	/Data/resources.assets#Hidden/Amplify Color/Mask#var19.35
+ps_data.bin	602	pixel	c258883bc62b688b	/Data/resources.assets#Hidden/Amplify Color/Mask#var19.36
+ps_data.bin	603	pixel	f749704abede0f5d	/Data/resources.assets#Hidden/Amplify Color/Mask#var19.37
+ps_data.bin	604	pixel	629f582e6fba8db8	/Data/resources.assets#Hidden/Amplify Color/Mask#var19.38
+ps_data.bin	605	pixel	f776b3ec84092409	/Data/resources.assets#Hidden/Amplify Color/Mask#var19.39
+vs_data.bin	605	vertex	038de4436b1757b2	/Data/resources.assets#Hidden/Amplify Color/Mask#var19.4
+vs_data.bin	606	vertex	cefe91f84c627205	/Data/resources.assets#Hidden/Amplify Color/Mask#var19.5
+vs_data.bin	607	vertex	2e1278b54212adf8	/Data/resources.assets#Hidden/Amplify Color/Mask#var19.6
+vs_data.bin	608	vertex	21184cb9bda2fe3c	/Data/resources.assets#Hidden/Amplify Color/Mask#var19.7
+vs_data.bin	609	vertex	8026c06c8f39e647	/Data/resources.assets#Hidden/Amplify Color/Mask#var19.8
+vs_data.bin	610	vertex	b7d7e6ecbc34ac6f	/Data/resources.assets#Hidden/Amplify Color/Mask#var19.9
+vs_data.bin	611	vertex	805045947322180e	/Data/resources.assets#Hidden/Amplify Color/MaskBlend#var19.0
+vs_data.bin	612	vertex	bcf7a45ac23d1ec9	/Data/resources.assets#Hidden/Amplify Color/MaskBlend#var19.1
+vs_data.bin	613	vertex	ca4b97e5456607a8	/Data/resources.assets#Hidden/Amplify Color/MaskBlend#var19.10
+vs_data.bin	614	vertex	e4b6d50cdc34b3d0	/Data/resources.assets#Hidden/Amplify Color/MaskBlend#var19.11
+ps_data.bin	606	pixel	fbb9c2d03b17cb3e	/Data/resources.assets#Hidden/Amplify Color/MaskBlend#var19.12
+ps_data.bin	607	pixel	5dade6edb324a792	/Data/resources.assets#Hidden/Amplify Color/MaskBlend#var19.13
+ps_data.bin	608	pixel	5ad5c62473552668	/Data/resources.assets#Hidden/Amplify Color/MaskBlend#var19.14
+ps_data.bin	609	pixel	311a1a9473b92529	/Data/resources.assets#Hidden/Amplify Color/MaskBlend#var19.15
+ps_data.bin	610	pixel	eb198db9f9e131b1	/Data/resources.assets#Hidden/Amplify Color/MaskBlend#var19.16
+ps_data.bin	611	pixel	2895b3b69a22593b	/Data/resources.assets#Hidden/Amplify Color/MaskBlend#var19.17
+ps_data.bin	612	pixel	f7242395f3ecfc5e	/Data/resources.assets#Hidden/Amplify Color/MaskBlend#var19.18
+ps_data.bin	613	pixel	b87fdb096ced4e00	/Data/resources.assets#Hidden/Amplify Color/MaskBlend#var19.19
+ps_data.bin	614	pixel	edc64ddb58541b3b	/Data/resources.assets#Hidden/Amplify Color/MaskBlend#var19.2
+vs_data.bin	615	vertex	abce793493edcaee	/Data/resources.assets#Hidden/Amplify Color/MaskBlend#var19.20
+vs_data.bin	616	vertex	7b1985c83ddf70a3	/Data/resources.assets#Hidden/Amplify Color/MaskBlend#var19.21
+ps_data.bin	615	pixel	8b852cd740ae98fe	/Data/resources.assets#Hidden/Amplify Color/MaskBlend#var19.22
+ps_data.bin	616	pixel	788c94719f1c29be	/Data/resources.assets#Hidden/Amplify Color/MaskBlend#var19.23
+vs_data.bin	617	vertex	40ad5d72d06d443c	/Data/resources.assets#Hidden/Amplify Color/MaskBlend#var19.24
+vs_data.bin	618	vertex	0d1568cc0638863c	/Data/resources.assets#Hidden/Amplify Color/MaskBlend#var19.25
+vs_data.bin	619	vertex	c2eff7f6a5c8b407	/Data/resources.assets#Hidden/Amplify Color/MaskBlend#var19.26
+vs_data.bin	620	vertex	9fc7f4aace7217ea	/Data/resources.assets#Hidden/Amplify Color/MaskBlend#var19.27
+vs_data.bin	621	vertex	eecba091a33aa64d	/Data/resources.assets#Hidden/Amplify Color/MaskBlend#var19.28
+vs_data.bin	622	vertex	e19ef92706d45a15	/Data/resources.assets#Hidden/Amplify Color/MaskBlend#var19.29
+ps_data.bin	617	pixel	3dc983f6a255531b	/Data/resources.assets#Hidden/Amplify Color/MaskBlend#var19.3
+vs_data.bin	623	vertex	85d0d0a64a3fd9c9	/Data/resources.assets#Hidden/Amplify Color/MaskBlend#var19.30
+vs_data.bin	624	vertex	d50a5ff4b5b0c269	/Data/resources.assets#Hidden/Amplify Color/MaskBlend#var19.31
+ps_data.bin	618	pixel	9422cf7e61c298d1	/Data/resources.assets#Hidden/Amplify Color/MaskBlend#var19.32
+ps_data.bin	619	pixel	a33f5f74ea266af5	/Data/resources.assets#Hidden/Amplify Color/MaskBlend#var19.33
+ps_data.bin	620	pixel	467f2ab76ff03b55	/Data/resources.assets#Hidden/Amplify Color/MaskBlend#var19.34
+ps_data.bin	621	pixel	823c8420220f8c4a	/Data/resources.assets#Hidden/Amplify Color/MaskBlend#var19.35
+ps_data.bin	622	pixel	d95f3e8289733e24	/Data/resources.assets#Hidden/Amplify Color/MaskBlend#var19.36
+ps_data.bin	623	pixel	699e7a428500ac0d	/Data/resources.assets#Hidden/Amplify Color/MaskBlend#var19.37
+ps_data.bin	624	pixel	bd4985fe46a0db04	/Data/resources.assets#Hidden/Amplify Color/MaskBlend#var19.38
+ps_data.bin	625	pixel	e6182eddf47ed907	/Data/resources.assets#Hidden/Amplify Color/MaskBlend#var19.39
+vs_data.bin	625	vertex	4b848620a645ea9e	/Data/resources.assets#Hidden/Amplify Color/MaskBlend#var19.4
+vs_data.bin	626	vertex	914562342cf7a511	/Data/resources.assets#Hidden/Amplify Color/MaskBlend#var19.5
+vs_data.bin	627	vertex	9fd8062c5b8523d4	/Data/resources.assets#Hidden/Amplify Color/MaskBlend#var19.6
+vs_data.bin	628	vertex	56d721f406f52bfd	/Data/resources.assets#Hidden/Amplify Color/MaskBlend#var19.7
+vs_data.bin	629	vertex	18bc32089102d61b	/Data/resources.assets#Hidden/Amplify Color/MaskBlend#var19.8
+vs_data.bin	630	vertex	f43246fdfbd277ce	/Data/resources.assets#Hidden/Amplify Color/MaskBlend#var19.9
+vs_data.bin	631	vertex	93836b1bff891902	/Data/resources.assets#Hidden/Amplify Color/ProcessOnly#var19.0
+vs_data.bin	632	vertex	625a8772a9c38e9e	/Data/resources.assets#Hidden/Amplify Color/ProcessOnly#var19.1
+vs_data.bin	633	vertex	ad1e8d349453824b	/Data/resources.assets#Hidden/Amplify Color/ProcessOnly#var19.10
+vs_data.bin	634	vertex	612d879f48973676	/Data/resources.assets#Hidden/Amplify Color/ProcessOnly#var19.11
+ps_data.bin	626	pixel	09c50004d79685cb	/Data/resources.assets#Hidden/Amplify Color/ProcessOnly#var19.12
+ps_data.bin	627	pixel	8002b7f74c5c5f33	/Data/resources.assets#Hidden/Amplify Color/ProcessOnly#var19.13
+ps_data.bin	628	pixel	61cbefe9bf3a262b	/Data/resources.assets#Hidden/Amplify Color/ProcessOnly#var19.14
+ps_data.bin	629	pixel	ffcd174568e02306	/Data/resources.assets#Hidden/Amplify Color/ProcessOnly#var19.15
+ps_data.bin	630	pixel	9b6782eb11693210	/Data/resources.assets#Hidden/Amplify Color/ProcessOnly#var19.16
+ps_data.bin	631	pixel	94c5a115299f9c56	/Data/resources.assets#Hidden/Amplify Color/ProcessOnly#var19.17
+ps_data.bin	632	pixel	71b47431ad441ff2	/Data/resources.assets#Hidden/Amplify Color/ProcessOnly#var19.18
+ps_data.bin	633	pixel	04626abef9c270d8	/Data/resources.assets#Hidden/Amplify Color/ProcessOnly#var19.19
+ps_data.bin	634	pixel	10e8cc9acff4890b	/Data/resources.assets#Hidden/Amplify Color/ProcessOnly#var19.2
+vs_data.bin	635	vertex	4f10dafe80b67237	/Data/resources.assets#Hidden/Amplify Color/ProcessOnly#var19.20
+vs_data.bin	636	vertex	b5748a829cdfc933	/Data/resources.assets#Hidden/Amplify Color/ProcessOnly#var19.21
+ps_data.bin	635	pixel	8e070948d655f4f6	/Data/resources.assets#Hidden/Amplify Color/ProcessOnly#var19.22
+ps_data.bin	636	pixel	84f115808f14190b	/Data/resources.assets#Hidden/Amplify Color/ProcessOnly#var19.23
+vs_data.bin	637	vertex	e42576fadaa5e2df	/Data/resources.assets#Hidden/Amplify Color/ProcessOnly#var19.24
+vs_data.bin	638	vertex	445cb5ad171e1b59	/Data/resources.assets#Hidden/Amplify Color/ProcessOnly#var19.25
+vs_data.bin	639	vertex	dbb4f6146e435c76	/Data/resources.assets#Hidden/Amplify Color/ProcessOnly#var19.26
+vs_data.bin	640	vertex	4c385a556671556b	/Data/resources.assets#Hidden/Amplify Color/ProcessOnly#var19.27
+vs_data.bin	641	vertex	c93551988e353581	/Data/resources.assets#Hidden/Amplify Color/ProcessOnly#var19.28
+vs_data.bin	642	vertex	198bf8e91fadcef6	/Data/resources.assets#Hidden/Amplify Color/ProcessOnly#var19.29
+ps_data.bin	637	pixel	d16a17ba6aa0db41	/Data/resources.assets#Hidden/Amplify Color/ProcessOnly#var19.3
+vs_data.bin	643	vertex	122d6a1ee86aedb0	/Data/resources.assets#Hidden/Amplify Color/ProcessOnly#var19.30
+vs_data.bin	644	vertex	15033c4c28ec3b3c	/Data/resources.assets#Hidden/Amplify Color/ProcessOnly#var19.31
+ps_data.bin	638	pixel	0ae74d54a49cf27e	/Data/resources.assets#Hidden/Amplify Color/ProcessOnly#var19.32
+ps_data.bin	639	pixel	fb3ed3d8eaf70a5b	/Data/resources.assets#Hidden/Amplify Color/ProcessOnly#var19.33
+ps_data.bin	640	pixel	dd6e45318eff3e74	/Data/resources.assets#Hidden/Amplify Color/ProcessOnly#var19.34
+ps_data.bin	641	pixel	07f8b832b7bad002	/Data/resources.assets#Hidden/Amplify Color/ProcessOnly#var19.35
+ps_data.bin	642	pixel	60e6a5861a022451	/Data/resources.assets#Hidden/Amplify Color/ProcessOnly#var19.36
+ps_data.bin	643	pixel	ebc3cc0d5bc9604d	/Data/resources.assets#Hidden/Amplify Color/ProcessOnly#var19.37
+ps_data.bin	644	pixel	22b99a23fef5942e	/Data/resources.assets#Hidden/Amplify Color/ProcessOnly#var19.38
+ps_data.bin	645	pixel	0203662cea468ed6	/Data/resources.assets#Hidden/Amplify Color/ProcessOnly#var19.39
+vs_data.bin	645	vertex	a239d0f49794841b	/Data/resources.assets#Hidden/Amplify Color/ProcessOnly#var19.4
+vs_data.bin	646	vertex	24a4ea450e4234ae	/Data/resources.assets#Hidden/Amplify Color/ProcessOnly#var19.5
+vs_data.bin	647	vertex	58d40aa0870da3ad	/Data/resources.assets#Hidden/Amplify Color/ProcessOnly#var19.6
+vs_data.bin	648	vertex	dbbe6e1de8886758	/Data/resources.assets#Hidden/Amplify Color/ProcessOnly#var19.7
+vs_data.bin	649	vertex	17df3ba669dec179	/Data/resources.assets#Hidden/Amplify Color/ProcessOnly#var19.8
+vs_data.bin	650	vertex	fa0e92be647aa834	/Data/resources.assets#Hidden/Amplify Color/ProcessOnly#var19.9
+vs_data.bin	651	vertex	332d9002d3c2671b	/Data/resources.assets#Particles/Additive#var19.0
+vs_data.bin	652	vertex	ebbe01c2deb7f46e	/Data/resources.assets#Particles/Additive#var19.1
+ps_data.bin	646	pixel	e20f763480d1ca7a	/Data/resources.assets#Particles/Additive#var19.2
+ps_data.bin	647	pixel	5a258bd5eee6a724	/Data/resources.assets#Particles/Additive#var19.3
+vs_data.bin	653	vertex	d31380961f3dc888	/Data/resources.assets#Particles/Alpha Blended#var19.0
+vs_data.bin	654	vertex	be3215f1371b6f71	/Data/resources.assets#Particles/Alpha Blended#var19.1
+ps_data.bin	648	pixel	b713f180b4ce50f5	/Data/resources.assets#Particles/Alpha Blended#var19.2
+ps_data.bin	649	pixel	a9152e4a62112f0a	/Data/resources.assets#Particles/Alpha Blended#var19.3
+vs_data.bin	655	vertex	cf442550d76442fa	/Data/resources.assets#Shader Forge/BoatSail#var19.0
+ps_data.bin	650	pixel	0f145ac6c50d9831	/Data/resources.assets#Shader Forge/BoatSail#var19.8
+vs_data.bin	656	vertex	e9d4445791a142c4	/Data/resources.assets#Shader Forge/Character_Alpha#var19.0
+vs_data.bin	657	vertex	2baefc8d393c6a56	/Data/resources.assets#Shader Forge/Character_Alpha#var19.12
+vs_data.bin	658	vertex	f82c923ac275bdae	/Data/resources.assets#Shader Forge/Character_Alpha#var19.13
+vs_data.bin	659	vertex	f664383453c5664b	/Data/resources.assets#Shader Forge/Character_Alpha#var19.14
+vs_data.bin	660	vertex	59d2bf72a8d8ce0b	/Data/resources.assets#Shader Forge/Character_Alpha#var19.15
+vs_data.bin	661	vertex	a1abc59308ba9f4b	/Data/resources.assets#Shader Forge/Character_Alpha#var19.16
+ps_data.bin	651	pixel	c86efce3c111462e	/Data/resources.assets#Shader Forge/Character_Alpha#var19.17
+ps_data.bin	652	pixel	63681950e94457bf	/Data/resources.assets#Shader Forge/Character_Alpha#var19.18
+ps_data.bin	653	pixel	96d85b907b7434b4	/Data/resources.assets#Shader Forge/Character_Alpha#var19.19
+ps_data.bin	654	pixel	d67f3ee46caa54e1	/Data/resources.assets#Shader Forge/Character_Alpha#var19.20
+ps_data.bin	655	pixel	93c7bf0907ac0040	/Data/resources.assets#Shader Forge/Character_Alpha#var19.21
+vs_data.bin	662	vertex	b916ccb035141bf2	/Data/resources.assets#Shader Forge/Character_Alpha#var19.22
+vs_data.bin	663	vertex	7ee1a61ded52f734	/Data/resources.assets#Shader Forge/Character_Alpha#var19.23
+ps_data.bin	656	pixel	5c45fe8250bfd41d	/Data/resources.assets#Shader Forge/Character_Alpha#var19.24
+ps_data.bin	657	pixel	8d7da6a3d59eeb15	/Data/resources.assets#Shader Forge/Character_Alpha#var19.25
+ps_data.bin	658	pixel	0e992a5e9755ccb1	/Data/resources.assets#Shader Forge/Character_Alpha#var19.8
+vs_data.bin	664	vertex	eba18446971123b6	/Data/resources.assets#Shader Forge/Character_DeathMonster#var19.0
+ps_data.bin	659	pixel	3bb01a391527419c	/Data/resources.assets#Shader Forge/Character_DeathMonster#var19.10
+vs_data.bin	665	vertex	8917c58db16d03ee	/Data/resources.assets#Shader Forge/Character_DeathMonster#var19.12
+vs_data.bin	666	vertex	73f4a3a3b69f38e7	/Data/resources.assets#Shader Forge/Character_DeathMonster#var19.13
+vs_data.bin	667	vertex	0a92b63ff93307d7	/Data/resources.assets#Shader Forge/Character_DeathMonster#var19.14
+vs_data.bin	668	vertex	73283db7a7979948	/Data/resources.assets#Shader Forge/Character_DeathMonster#var19.15
+vs_data.bin	669	vertex	fbedb14bed4d0777	/Data/resources.assets#Shader Forge/Character_DeathMonster#var19.16
+vs_data.bin	670	vertex	292e6c156cf6ae58	/Data/resources.assets#Shader Forge/Character_DeathMonster#var19.17
+vs_data.bin	671	vertex	d96e3f37b74d3d50	/Data/resources.assets#Shader Forge/Character_DeathMonster#var19.18
+vs_data.bin	672	vertex	18496951c6cba2a1	/Data/resources.assets#Shader Forge/Character_DeathMonster#var19.19
+vs_data.bin	673	vertex	26a58a5fc1d5d396	/Data/resources.assets#Shader Forge/Character_DeathMonster#var19.2
+vs_data.bin	674	vertex	20f8e6bb6b56a081	/Data/resources.assets#Shader Forge/Character_DeathMonster#var19.20
+vs_data.bin	675	vertex	22dc79e049821677	/Data/resources.assets#Shader Forge/Character_DeathMonster#var19.21
+vs_data.bin	676	vertex	53f67a7179add4ef	/Data/resources.assets#Shader Forge/Character_DeathMonster#var19.22
+vs_data.bin	677	vertex	591de10dd10b83ae	/Data/resources.assets#Shader Forge/Character_DeathMonster#var19.23
+vs_data.bin	678	vertex	0d3542b476df1efc	/Data/resources.assets#Shader Forge/Character_DeathMonster#var19.24
+ps_data.bin	660	pixel	5e945371245efe2f	/Data/resources.assets#Shader Forge/Character_DeathMonster#var19.25
+ps_data.bin	661	pixel	7a87fe3e862d7da2	/Data/resources.assets#Shader Forge/Character_DeathMonster#var19.26
+ps_data.bin	662	pixel	3998230f01b7f9ff	/Data/resources.assets#Shader Forge/Character_DeathMonster#var19.27
+ps_data.bin	663	pixel	ef87b8011d777775	/Data/resources.assets#Shader Forge/Character_DeathMonster#var19.28
+ps_data.bin	664	pixel	dd30f03331d28817	/Data/resources.assets#Shader Forge/Character_DeathMonster#var19.29
+ps_data.bin	665	pixel	823ecd9eb2ddbeba	/Data/resources.assets#Shader Forge/Character_DeathMonster#var19.30
+ps_data.bin	666	pixel	aeeeb25378f93a92	/Data/resources.assets#Shader Forge/Character_DeathMonster#var19.31
+ps_data.bin	667	pixel	56541b16efead374	/Data/resources.assets#Shader Forge/Character_DeathMonster#var19.32
+ps_data.bin	668	pixel	9ecf9e988917fae3	/Data/resources.assets#Shader Forge/Character_DeathMonster#var19.33
+ps_data.bin	669	pixel	3e701865fd15a122	/Data/resources.assets#Shader Forge/Character_DeathMonster#var19.34
+ps_data.bin	670	pixel	f8db271b88e00890	/Data/resources.assets#Shader Forge/Character_DeathMonster#var19.35
+ps_data.bin	671	pixel	8a05c372ca049606	/Data/resources.assets#Shader Forge/Character_DeathMonster#var19.36
+ps_data.bin	672	pixel	bf5097dde7b44acd	/Data/resources.assets#Shader Forge/Character_DeathMonster#var19.37
+vs_data.bin	679	vertex	977950bb29f4e997	/Data/resources.assets#Shader Forge/Character_DeathMonster#var19.38
+vs_data.bin	680	vertex	f439a0732b2b8bc3	/Data/resources.assets#Shader Forge/Character_DeathMonster#var19.39
+ps_data.bin	673	pixel	527455b791690949	/Data/resources.assets#Shader Forge/Character_DeathMonster#var19.40
+ps_data.bin	674	pixel	d8be3db51b413645	/Data/resources.assets#Shader Forge/Character_DeathMonster#var19.41
+ps_data.bin	675	pixel	61464455281809fa	/Data/resources.assets#Shader Forge/Character_DeathMonster#var19.8
+vs_data.bin	681	vertex	f6301e146b9f2339	/Data/resources.assets#Shader Forge/DeathElectricity#var19.0
+ps_data.bin	676	pixel	84bf87b743318cdf	/Data/resources.assets#Shader Forge/DeathElectricity#var19.1
+vs_data.bin	682	vertex	9421c12edf7a5aeb	/Data/resources.assets#Shader Forge/Death_PukeCylinder#var19.0
+vs_data.bin	683	vertex	f17e3da8c77374bd	/Data/resources.assets#Shader Forge/Death_PukeCylinder#var19.12
+vs_data.bin	684	vertex	86ea80968e0c4644	/Data/resources.assets#Shader Forge/Death_PukeCylinder#var19.13
+ps_data.bin	677	pixel	8c5138937be241b3	/Data/resources.assets#Shader Forge/Death_PukeCylinder#var19.14
+ps_data.bin	678	pixel	e26af85a5944ec88	/Data/resources.assets#Shader Forge/Death_PukeCylinder#var19.15
+ps_data.bin	679	pixel	6c730bb5cd0c6d0c	/Data/resources.assets#Shader Forge/Death_PukeCylinder#var19.8
+vs_data.bin	685	vertex	f66eda7b8170916d	/Data/resources.assets#Shader Forge/Death_PukeEffect#var19.0
+ps_data.bin	680	pixel	ef1db8209e387033	/Data/resources.assets#Shader Forge/Death_PukeEffect#var19.8
+vs_data.bin	686	vertex	3955de4367eff289	/Data/resources.assets#Shader Forge/EnvironmentOcean#var19.0
+ps_data.bin	681	pixel	4827975b70cf0138	/Data/resources.assets#Shader Forge/EnvironmentOcean#var19.1
+vs_data.bin	687	vertex	43685e234a9688ee	/Data/resources.assets#Shader Forge/EnvironmentPortalOcean#var19.0
+vs_data.bin	688	vertex	f79a3431cf7a5514	/Data/resources.assets#Shader Forge/EnvironmentPortalOcean#var19.1
+ps_data.bin	682	pixel	28b8326ead4ef07f	/Data/resources.assets#Shader Forge/EnvironmentPortalOcean#var19.16
+ps_data.bin	683	pixel	2e35036dfb2daf28	/Data/resources.assets#Shader Forge/EnvironmentPortalOcean#var19.17
+vs_data.bin	689	vertex	7cc889840b3fd6ae	/Data/resources.assets#Shader Forge/EnvironmentPortalOceanAlpha#var19.0
+ps_data.bin	684	pixel	ad6d8d2eb2d15215	/Data/resources.assets#Shader Forge/EnvironmentPortalOceanAlpha#var19.8
+vs_data.bin	690	vertex	b4e642924711a43e	/Data/resources.assets#Shader Forge/Environment_NoPalette#var19.0
+ps_data.bin	685	pixel	1c7e2516c6f57eae	/Data/resources.assets#Shader Forge/Environment_NoPalette#var19.10
+vs_data.bin	691	vertex	dd07900bbd3b7bae	/Data/resources.assets#Shader Forge/Environment_NoPalette#var19.12
+vs_data.bin	692	vertex	15e213a7337001af	/Data/resources.assets#Shader Forge/Environment_NoPalette#var19.13
+vs_data.bin	693	vertex	e51fd5bf7d3f3deb	/Data/resources.assets#Shader Forge/Environment_NoPalette#var19.14
+vs_data.bin	694	vertex	7dd93179e1148a7d	/Data/resources.assets#Shader Forge/Environment_NoPalette#var19.15
+vs_data.bin	695	vertex	7f3ed05fc77c7965	/Data/resources.assets#Shader Forge/Environment_NoPalette#var19.16
+vs_data.bin	696	vertex	ebdfa36d9d7e8869	/Data/resources.assets#Shader Forge/Environment_NoPalette#var19.17
+vs_data.bin	697	vertex	41ca9f8f95aa66fd	/Data/resources.assets#Shader Forge/Environment_NoPalette#var19.18
+vs_data.bin	698	vertex	47f52f7aa59d92e7	/Data/resources.assets#Shader Forge/Environment_NoPalette#var19.19
+vs_data.bin	699	vertex	9d1996a971a092bf	/Data/resources.assets#Shader Forge/Environment_NoPalette#var19.2
+vs_data.bin	700	vertex	38e9be14635e7564	/Data/resources.assets#Shader Forge/Environment_NoPalette#var19.20
+vs_data.bin	701	vertex	c0f5fc2a99bb282b	/Data/resources.assets#Shader Forge/Environment_NoPalette#var19.21
+vs_data.bin	702	vertex	46704c2c2c5beec6	/Data/resources.assets#Shader Forge/Environment_NoPalette#var19.22
+vs_data.bin	703	vertex	3d624f6c2969c513	/Data/resources.assets#Shader Forge/Environment_NoPalette#var19.23
+vs_data.bin	704	vertex	239510c4ac024368	/Data/resources.assets#Shader Forge/Environment_NoPalette#var19.24
+ps_data.bin	686	pixel	5a57e661d7bb9ead	/Data/resources.assets#Shader Forge/Environment_NoPalette#var19.25
+ps_data.bin	687	pixel	c4a7ecc43fd78b08	/Data/resources.assets#Shader Forge/Environment_NoPalette#var19.26
+ps_data.bin	688	pixel	0965899704c2f47f	/Data/resources.assets#Shader Forge/Environment_NoPalette#var19.27
+ps_data.bin	689	pixel	1e73dff5cd2461c4	/Data/resources.assets#Shader Forge/Environment_NoPalette#var19.28
+ps_data.bin	690	pixel	2e7e8177e97611a9	/Data/resources.assets#Shader Forge/Environment_NoPalette#var19.29
+ps_data.bin	691	pixel	6bbb8ff22acf8fe7	/Data/resources.assets#Shader Forge/Environment_NoPalette#var19.30
+ps_data.bin	692	pixel	f2e15de027832714	/Data/resources.assets#Shader Forge/Environment_NoPalette#var19.31
+ps_data.bin	693	pixel	23ca6fa87f13a860	/Data/resources.assets#Shader Forge/Environment_NoPalette#var19.32
+ps_data.bin	694	pixel	2a8d204cd7c17749	/Data/resources.assets#Shader Forge/Environment_NoPalette#var19.33
+ps_data.bin	695	pixel	64e31c729cad93e6	/Data/resources.assets#Shader Forge/Environment_NoPalette#var19.34
+ps_data.bin	696	pixel	b93855f4473d75fd	/Data/resources.assets#Shader Forge/Environment_NoPalette#var19.35
+ps_data.bin	697	pixel	8c23e3f2dd934d99	/Data/resources.assets#Shader Forge/Environment_NoPalette#var19.36
+ps_data.bin	698	pixel	df2403662c5589cb	/Data/resources.assets#Shader Forge/Environment_NoPalette#var19.37
+ps_data.bin	699	pixel	4fed3ae74527d356	/Data/resources.assets#Shader Forge/Environment_NoPalette#var19.8
+vs_data.bin	705	vertex	08bea1c08ff88fa2	/Data/resources.assets#Shader Forge/Environment_VirtualSpace_Wire#var19.0
+ps_data.bin	700	pixel	492f2a62db6a9fdb	/Data/resources.assets#Shader Forge/Environment_VirtualSpace_Wire#var19.8
+vs_data.bin	706	vertex	826a166f0ea016c2	/Data/resources.assets#Shader Forge/Obstacle#var19.0
+ps_data.bin	701	pixel	5eea34d90607c4f7	/Data/resources.assets#Shader Forge/Obstacle#var19.10
+vs_data.bin	707	vertex	5b9bed3432008b39	/Data/resources.assets#Shader Forge/Obstacle#var19.12
+vs_data.bin	708	vertex	7adc93d9ff797288	/Data/resources.assets#Shader Forge/Obstacle#var19.13
+vs_data.bin	709	vertex	9eb50d5b6aa3866d	/Data/resources.assets#Shader Forge/Obstacle#var19.14
+vs_data.bin	710	vertex	50f079fd0390f45a	/Data/resources.assets#Shader Forge/Obstacle#var19.15
+vs_data.bin	711	vertex	882f34cf9acc046e	/Data/resources.assets#Shader Forge/Obstacle#var19.16
+vs_data.bin	712	vertex	5e9044a81f4dbbe6	/Data/resources.assets#Shader Forge/Obstacle#var19.17
+vs_data.bin	713	vertex	a2a832b8f1ff97ec	/Data/resources.assets#Shader Forge/Obstacle#var19.18
+vs_data.bin	714	vertex	20415c57148b4748	/Data/resources.assets#Shader Forge/Obstacle#var19.19
+vs_data.bin	715	vertex	5d73a6f5bd4a6067	/Data/resources.assets#Shader Forge/Obstacle#var19.2
+vs_data.bin	716	vertex	02075b051646392f	/Data/resources.assets#Shader Forge/Obstacle#var19.20
+vs_data.bin	717	vertex	2d305c3de3d2af1f	/Data/resources.assets#Shader Forge/Obstacle#var19.21
+vs_data.bin	718	vertex	a30df3c628716516	/Data/resources.assets#Shader Forge/Obstacle#var19.22
+vs_data.bin	719	vertex	bd505e706e57240c	/Data/resources.assets#Shader Forge/Obstacle#var19.23
+vs_data.bin	720	vertex	a00d5bece6856ae6	/Data/resources.assets#Shader Forge/Obstacle#var19.24
+ps_data.bin	702	pixel	199e95851ff5da21	/Data/resources.assets#Shader Forge/Obstacle#var19.25
+ps_data.bin	703	pixel	ba07ddb7f93fe5e9	/Data/resources.assets#Shader Forge/Obstacle#var19.26
+ps_data.bin	704	pixel	4ec25b1d5d63ba4f	/Data/resources.assets#Shader Forge/Obstacle#var19.27
+ps_data.bin	705	pixel	d01a330fe30f6bde	/Data/resources.assets#Shader Forge/Obstacle#var19.28
+ps_data.bin	706	pixel	a0b5a2379e6f7cc6	/Data/resources.assets#Shader Forge/Obstacle#var19.29
+ps_data.bin	707	pixel	53ef67a8b955b9dc	/Data/resources.assets#Shader Forge/Obstacle#var19.30
+ps_data.bin	708	pixel	f069609a51810f37	/Data/resources.assets#Shader Forge/Obstacle#var19.31
+ps_data.bin	709	pixel	1f9791f808f6d3aa	/Data/resources.assets#Shader Forge/Obstacle#var19.32
+ps_data.bin	710	pixel	75f69bcf9a5d1fdd	/Data/resources.assets#Shader Forge/Obstacle#var19.33
+ps_data.bin	711	pixel	2c5d23aebffdd78f	/Data/resources.assets#Shader Forge/Obstacle#var19.34
+ps_data.bin	712	pixel	2abb91f98f9d0d64	/Data/resources.assets#Shader Forge/Obstacle#var19.35
+ps_data.bin	713	pixel	5ede7072663649d4	/Data/resources.assets#Shader Forge/Obstacle#var19.36
+ps_data.bin	714	pixel	eb78c33f8969412f	/Data/resources.assets#Shader Forge/Obstacle#var19.37
+ps_data.bin	715	pixel	fa170f1b2b3845bf	/Data/resources.assets#Shader Forge/Obstacle#var19.8
+vs_data.bin	721	vertex	fe26a29a23d46cf1	/Data/resources.assets#Shader Forge/RainImpact#var19.0
+ps_data.bin	716	pixel	df978c96e0b46ec3	/Data/resources.assets#Shader Forge/RainImpact#var19.10
+vs_data.bin	722	vertex	5a684a4e8a25775e	/Data/resources.assets#Shader Forge/RainImpact#var19.12
+vs_data.bin	723	vertex	6aaea087ef789c11	/Data/resources.assets#Shader Forge/RainImpact#var19.13
+vs_data.bin	724	vertex	00c0cd1e1437ed02	/Data/resources.assets#Shader Forge/RainImpact#var19.14
+vs_data.bin	725	vertex	cf8aa8446a7ca2f0	/Data/resources.assets#Shader Forge/RainImpact#var19.15
+vs_data.bin	726	vertex	dccf6e87f822781c	/Data/resources.assets#Shader Forge/RainImpact#var19.16
+vs_data.bin	727	vertex	caf1382c92141b1c	/Data/resources.assets#Shader Forge/RainImpact#var19.17
+vs_data.bin	728	vertex	88e77bfb447a9da4	/Data/resources.assets#Shader Forge/RainImpact#var19.18
+vs_data.bin	729	vertex	53820bf98e626085	/Data/resources.assets#Shader Forge/RainImpact#var19.19
+vs_data.bin	730	vertex	ab618b1ed22b7d78	/Data/resources.assets#Shader Forge/RainImpact#var19.2
+vs_data.bin	731	vertex	e219eceb5d2f4929	/Data/resources.assets#Shader Forge/RainImpact#var19.20
+vs_data.bin	732	vertex	f17af1af15c9f082	/Data/resources.assets#Shader Forge/RainImpact#var19.21
+vs_data.bin	733	vertex	9fa0fc3c8afeb2bc	/Data/resources.assets#Shader Forge/RainImpact#var19.22
+vs_data.bin	734	vertex	0feb0d7fda5b599a	/Data/resources.assets#Shader Forge/RainImpact#var19.23
+vs_data.bin	735	vertex	b6ff7dc666979271	/Data/resources.assets#Shader Forge/RainImpact#var19.24
+ps_data.bin	717	pixel	e5f74f6ee6e0a791	/Data/resources.assets#Shader Forge/RainImpact#var19.25
+ps_data.bin	718	pixel	7d0d6b44e43adfa4	/Data/resources.assets#Shader Forge/RainImpact#var19.26
+ps_data.bin	719	pixel	fe4fc73c0b1c44f1	/Data/resources.assets#Shader Forge/RainImpact#var19.27
+ps_data.bin	720	pixel	546964217a8bd611	/Data/resources.assets#Shader Forge/RainImpact#var19.28
+ps_data.bin	721	pixel	41abaf6744371179	/Data/resources.assets#Shader Forge/RainImpact#var19.29
+ps_data.bin	722	pixel	80603a4512442f28	/Data/resources.assets#Shader Forge/RainImpact#var19.30
+ps_data.bin	723	pixel	4d184cb86cd30a56	/Data/resources.assets#Shader Forge/RainImpact#var19.31
+ps_data.bin	724	pixel	1cca462fb8ade3f9	/Data/resources.assets#Shader Forge/RainImpact#var19.32
+ps_data.bin	725	pixel	ae19bdf9229019a9	/Data/resources.assets#Shader Forge/RainImpact#var19.33
+ps_data.bin	726	pixel	bcd4f7f03342e2aa	/Data/resources.assets#Shader Forge/RainImpact#var19.34
+ps_data.bin	727	pixel	de1d0b08a2a163d3	/Data/resources.assets#Shader Forge/RainImpact#var19.35
+ps_data.bin	728	pixel	581defb66660e5df	/Data/resources.assets#Shader Forge/RainImpact#var19.36
+ps_data.bin	729	pixel	0a250f9ee8a72fbe	/Data/resources.assets#Shader Forge/RainImpact#var19.37
+ps_data.bin	730	pixel	6da3ffc5d830c76e	/Data/resources.assets#Shader Forge/RainImpact#var19.8
+vs_data.bin	736	vertex	2f1eeaafa2d2c629	/Data/resources.assets#Shader Forge/TarotCards#var19.0
+vs_data.bin	737	vertex	c75466780bff44ca	/Data/resources.assets#Shader Forge/TarotCards#var19.12
+vs_data.bin	738	vertex	b8bccf064fdb8503	/Data/resources.assets#Shader Forge/TarotCards#var19.13
+vs_data.bin	739	vertex	c5e683d8596a992a	/Data/resources.assets#Shader Forge/TarotCards#var19.14
+vs_data.bin	740	vertex	d5bcf2d582bd404b	/Data/resources.assets#Shader Forge/TarotCards#var19.15
+vs_data.bin	741	vertex	adfc41406868f764	/Data/resources.assets#Shader Forge/TarotCards#var19.16
+ps_data.bin	731	pixel	b783337ad457d62c	/Data/resources.assets#Shader Forge/TarotCards#var19.17
+ps_data.bin	732	pixel	c84a66f11fd1b23f	/Data/resources.assets#Shader Forge/TarotCards#var19.18
+ps_data.bin	733	pixel	7bb78df76d08e523	/Data/resources.assets#Shader Forge/TarotCards#var19.19
+ps_data.bin	734	pixel	9b4472c6088d2eb6	/Data/resources.assets#Shader Forge/TarotCards#var19.20
+ps_data.bin	735	pixel	e296d3b3db70d7eb	/Data/resources.assets#Shader Forge/TarotCards#var19.21
+vs_data.bin	742	vertex	c70722e3ce14d863	/Data/resources.assets#Shader Forge/TarotCards#var19.22
+vs_data.bin	743	vertex	1958ffdf64163ecb	/Data/resources.assets#Shader Forge/TarotCards#var19.23
+ps_data.bin	736	pixel	9e3e54dce704ca75	/Data/resources.assets#Shader Forge/TarotCards#var19.24
+ps_data.bin	737	pixel	3219c7475b98cc52	/Data/resources.assets#Shader Forge/TarotCards#var19.25
+ps_data.bin	738	pixel	c8719be7414f3e1c	/Data/resources.assets#Shader Forge/TarotCards#var19.8
+vs_data.bin	744	vertex	878221881d1d56b5	/Data/resources.assets#Shader Forge/UnlitColorAlpha#var19.0
+ps_data.bin	739	pixel	82a416bec0e031a8	/Data/resources.assets#Shader Forge/UnlitColorAlpha#var19.8
+vs_data.bin	745	vertex	151dfb350adc7a72	/Data/resources.assets#Shader Forge/VertexColor/UnlitTexturedAlphaFog#var19.0
+ps_data.bin	740	pixel	6df7f883d8b7a89a	/Data/resources.assets#Shader Forge/VertexColor/UnlitTexturedAlphaFog#var19.8
+vs_data.bin	746	vertex	1004615ebd264137	/Data/resources.assets#Shader Forge/VertexColor/UnlitTexturedAlphaFog_DoubleSided#var19.0
+ps_data.bin	741	pixel	cb1793fe7cb39e4f	/Data/resources.assets#Shader Forge/VertexColor/UnlitTexturedAlphaFog_DoubleSided#var19.8
+vs_data.bin	747	vertex	25982a9f6ec46000	/Data/resources.assets#Shader Forge/Weapon#var19.0
+vs_data.bin	748	vertex	fc446f48e15e34de	/Data/resources.assets#Shader Forge/Weapon#var19.1
+ps_data.bin	742	pixel	155bc0d060070f2d	/Data/resources.assets#Shader Forge/Weapon#var19.16
+ps_data.bin	743	pixel	ba0b06f75ce944ab	/Data/resources.assets#Shader Forge/Weapon#var19.17
+ps_data.bin	744	pixel	a62af0f2953bf561	/Data/resources.assets#Shader Forge/Weapon#var19.19
+ps_data.bin	745	pixel	06ab892332e3d986	/Data/resources.assets#Shader Forge/Weapon#var19.20
+vs_data.bin	749	vertex	a5868c4d0820bcc9	/Data/resources.assets#Shader Forge/Weapon#var19.24
+vs_data.bin	750	vertex	8616473830eb8240	/Data/resources.assets#Shader Forge/Weapon#var19.25
+ps_data.bin	746	pixel	e19a5d1c3b50347c	/Data/resources.assets#Shader Forge/Weapon#var19.26
+ps_data.bin	747	pixel	d5bfeb8bbb83ad45	/Data/resources.assets#Shader Forge/Weapon#var19.27
+vs_data.bin	751	vertex	b32f7873cc5fc28e	/Data/resources.assets#Shader Forge/Weapon#var19.3
+vs_data.bin	752	vertex	fcce7e1390440017	/Data/resources.assets#Shader Forge/Weapon#var19.4
+vs_data.bin	753	vertex	052644391c8a0ba9	/Data/resources.assets#Unlit/Color#var19.0
+ps_data.bin	748	pixel	a454c15c823d3fff	/Data/resources.assets#Unlit/Color#var19.1
+vs_data.bin	754	vertex	2b9d58e51a4fe9e9	/Data/sharedassets0.assets#Skybox/Procedural#var19.0
+vs_data.bin	755	vertex	113586614cc34438	/Data/sharedassets0.assets#Skybox/Procedural#var19.1
+vs_data.bin	756	vertex	94344ae8a7e1863d	/Data/sharedassets0.assets#Skybox/Procedural#var19.2
+ps_data.bin	749	pixel	b905f4cf59017740	/Data/sharedassets0.assets#Skybox/Procedural#var19.3
+ps_data.bin	750	pixel	31cbe6462b764292	/Data/sharedassets0.assets#Skybox/Procedural#var19.4
+ps_data.bin	751	pixel	bd32caa3bca8d23c	/Data/sharedassets0.assets#Skybox/Procedural#var19.5
+vs_data.bin	757	vertex	fecb45fdfb39fc00	/Data/sharedassets1.assets#Custom/ZodiacWheel#var19.0
+ps_data.bin	752	pixel	5834ace70ce87c58	/Data/sharedassets1.assets#Custom/ZodiacWheel#var19.1
+vs_data.bin	758	vertex	1002af9b684ba20d	/Data/sharedassets1.assets#Shader Forge/MenuBackground#var19.0
+ps_data.bin	753	pixel	b62b7c42d0b3f814	/Data/sharedassets1.assets#Shader Forge/MenuBackground#var19.1
+vs_data.bin	759	vertex	79735f8000bec502	/Data/sharedassets1.assets#Shader Forge/MenuEmblem#var19.0
+ps_data.bin	754	pixel	227dfe7d58ade14b	/Data/sharedassets1.assets#Shader Forge/MenuEmblem#var19.1
+vs_data.bin	760	vertex	f67b5a3fee811744	/Data/sharedassets1.assets#SwitchVideoPlayer#var19.0
+ps_data.bin	755	pixel	91040a461e68b5fb	/Data/sharedassets1.assets#SwitchVideoPlayer#var19.1
+vs_main.bin	0	vertex	399b22379a2c6dc1	main#GLSLC@0x274ec40
+ps_main.bin	0	pixel	9fba886a7aa0fd85	main#GLSLC@0x274f8c8
+ps_main.bin	1	pixel	44847b6ca9e2acdc	main#GLSLC@0x2750550
+ps_main.bin	2	pixel	5fa8988a94a0b27f	main#GLSLC@0x27512d8
