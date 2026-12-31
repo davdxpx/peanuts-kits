@@ -22,7 +22,7 @@ romfs_marker = "Data/globalgamemanagers"
 [builds."1.326"]
 main = "0d0b32ef782e2b6851c43431a0520fd9"
 sdk = "311deab1f062b504f3d646a49ddcd4e8"
-status = "untested"
+status = "supported"
 shaders = "base"
 
 [capabilities]
