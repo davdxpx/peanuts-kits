@@ -1,0 +1,14 @@
+format = "pnk-tests/1"
+
+[[device_reports]]
+device = "POCO F8 Ultra"
+gpu = "Adreno 840"
+driver = "Turnip T30 (PurpleVK 26.3.0-devel, Vulkan 1.4.359)"
+game_version = "1.0.0"
+kit_version = "0.9.9"
+app_version = "0.2.3"
+status = "playable"
+minutes = 12
+tested_on = "2027-01-01"
+by = "Moyka009"
+notes = "At least 12 minutes of actual gameplay confirmed within a 23m15s session. Tested unsigned 0.9.9 before author/licence metadata changes; runtime profile and shader tables unchanged. No observed graphics or audio issues. Stock app; Turnip only."
