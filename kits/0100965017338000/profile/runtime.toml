@@ -94,7 +94,7 @@ builds = [
 android_builds = []
 cheats = []
 devtools = []
-online_play = "rustendo@2.4.0"
+online_play = "rustendo:smpj@2.4.0"
 graphics_scale = []
 scene_arg = []
 
