@@ -103,3 +103,21 @@ tested_on = "2026-12-31"
 log = "https://github.com/davdxpx/peanuts-kits/issues/670"
 by = "g00m00nry0ng"
 notes = "Plays smoothly for 15 minutes in this log (40,200 frames, median 43.3 game fps, 60 presented with ZeroFG). Thermal stayed at 0 in this log; reporter notes slowdowns after long heated sessions."
+
+[[device_reports]]
+device = "AYN Thor"
+gpu = "Adreno 740"
+driver = "Turnip 27.0.0-R2"
+game_version = "1.9.0"
+status = "playable"
+by = "Filip722"
+notes = "Locally packed overlay on 6a523210 from igawa6/peanuts-native#3664. Loaded a save at East Gerudo Ruins and moved around the statues for over 20 seconds at 30 fps. See peanuts-kits #30. The original notes did not record the test date."
+
+[[device_reports]]
+device = "AYN Thor"
+gpu = "Adreno 740"
+driver = "Qualcomm system 69e13475cb"
+game_version = "1.9.0"
+status = "ingame"
+by = "Filip722"
+notes = "Same local overlay and 6a523210. Moved around East Gerudo Ruins for over 20 seconds at 30 fps. The scene was very dark with either resource table. See peanuts-kits #30. The original notes did not record the test date."
