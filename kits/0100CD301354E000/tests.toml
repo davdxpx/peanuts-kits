@@ -29,7 +29,7 @@ by = "delusional-png"
 notes = "peanuts-native 0.2.3, default settings (SGSR 1, 60 fps). Runs on stock Qualcomm system driver. 7.9 min (28,500 frames) past opening scene, locked 60.0 fps (median p50 16.70 ms / p95 17.75 ms, max 76.73 ms), 202 gfx + 3 compute pipelines, 0 failed, 0 crashes."
 
 [[device_reports]]
-device = "Not named"
+device = "AYN Thor"
 gpu = "Adreno 740"
 driver = "Turnip T30 Mr. Purple (26.3.0-devel)"
 game_version = "2.2.0"
@@ -40,4 +40,4 @@ minutes = 16
 tested_on = "2026-12-30"
 log = "https://github.com/user-attachments/files/37062096/0100CD301354E000-adreno740-purplevk-t30-16min.log.zip"
 by = "delusional-png"
-notes = "Tester bonus run on peanuts-native 0.2.3 (no separate vk_pipelines.keys). 16.6 min (59,700 frames) past opening scene, 56-60 fps (median p50 16.88 ms / p95 16.90 ms), 414 gfx + 44 compute pipelines, 0 failed, 0 crashes."
+notes = "AYN Thor (Android 13), tester bonus run on peanuts-native 0.2.3 (no separate vk_pipelines.keys). 16.6 min (59,700 frames) past opening scene, 56-60 fps (median p50 16.88 ms / p95 16.90 ms), 414 gfx + 44 compute pipelines, 0 failed, 0 crashes. Includes a 22 s background pause and two brief audio underrun spikes (33 and 32)."
