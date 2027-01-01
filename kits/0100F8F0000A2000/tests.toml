@@ -1,0 +1,11 @@
+format = "pnk-tests/1"
+
+[[device_reports]]
+device = "AYN Thor"
+gpu = "Adreno 740"
+driver = "Turnip 27.0.0-R2"
+game_version = "5.5.2"
+status = "playable"
+tested_on = "2027-01-01"
+by = "EDGX73"
+notes = "Offline, a build from source. 33 minutes by hand, menus and loading included, up to Octo Canyon mission 09, played to its end with the gyroscope, before the kit took baseline 3. With the kit's final settings only a scripted run was made, into the first half minute of mission 09."
