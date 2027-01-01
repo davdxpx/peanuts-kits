@@ -42,19 +42,24 @@ When a newer version of a kit adds a feature gate (for example `0.3.0`), the sig
 
 ### Current 0.3.0+ gates
 
-The live source of truth is [catalog/features.tsv](../../catalog/features.tsv). As of `core.lock` on `pnk-crates` `093ee326a887`:
+The live source of truth is [catalog/features.tsv](../../catalog/features.tsv). As of `core.lock` on `pnk-crates` `1.1.0`:
 
 - `nvn2.mesh` (`0.3.0`): NVN2 mesh shader recording and replay.
 - `nvn2.dlss` (`0.3.0`): NVN2 DLSS stand-in upscaler replay.
-- `kit.code_word` (`0.3.0`, key `code_word`): startup `code_word` patch rows (needs `pnk-profile` conversion support before kits use it).
-- `kit.ram_saver` (`0.3.0`, key `ram_saver`): automatic RAM saver default on devices with 16 GiB RAM or less (activates when the app and `core.lock` bump past `a3011d8`).
-- `arch.arm32` (`0.3.0`): 32-bit ARM (AArch32) game execution.
+- `kit.code_word` (`0.3.0`, key `code_word`): startup `code_word` patch rows.
+- `kit.ram_saver` (`0.3.0`, key `ram_saver`): automatic RAM saver default on devices with 16 GiB RAM or less.
+- `arch.arm32` (`0.3.0`, key `arch`): 32-bit ARM (AArch32) game execution.
 - `hid.vibration-session` (`0.3.0`): host `hid` vibration-session HLE (`Begin/EndForcedVibrationSession`).
 - `friends.play-history-key` (`0.3.0`): host friends play history key without co-op node (`peanuts-native#3777`).
 - `rewriter.jump-masked-tbnz` (`0.3.0`): NSO rewriter masked `tbnz` jump-table recognizer (`peanuts-native#856`).
 - `movies.eos-last-time` (`0.3.0`): movie decoder end-of-stream last frame timestamp fix (`peanuts-native#1311`).
 - `kit.guest_vulkan` (`0.3.0`, keys `guest_vulkan`, `guest_spirv`): preserves `guest_vulkan` and `guest_spirv` profile keys in the `.pnk` index overlay (`peanuts-native#4010`).
 - `reader.nxcache` (`0.3.0`): reads the NVN shaders of a `shadercache.nx` file, across its zlib blocks (`peanuts-native#3132`).
+- `shader.phyre-compute` (`0.3.0`): PhyreEngine compute shader splitting and translation support.
+- `shader.phyre-kit` (`0.3.0`): PhyreEngine kit shader table support.
+- `reader.vfs3-v1` (`0.3.0`): VFS3 v1 archive reader support.
+- `shaders.ktgl-zl` (`0.3.0`): KTGL `.ZL_` chunked-zlib shader package reader for the shader split (`peanuts-native#679`).
+- `archives.ue-pak-v3` (`0.3.0`): Unreal Engine version 3 pak archive reader (`peanuts-kits#659`).
 
 ## 3. 32-bit ARM (`arch.arm32`) and mixed-architecture titles (planned for 0.3.0+ / `core-v2`)
 
@@ -67,7 +72,7 @@ Examples: *New Super Mario Bros. U Deluxe*, *Pikmin 3 Deluxe*, *Luigi's Mansion 
 - `profile/game.tsv` sets `arch 32` (default is `64`, omitted on existing 64-bit kits so nothing changes for them).
 - `kit.toml` sets `[abi].needs = ["arch.arm32"]` and `min_app = "0.3.0"`.
 - Apps without `"arch.arm32"` in `FEATURES` reject the kit cleanly before download or build.
-- Once `arch` lands in `pnk-profile`, `arch` is added to the `keys` column of `arch.arm32` in `catalog/features.tsv` so `kitctl check` blocks any `arch 32` kit that omits the gate.
+- `arch` is in the `keys` column of `arch.arm32` in `catalog/features.tsv`, so `kitctl check` refuses a kit with `arch 32` that omits the gate.
 
 ### Hybrid title IDs (32-bit and 64-bit updates under one title ID)
 
