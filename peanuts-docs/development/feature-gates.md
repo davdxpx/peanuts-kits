@@ -59,6 +59,9 @@ The live source of truth is [catalog/features.tsv](../../catalog/features.tsv). 
 - `reader.vfs3-v1` (`0.3.0`): VFS3 v1 archive reader support.
 - `shaders.ktgl-zl` (`0.3.0`): KTGL `.ZL_` chunked-zlib shader package reader for the shader split (`peanuts-native#679`).
 - `archives.ue-pak-v3` (`0.3.0`): Unreal Engine version 3 pak archive reader (`peanuts-kits#659`).
+- `oe.gameplay-recording` (`0.3.0`): host `oe` gameplay recording calls of SDK 3 (`EnableGamePlayRecording` and the calls beside it).
+- `replay.point-boundary` (`0.3.0`): one-pixel points on a pixel boundary fill the pixel Maxwell fills in the Vulkan replay.
+- `reader.nisasyst` (`0.3.0`): Splatoon 2's encrypted RomFS files read by the shader split.
 
 ## 3. 32-bit ARM (`arch.arm32`) and mixed-architecture titles (planned for 0.3.0+ / `core-v2`)
 
