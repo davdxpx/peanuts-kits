@@ -1,0 +1,5 @@
+# kit notes	format 1
+known	Needs four fixes in the app that no release has yet: without them the game cannot be built or does not start.
+known	Played on one device (AYN Thor) with one Turnip driver; Qualcomm's own driver was not tried.
+version	1.0.0	2026-12-23	0.2.3
+new	Builds update 1.7.2, with a first profile; plays at the game's own 30 fps.	aaron4567891-prog
