@@ -85,11 +85,6 @@ any = true
 driver_version_expr = []
 raw_terms = []
 
-[[driver_rules.actions]]
-kind = "option"
-name = "DM_HTML_PAGES"
-value = "on"
-
 [[options]]
 id = "DM_HTML_PAGES"
 label = "The game's own pages"
