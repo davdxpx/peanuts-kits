@@ -1,0 +1,35 @@
+format = "pnk/1"
+id = "peanuts/0100fd101186c000"
+title_id = "0100FD101186C000"
+name = "Life is Strange 2"
+version = "0.1.0"
+released = "2026-12-30"
+authors = ["pwnguino"]
+license = "GPL-3.0-only"
+source = "https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100FD101186C000"
+
+[abi]
+core_api = 2
+min_app = "0.2.3"
+profile_schema = 8
+shader_chain = 2
+
+[game]
+program_id = "0100FD101186C000"
+engine = "ue4"
+romfs_marker = "LIS2/Content/Paks/LIS2-Switch-Bulk.pak"
+
+[builds."1.1.0"]
+main = "bf0088c59d7e97c0674362505f325921"
+sdk = "2bf3519216f5b9d3e8ce26863c2e98b6"
+status = "untested"
+shaders = "base"
+
+[capabilities]
+runtime_tuning = true
+typed_patches = false
+raw_code_cuts = false
+content_recipes = false
+native_screen_fill = false
+custom_readers = false
+anchors = false
