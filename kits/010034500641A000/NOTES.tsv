@@ -1,0 +1,4 @@
+# kit notes	format 1
+known	Requires the Koei Tecmo LINKDATA 0x77DF9 shader reader (igawa6/peanuts-native#4403) for 29 additional static shaders; keep in Draft until landed and feature-registered.
+version	1.0.0	2027-01-01	0.2.3
+new	Adds Attack on Titan 2 (1.0.14 / v917504) profile with mem_used 0x4400000, pool_giveback async, and 764 shaders (739 static + 25 runtime GLSLC).	marcinsz89
