@@ -1,0 +1,7 @@
+# kit notes	format 1
+known	On Qualcomm's own driver the course's graphics are broken; use a Turnip driver.
+known	Speed Golf with four players on Bonny Greens can be stopped by the low-memory killer while loading; Standard Golf plays.
+version	1.0.0	2026-12-23	0.2.3
+about	The profile comes from Peanuts Native: https://github.com/igawa6/peanuts-native/pull/1409
+about	The Android smoke route comes from Filip722.
+new	Builds update 4.0.0, with a first profile and its Android smoke route.	virizar,Filip722
