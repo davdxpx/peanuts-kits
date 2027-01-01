@@ -18,6 +18,17 @@ Playable on Turnip: boots to the title screen, plays the opening movie, and runs
 
 - `v786432` (3.1.0): `main=32487e7e3d94954e6eb824abe489b2fc`, `subsdk0=303578054faefc2198114b62e408c498`, `sdk=e01ad5381c948c4ec3b0bb210b08d5c8`
 
+## Picture shapes (Android)
+
+- **Fill the screen** on 3.1.0 through three `aspect_plan` rows. The game picks a render width beside a fixed height: `main+0x7dac` holds the docked 1920 (an ORR, so a `width_orr` row, app feature `kit.aspect_width_orr`), `main+0x7db4` the handheld 1280 (`width_movz`), and one camera's frustum takes the float 16/9 at `main+0x8ffbfc` (`ratio_f32`). Fit and Stretch are unchanged.
+- Seen on a Lenovo TB323FU (Snapdragon 8 Elite Gen 5, Adreno 840, 3040x1904, 16:10, Turnip v27.0.0-R4, 2026-12-18): render targets of 1664x1080, and the title, the menus, the character select and a match cover the screen, no text cut, round icons round. The game rounds its width to 1664, so shapes come out about 3 % wide.
+- Open: screens wider than 16:9, and the adventure mode with Fill.
+
+## Frame rate
+
+- The menus and the Adventure map ask for present interval 2 (30 fps), matches for 1. With `present_interval display` both show 60 fps, and the game's clock stayed at 1.00 of real time over every 0.5 s (the same tablet, 2026-12-18): those screens step by elapsed time.
+- A match steps a fixed amount a frame, so a frame limit below 60 slows it down.
+
 ## Shaders
 
 - `shader_split.py` over update 3.1.0 (`v786432`): 21,703 shaders (compute 30, domain 2, geometry 3, hull 2, pixel 14,935, vertex 6,731); sources model 15,391, effect 3,880, ssgsystem 2,347, main 40, shader 30, layout 9, movie 5, audience 1. BNSH / BFSHA in the RomFS and in `main`. The full split with `DM_SPLIT_FILES` took 15.4 s (3,152 files scanned) and wrote `shader_files.tsv` (818 files); the targeted split (`DM_SPLIT_TARGETED=1`) took 8.5 s (818 files) and reproduced the four tables byte for byte.

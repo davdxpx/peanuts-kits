@@ -37,5 +37,16 @@ sys_resource	0x0
 shader_groups	/model/=model /texture/=texture /snd/=snd /layout/=layout /effect/=effect /entrance/=entrance /audience/=audience /npc/=npc /gimmickparam/=gimmickparam /msg/=msg /movie/=movie /ssg_system/=ssgsystem /shader/=shader /json/=json /font/=font /ssg_develop/=ssgdevelop /gimmickmap/=gimmickmap
 shader_note	Mario Tennis Aces shaders
 
+# ---- Screen shape ----
+# Game settings > Display > Fill for 3.1.0. The game picks a render width beside a fixed 720 / 1080 height: main+0x7dac the docked 1920 (ORR, a width_orr row),
+# main+0x7db4 the handheld 1280 (MOVZ); one camera's frustum takes the float 16/9 at main+0x8ffbfc. What was seen is in README.md, Picture shapes
+aspect_plan	32487e7e3d94954e6eb824abe489b2fc	width_orr	m0x7dac	e80f1932
+aspect_plan	32487e7e3d94954e6eb824abe489b2fc	width_movz	m0x7db4	09a08052
+aspect_plan	32487e7e3d94954e6eb824abe489b2fc	ratio_f32	m0x8ffbfc	398ee33f
+
+# ---- Frame rate ----
+# the menus and the Adventure map ask for present interval 2 (30 fps), matches for 1; with the display's interval both run at 60 fps and the game's clock stays at 1.00
+present_interval	display
+
 # Online play providers (dev.peanuts.online): offered, not tested yet on a device
 online_play	openpak@latest

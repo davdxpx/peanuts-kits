@@ -1,4 +1,7 @@
 # kit notes	format 1
+version	1.1.0	2026-12-30	0.3.0
+new	Display Fill: the title, the menus and matches cover a 16:10 screen.	Toakhorizone
+changed	The menus and the Adventure map run at 60 fps instead of 30.	Toakhorizone
 version	1.0.2	2026-12-28	0.2.3
 changed	Add OpenPak (latest) online_play metadata.	davdxpx
 version	1.0.1	2026-12-20	0.2.3

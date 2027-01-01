@@ -54,6 +54,7 @@ The live source of truth is [catalog/features.tsv](../../catalog/features.tsv). 
 - `rewriter.jump-masked-tbnz` (`0.3.0`): NSO rewriter masked `tbnz` jump-table recognizer (`peanuts-native#856`).
 - `movies.eos-last-time` (`0.3.0`): movie decoder end-of-stream last frame timestamp fix (`peanuts-native#1311`).
 - `kit.guest_vulkan` (`0.3.0`, keys `guest_vulkan`, `guest_spirv`): preserves `guest_vulkan` and `guest_spirv` profile keys in the `.pnk` index overlay (`peanuts-native#4010`).
+- `kit.aspect_width_orr` (`0.3.0`): the `aspect_plan` row kind `width_orr`, a render width the game makes with ORR (`peanuts-native#4196`).
 
 ## 3. 32-bit ARM (`arch.arm32`) and mixed-architecture titles (planned for 0.3.0+ / `core-v2`)
 
