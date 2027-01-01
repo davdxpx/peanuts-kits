@@ -1,0 +1,13 @@
+format = "pnk-tests/1"
+
+[[device_reports]]
+device = "Retroid Pocket G2"
+gpu = "Adreno 735"
+driver = "Turnip 27.0.0-R2"
+game_version = "1.0.3"
+kit_version = "1.0.0"
+status = "playable"
+minutes = 12
+tested_on = "2026-12-23"
+by = "murizada1"
+notes = "From a new game, at 720p with the 60 fps cap. Built on the phone from this kit's .pnk, in a local test build with the shadercache.nx reader, which no release has yet. One stretch in the bathysphere, near the start, runs at about 49 to 57 fps."
