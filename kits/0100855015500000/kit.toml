@@ -1,0 +1,39 @@
+format = "pnk/1"
+id = "peanuts/0100855015500000"
+title_id = "0100855015500000"
+name = "Sam & Max: Beyond Time and Space"
+version = "1.0.0"
+released = "2027-01-01"
+authors = ["delusional-png"]
+license = "GPL-3.0-only"
+source = "https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100855015500000"
+
+[abi]
+core_api = 2
+min_app = "0.2.3"
+profile_schema = 8
+shader_chain = 2
+
+[game]
+program_id = "0100855015500000"
+engine = "custom"
+romfs_marker = "SM2_nx_Boot_compressed.ttarch2"
+
+[builds."1.0.0"]
+main = "2f4972e798466ea72a119da023efef71"
+status = "experimental"
+shaders = "base"
+
+[builds."2.0.0"]
+main = "9dad41ae8f0b615f1fad48dce5cd940f"
+status = "experimental"
+shaders = "base"
+
+[capabilities]
+runtime_tuning = true
+typed_patches = false
+raw_code_cuts = false
+content_recipes = false
+native_screen_fill = false
+custom_readers = false
+anchors = false
