@@ -1,0 +1,29 @@
+format = "pnk/1"
+id = "peanuts/01004f8006a78000"
+title_id = "01004F8006A78000"
+name = "Super Meat Boy"
+version = "0.9.9"
+released = "2027-01-01"
+authors = ["Moyka009"]
+license = "GPL-3.0-only"
+source = "https://github.com/davdxpx/peanuts-kits/tree/main/kits/01004F8006A78000"
+
+[abi]
+core_api = 2
+min_app = "0.2.3"
+profile_schema = 8
+shader_chain = 2
+
+[game]
+program_id = "01004F8006A78000"
+engine = "custom"
+romfs_marker = "stream_music_files/audio/ch5.wav"
+
+[builds."1.0.0"]
+main = "18bafde1b12b11be09e80000fa811172"
+sdk = "8bb65519bc6399ab432e0ba7cdb16e2b"
+status = "supported"
+shaders = "base"
+
+[capabilities]
+runtime_tuning = true
