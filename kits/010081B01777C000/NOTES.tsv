@@ -1,0 +1,4 @@
+# kit notes	format 1
+version	1.0.0	2027-01-01	0.2.3
+new	Theatrhythm Final Bar Line, update 1.0.5 (v327680), with the 18 add-ons recognised and playable.	TeoR4eg
+about	Live app 0.2.3 needs a trusted-signed kit: six patches.tsv cuts keep two IL2CPP vtable tail calls readable for the 0.2.3 rewriter.	TeoR4eg

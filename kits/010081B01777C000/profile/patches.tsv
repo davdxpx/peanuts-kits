@@ -1,0 +1,9 @@
+# Theatrhythm Final Bar Line main build 5cc7a76ed820cf4c: an IL2CPP vtable tail call uses x18 as the method pointer.
+# Rewrite it through x9 so app 0.2.3 does not read the terminal br x18 as an unreadable jump table.
+format	1
+cut	5cc7a76ed820cf4c45aa7b935c79307f	0xc624d0	32c653a9	e90300f9	IL2CPP vtable tail call: save the outgoing x9 stack argument first
+cut	5cc7a76ed820cf4c45aa7b935c79307f	0xc624d4	e90300f9	29c653a9	IL2CPP vtable tail call: load the method pointer into x9 and the second value into x17
+cut	5cc7a76ed820cf4c45aa7b935c79307f	0xc624e8	40021fd6	20011fd6	IL2CPP vtable tail call: branch through x9 rather than x18
+cut	5cc7a76ed820cf4c45aa7b935c79307f	0xd37f20	32c653a9	e90300f9	IL2CPP vtable tail call: save the outgoing x9 stack argument first
+cut	5cc7a76ed820cf4c45aa7b935c79307f	0xd37f24	e90300f9	29c653a9	IL2CPP vtable tail call: load the method pointer into x9 and the second value into x17
+cut	5cc7a76ed820cf4c45aa7b935c79307f	0xd37f38	40021fd6	20011fd6	IL2CPP vtable tail call: branch through x9 rather than x18
