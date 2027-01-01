@@ -1,0 +1,4 @@
+# kit notes	format 1
+known	Needs app 0.3.0. Pictures are sheared until the app also has the change of peanuts-native#4105.
+version	1.0.0	2026-12-25	0.3.0
+new	Builds update 1.0.4 and plays both games, at up to 60 fps.	Dooode
