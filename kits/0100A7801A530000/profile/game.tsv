@@ -1,0 +1,36 @@
+# Game profile of Disgaea 7: Vows of the Virtueless (Switch, update 1.5.1 = v458752; published by NIS America), the Nmpl engine of Village in the Shade (0100254027E50000):
+# the NVN renderer is in NmplDLL.nro, which main loads with nn::ro beside lz4.nro; SDK 19.3.13. The movie module (subsdk0) is not loaded: main and both NROs import nothing from it.
+# Status: started as the provisional profile (games/profile_guess.py from the survey, on a Windows PC); checked on an AYN Thor on the system driver and Turnip: README.md
+# ---- Identity ----
+title_id	0100A7801A530000
+program_id	0100A7801A530000
+
+# ---- App ----
+name	Disgaea 7: Vows of the Virtueless
+ipa	Disgaea7.ipa
+app_category	public.app-category.role-playing-games
+
+# ---- Versions ----
+build	v458752	1.5.1	main=f6c2e6984ba1b0583f2d1959920be3aa	sdk=7bba185a35ee9b4d0af66a4df910a823
+package	v458752
+shader_versions	v458752
+
+# ---- Files ----
+# every module main and the two NROs import from; subsdk0 (NintendoSDK_movie) is left out, nothing imports from it alone
+modules	main sdk
+romfs_marker	data/model_1_22.dat
+zip_store	.dat:.fad:.fpd:.fxdat:.nro
+
+# ---- Memory ----
+# the survey's guess (main sets a heap of at most the pool - 64 MB: a 3328 MB heap region); it held in every run so far: one 3.11 GB heap
+mem_reserve	0x100000000
+# the survey's guess; it held in the same runs
+mem_alias	0x10000000
+# the NPDM declares 0 MB of system resource: IsVirtualAddressMemoryEnabled is false, as on Horizon (Big Brain Academy: Brain vs. Brain sets a heap only then)
+sys_resource	0x0
+# the NPDM declares a 39-bit address space: the Switch's 64 GB alias region, reserved without commit
+address_space	39
+
+# ---- Shader split ----
+shader_groups	/data/=data /.nrr/=nrr
+shader_note	Disgaea 7: Vows of the Virtueless shaders
