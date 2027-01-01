@@ -240,14 +240,61 @@ pub fn write_release(repo: &Path, dist: &Path, tag: &str, out: &Path, previous: 
     };
     // The seconds of the clock grow with every release, so an app can refuse a feed older than the one it has.
     let feed = PnkFeedManifest::new(channel, &generated_at, unix_seconds(), idx.kits.iter().map(entry).collect::<Res<_>>()?);
+    let mut feed_value = serde_json::to_value(&feed).map_err(|e| e.to_string())?;
+    attach_online_play(repo, &mut feed_value);
     fs::create_dir_all(out).map_err(|e| format!("{}: {e}", out.display()))?;
-    let feed_text = serde_json::to_string_pretty(&feed).map_err(|e| e.to_string())? + "\n";
+    let feed_text = serde_json::to_string_pretty(&feed_value).map_err(|e| e.to_string())? + "\n";
     fs::write(out.join("feed.json"), feed_text).map_err(|e| e.to_string())?;
     fs::write(out.join("index.json"), index_json(&idx, &generated_at)).map_err(|e| e.to_string())?;
     fs::write(out.join("upload.txt"), upload.iter().map(|f| format!("{f}\n")).collect::<String>()).map_err(|e| e.to_string())?;
     let gone: Vec<_> = before.iter().flat_map(|b| b.kits.keys()).filter(|id| !idx.kits.contains_key(*id)).collect();
     println!("{} kits, {} new or updated to upload, {} gone since the previous release {:?}", idx.kits.len(), upload.len(), gone.len(), gone);
     Ok(true)
+}
+
+/// Reads `online_play` from `kits/<id>/profile/runtime.toml` (`[metadata]`) or `game.tsv`, returning `None` if absent or `"0"`.
+fn read_online_play(repo: &Path, id: &str) -> Option<String> {
+    let profile = repo.join("kits").join(id).join("profile");
+    if let Ok(text) = fs::read_to_string(profile.join("runtime.toml")) {
+        if let Ok(val) = text.parse::<toml::Table>() {
+            if let Some(s) = val.get("metadata").and_then(|m| m.get("online_play")).and_then(toml::Value::as_str) {
+                let clean = s.trim();
+                if !clean.is_empty() && clean != "0" {
+                    return Some(clean.to_string());
+                }
+                return None;
+            }
+        }
+    }
+    if let Ok(text) = fs::read_to_string(profile.join("game.tsv")) {
+        for line in text.lines() {
+            if let Some(rest) = line.strip_prefix("online_play\t") {
+                let clean = rest.trim();
+                if !clean.is_empty() && clean != "0" {
+                    return Some(clean.to_string());
+                }
+            }
+        }
+    }
+    None
+}
+
+/// Adds `"online_play"` onto each kit object in `feed.json` when declared by its kit profile (omitted otherwise for 0.2.3 compatibility).
+fn attach_online_play(repo: &Path, feed_value: &mut Value) {
+    let Some(kits) = feed_value.get_mut("kits").and_then(Value::as_array_mut) else {
+        return;
+    };
+    for kit in kits {
+        let Some(obj) = kit.as_object_mut() else {
+            continue;
+        };
+        let Some(tid) = obj.get("title_id").and_then(Value::as_str).map(str::to_string) else {
+            continue;
+        };
+        if let Some(op) = read_online_play(repo, &tid) {
+            obj.insert("online_play".to_string(), Value::String(op));
+        }
+    }
 }
 
 /// Signs feed.json's exact bytes with the release key; the app checks them with pnk-crates' verify_feed_signature.
@@ -333,6 +380,36 @@ mod tests {
         old["kits"]["0100000000010000"].as_object_mut().unwrap().remove("builds");
         fs::write(&path, old.to_string()).unwrap();
         assert_eq!(read_index(&path).unwrap().kits["0100000000010000"].builds, None);
+        fs::remove_dir_all(&dir).unwrap();
+    }
+
+    #[test]
+    fn attaches_online_play_from_runtime_toml_or_game_tsv_only_when_set() {
+        let dir = std::env::temp_dir().join(format!("kitctl-online-play-{}", std::process::id()));
+        let mk = dir.join("kits/0100152000022000/profile");
+        let tsv_only = dir.join("kits/0100965017338000/profile");
+        let off = dir.join("kits/0100000000010000/profile");
+        fs::create_dir_all(&mk).unwrap();
+        fs::create_dir_all(&tsv_only).unwrap();
+        fs::create_dir_all(&off).unwrap();
+        fs::write(mk.join("runtime.toml"), "[metadata]\nonline_play = \"rustendo:mk8dx@4.0.1/tested openpak@latest/tested\"\n").unwrap();
+        fs::write(tsv_only.join("game.tsv"), "name\tJamboree\nonline_play\trustendo:smpj@2.4.0\n").unwrap();
+        fs::write(off.join("runtime.toml"), "[metadata]\nonline_play = \"0\"\n").unwrap();
+
+        let mut feed = json!({
+            "kits": [
+                { "title_id": "0100152000022000" },
+                { "title_id": "0100965017338000" },
+                { "title_id": "0100000000010000" },
+                { "title_id": "01006BB00C6F0000" },
+            ]
+        });
+        attach_online_play(&dir, &mut feed);
+        let kits = feed["kits"].as_array().unwrap();
+        assert_eq!(kits[0].get("online_play").and_then(Value::as_str), Some("rustendo:mk8dx@4.0.1/tested openpak@latest/tested"));
+        assert_eq!(kits[1].get("online_play").and_then(Value::as_str), Some("rustendo:smpj@2.4.0"));
+        assert!(kits[2].get("online_play").is_none());
+        assert!(kits[3].get("online_play").is_none());
         fs::remove_dir_all(&dir).unwrap();
     }
 }
