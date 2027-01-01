@@ -1,0 +1,6 @@
+# kit notes	format 1
+known	Needs the update 1.0.3 for more than the tutorial: the base game alone stops there.
+known	Keep the 30 fps default in missions: when the device misses a higher cap, the whole game slows down.
+known	War of the Chosen is a game of its own in the collection and is not part of this kit. The DLC was not tested.
+version	1.0.0	2026-12-26	0.2.3
+new	Builds the update 1.0.3. Missions, saves and loads play at a steady 30 fps on an AYN Thor.	Mortiszy	3496

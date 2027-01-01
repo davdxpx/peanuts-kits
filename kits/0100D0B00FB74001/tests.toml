@@ -1,0 +1,54 @@
+format = "pnk-tests/1"
+
+[[device_reports]]
+device = "AYN Thor"
+gpu = "Adreno 740"
+driver = "Turnip 26.3.0-devel (PurpleVK T30)"
+game_version = "1.0.3"
+status = "playable"
+tested_on = "2026-12-19"
+log = "https://github.com/user-attachments/files/36579897/xcom2-evidence-logs-and-keys.zip"
+by = "Mortiszy"
+notes = "Played from the profile this kit was made from, not from the kit. 10 minutes in all: the title, most of the tutorial mission, a later mission's save. 29.8 fps at the 30 cap, no crash."
+
+[[device_reports]]
+device = "AYN Thor"
+gpu = "Adreno 740"
+driver = "Qualcomm 676.53"
+game_version = "1.0.3"
+status = "playable"
+tested_on = "2026-12-19"
+log = "https://github.com/user-attachments/files/36579897/xcom2-evidence-logs-and-keys.zip"
+by = "Mortiszy"
+notes = "Played from the profile this kit was made from, not from the kit. 2 minutes in all: the title and a later mission's save. 29.8 fps at the 30 cap, no crash."
+
+[[device_reports]]
+device = "AYN Thor"
+gpu = "Adreno 740"
+driver = "Turnip 26.3.0-devel (PurpleVK T30)"
+game_version = "1.0.3"
+status = "playable"
+tested_on = "2026-12-23"
+by = "Mortiszy"
+notes = "Played from the profile this kit was made from, in a test build that also held other open pull requests. A session of 76 minutes: 29.6 fps on average at the 30 cap, 1% low 23 fps, SoC peak 84 C, no crash."
+
+[[device_reports]]
+device = "AYN Thor"
+gpu = "Adreno 740"
+driver = "Turnip 26.3.0-devel (PurpleVK T30)"
+game_version = "1.0.3"
+status = "playable"
+tested_on = "2026-12-26"
+by = "Mortiszy"
+notes = "Built from this kit's .pnk on the device and played, in a test build of 0.2.3 with igawa6/peanuts-native#3495. 6 minutes: the title and a later mission's save. 29.6 to 30 fps at the 30 cap, no crash. CPU underclocked (1.79 GHz middle cores, 1.84 GHz prime core)."
+
+[[device_reports]]
+device = "AYN Thor"
+gpu = "Adreno 740"
+driver = "Turnip 26.3.0-devel (PurpleVK T30)"
+game_version = "1.0.3"
+status = "playable"
+tested_on = "2026-12-26"
+log = "https://github.com/user-attachments/files/36877524/0100D0B00FB74001-20261227-081401.log"
+by = "Mortiszy"
+notes = "Built from this kit's .pnk on the device and played, in a test build of 0.2.3 with igawa6/peanuts-native#3495. 11 minutes on 2026-12-27 local time (the date above is UTC): a mission from a save to its end with combat, then the base. 41.6 fps on average in the mission at the 60 cap, no crash. CPU underclocked (1.79 GHz middle cores, 1.84 GHz prime core)."

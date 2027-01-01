@@ -1,0 +1,12 @@
+format	1
+# Null guard in the lookup X2Action_HiddenMovement.GetClosestHumanAndPodLocations
+# uses (main+0xda4400). The function reads the tactical game's visibility manager
+# (x8+0x2b8) and walks its list without checking it. After a mission's save was
+# replaced by a base save, the manager was null and the game stopped at
+# main+0xda4534 (SIGSEGV reading 0x288), twice in the player's sessions.
+# The 32 bytes at main+0xda4484 walk the class chain of x23 and leave no result:
+# both ends of the walk reach main+0xda44a4, which loads the manager. The cut loads
+# it there, and returns the function's own "none found" (w22 = 0, main+0xda4680)
+# when the object or the manager is null. The callers test the result for > 0.
+cut	d76a84b068f61c7000c38799759c5f36	0xda4484	081f41f9a81200b4e92a40f93f0108eb80000054293540f93f0108ebc1ffff54	e86642f9680000b4175d41f9f70000b5f6031f2a7a0000141f2003d51f2003d5	null visibility manager: return none found
+binding	what=null guard in the lookup X2Action_HiddenMovement uses (crash at main+0xda4534 after a mission's save is replaced by a base save)	now=build	goal=build	purpose=runtime	why=the game's own function reads the tactical game's visibility manager without a check; the cut is fixed addresses of this main
