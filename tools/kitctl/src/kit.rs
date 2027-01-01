@@ -609,6 +609,9 @@ mod tests {
                 "reader.vfs3-v1",
                 "shaders.ktgl-zl",
                 "archives.ue-pak-v3",
+                "oe.gameplay-recording",
+                "replay.point-boundary",
+                "reader.nisasyst",
             ]
         );
         let check = |needs: &[&str], app: &str, keys: &[&str], baseline: i64| {
