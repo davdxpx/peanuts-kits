@@ -1,0 +1,35 @@
+format = "pnk/1"
+id = "peanuts/01009510001ca000"
+title_id = "01009510001CA000"
+name = "FAST RMX"
+version = "1.0.0"
+released = "2026-12-23"
+authors = ["anlondon"]
+license = "GPL-3.0-only"
+source = "https://github.com/davdxpx/peanuts-kits/tree/main/kits/01009510001CA000"
+
+[abi]
+core_api = 2
+min_app = "0.2.3"
+profile_schema = 8
+shader_chain = 2
+
+[game]
+program_id = "01009510001CA000"
+engine = "custom"
+romfs_marker = "objects/skyvista_sky.tex"
+
+[builds."1.0"]
+main = "c0f68fccbda04bb533c11808e1c53607"
+sdk = "9f841a6521ca02a184ce694c3e242519"
+status = "supported"
+shaders = "base"
+
+[capabilities]
+runtime_tuning = true
+typed_patches = false
+raw_code_cuts = false
+content_recipes = false
+native_screen_fill = false
+custom_readers = false
+anchors = false

@@ -1,0 +1,4 @@
+# kit notes	format 1
+version	1.0.0	2026-12-23	0.2.3
+about	Uses Shin'en Multimedia's cengine on NVN (SDK 1.3.1), with shaders extracted from SHN! containers.
+new	Builds base game 1.0 (v0), playable at ~57 fps average (60 fps target) on Turnip Adreno 750.	anlondon
