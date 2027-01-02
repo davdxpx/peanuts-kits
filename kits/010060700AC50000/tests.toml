@@ -58,3 +58,16 @@ tested_on = "2026-12-30"
 log = "https://github.com/user-attachments/files/37004505/010060700AC50000-20261230-175652.log"
 by = "pantaleonjohnpaolo-sketch"
 notes = "Playable, the phone gets hot. The build stopped with 50 shaders missing."
+
+[[device_reports]]
+device = "AYN Thor"
+gpu = "Adreno 740"
+driver = "Turnip 27.0.0-R4-patched (Mesa 27.0.0-devel, Vulkan 1.4.370)"
+game_version = "4.0.1"
+kit_version = "1.0.2"
+app_version = "0.3.0"
+status = "playable"
+minutes = 4
+tested_on = "2026-12-31"
+log = "https://github.com/user-attachments/files/37068020/010060700AC50000-20261231-201847.log"
+notes = "Build E853C44FDF18B88F435925BA22EAD115, 4,367 shaders (4,360 from RomFS and main, 7 runtime-captured; final ok 4367, library v-df9ea1d5d178: 4,367 shaders, 5,252 modules, 104.3 MB). No not-in-the-shader-library or shaders-refused lines; formerly missing textures draw. 236 s under learning shaders: 45.6 fps average, 1% low 12 fps, 321 stutters, peak 95 C. Pre-existing RED lines: nine compute programs over the shared-memory limit and SetRenderEnableConditional."
