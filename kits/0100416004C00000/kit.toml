@@ -1,0 +1,37 @@
+format = "pnk/1"
+id = "peanuts/0100416004c00000"
+title_id = "0100416004C00000"
+name = "DOOM"
+version = "1.0.0"
+released = "2027-01-01"
+authors = ["g0giberry"]
+license = "GPL-3.0-only"
+source = "https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100416004C00000"
+
+[abi]
+core_api = 2
+min_app = "0.3.0"
+needs = ["shaders.idtech6-ser"]
+profile_schema = 8
+shader_chain = 2
+engine_baseline = 3
+
+[game]
+program_id = "0100416004C00000"
+engine = "custom"
+romfs_marker = "base/gameresources.resources"
+
+[builds."1.4.1"]
+main = "c638a0730217792b1ceaecf0d635f410"
+sdk = "e29be8ad6778527aa248310d0c71a8a5"
+status = "supported"
+shaders = "base"
+
+[capabilities]
+runtime_tuning = true
+typed_patches = false
+raw_code_cuts = false
+content_recipes = false
+native_screen_fill = false
+custom_readers = false
+anchors = false
