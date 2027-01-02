@@ -1,0 +1,3 @@
+# kind: evidence  Chicory: A Colorful Tale has no NVN shaders (GameMaker OpenGL/EGL; GLSL shaders compile via vka_gl.c on Android) ( in RomFS + main) → control section + code area keys (packer/shader_split.py)
+# column 5 records where each key first appears; no PC shader pairing supplied
+package	index	stage	dm_ctl_sha16	source
