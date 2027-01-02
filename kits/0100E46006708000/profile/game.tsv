@@ -1,0 +1,40 @@
+# Game profile of Terraria (Switch, update 4.6.2 = v1703936). Unity 2021.3.44f1 IL2CPP, SDK 18.3.5, NVN
+# Format: see dm/games/README.md
+# The memory, shader and graphics values are nxnative's for 4.6.0 (dm/games/0100E46006708000, github.com/seedds/nxnative, MIT: NXNATIVE-LICENSE.txt). Played on an AYN Thor (app 0.2.3, Turnip v27.0.0-R1)
+
+# ---- Identity ----
+title_id	0100E46006708000
+program_id	0100E46006708000
+
+# ---- App ----
+name	Terraria
+ipa	Terraria.ipa
+app_category	public.app-category.games
+
+# ---- Versions ----
+build	v1703936	4.6.2	main=70897f863250d8aada134a78126f78d6	subsdk0=8a72a4dcbfd375d2952288284259da94	sdk=6075151627016eef437c1312f2e3ed56
+package	v1703936
+shader_versions	v1703936
+
+# ---- Files ----
+# subsdk0 is the SDK's movie library
+modules	main subsdk0 sdk
+romfs_marker	Data/resources.resource
+zip_store	.dat:.nro:.resource:.unity3d:.metallib
+
+# ---- Memory ----
+# The NPDM declares 16 MB of system resource; Unity maps its memory itself in the alias region
+sys_resource	0x1000000
+mem_reserve	0x140000000
+mem_alias	0x118000000
+# the NPDM declares a 39-bit address space (META +0xc = 0x37, type 3): the Switch's 64 GB alias region. nxnative's first run (4.6.0, Mac) hung in world creation on the 4.375 GiB one
+address_space	39
+mem_stack	0x10000000
+app_pool	0xCD500000
+
+# ---- Shader split ----
+shader_groups	/Data/=data
+shader_note	Terraria shaders
+
+# ---- Graphics ----
+depth_mode	zero
