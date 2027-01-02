@@ -1,0 +1,13 @@
+format = "pnk-tests/1"
+
+[[device_reports]]
+device = "AYN Thor Max"
+gpu = "Adreno 740"
+driver = "Turnip A6xx_A7xx_P1-Fix (Mesa 27.0.0-devel git-2648b2059f)"
+game_version = "1.0.14"
+kit_version = "1.0.0"
+app_version = "0.1-bringup"
+status = "playable"
+tested_on = "2027-01-01"
+by = "marcinsz89"
+notes = "Preliminary DevnutsAoT2 0.1-bringup (3086b5186177 + igawa6/peanuts-native#4403) run with unsigned kit (18,152 frames, 9 dropped, 617.8 s across 122 pace windows / 312.8 s across 61 >=15-draw windows, native 30 FPS target median 29.9 FPS, p50/p95 33.47/34.63 ms, GPU busy 0.8 ms median, 248 gfx + 31 cs pipelines with 0 failed, 0 [RED], 2 atomic save commits; stopped by user so digest reports cut_short)."
