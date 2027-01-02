@@ -1,4 +1,6 @@
 # kit notes	format 1
+version	1.2.7	2027-01-02	0.2.3
+fixed	Entering Galaxy Hall in 1.1.1 could crash while the next scene was loading.	Filip722
 version	1.2.6	2027-01-01	0.2.3
 fixed	In 1.1.1 the game could freeze during a conversation or while exploring.	Filip722
 version	1.2.5	2026-12-31	0.2.3

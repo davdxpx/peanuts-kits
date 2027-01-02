@@ -71,6 +71,18 @@ In each of two render passes, the coordinator counted each helper just before wa
 
 [The four changes](profile/patches.tsv) reserve both helpers before the first wake in each pass and remove the second increment. Both queues, signals and waits still run. The cuts match the 1.1.1 main build and its original instructions. They apply during Prepare, including for Game owned. The 307-word frame rate plan is unchanged.
 
+## Galaxy Hall entry in 1.1.1
+
+On the way back into Galaxy Hall, a scene worker can reach `main+0x16e341c` with both words of the
+reference at `owner+0x88` still zero. It then reads address `0x118` at `main+0x16e34fc`.
+The assignment stores the pointer first and publishes the handle with a release store at `main+0x16e74e8`.
+
+The cut at `main+0x1ccf308` keeps the 64-byte copy and uses paired vector loads and stores to make room
+for a readiness check. It checks the parent and scene owner, then uses an acquire load for the handle at
+`owner+0x90`. If any is missing, scene setup takes its existing cleanup path at `main+0x1cd3d78`.
+The caller stays in state 2 and can try again on the next update. This applies to the matching build across
+frame rate settings and leaves the render worker fix above in place.
+
 ## Android community FPS timing corrections
 
 Android defaults to 60 with a reviewed port of Fl4sh9174's 1.1.1 Dynamic FPS clock. It measures elapsed time through the game's system-tick import, bounds a simulation step to 1/15 second, and replaces two former 1/30-second constants. The game's nanosecond frame period follows the selected target. The source mod's fixed 60 FPS minimum period is replaced by the live cap; 90/120 remain experimental.
