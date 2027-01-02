@@ -1,0 +1,13 @@
+format = "pnk-tests/1"
+
+[[device_reports]]
+device = "Retroid Pocket G2"
+gpu = "Adreno 735"
+driver = "Turnip 27.0.0-R2"
+game_version = "1.0.2"
+kit_version = "1.0.0"
+status = "playable"
+minutes = 12
+tested_on = "2026-12-23"
+by = "murizada1"
+notes = "From the start of the game into the first parts outside, with the 60 fps cap. Built on the phone from this kit's .pnk, in a local test build with the shadercache.nx reader, which no release has yet. At 1080p, large scenes outside run at about 45 to 57 fps."

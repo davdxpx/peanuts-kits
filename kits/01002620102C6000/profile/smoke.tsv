@@ -1,0 +1,9 @@
+# Fresh save through the title, New Game (the default), the brightness screen, the difficulty (Medium, the default) and the 1958 opening (B skips it)
+# into the first level, Adonis Luxury Resort: player control by about frame 6800, then a few steps to the fountain. Played on a Retroid Pocket G2 at 720p
+# (Turnip 27.0.0-R2): frame 7500 by about 185 s. The films before the title and the loading screen present 24 to 30 frames a second, the title and the level 60.
+android_save	new
+android_keys	f1650:A,f1850:A,f2150:A,f2400:A,f3200:A,f3500:A,f3900:B,f4200:B,f7400:LUp~f90
+android_secs	230
+android_reach	7500@215
+android_window	195	30
+android_shots	195,220
