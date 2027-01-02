@@ -1,0 +1,35 @@
+format = "pnk/1"
+id = "peanuts/0100b4500f7ae000"
+title_id = "0100B4500F7AE000"
+name = "Famicom Detective Club: The Missing Heir (Japan)"
+version = "1.0.0"
+released = "2027-01-02"
+authors = ["bee-san"]
+license = "GPL-3.0-only"
+source = "https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100B4500F7AE000"
+
+[abi]
+core_api = 2
+min_app = "0.2.3"
+profile_schema = 8
+shader_chain = 2
+
+[game]
+program_id = "0100B4500F7AE000"
+engine = "custom"
+romfs_marker = "movie/mv_ed_ftv1.webm"
+
+[builds."1.0.0"]
+main = "88c9304e66a41fa117c278024ceb1fe3"
+sdk = "95832210b36121e88b4f9b7b66239dad"
+status = "untested"
+shaders = "base"
+
+[capabilities]
+runtime_tuning = true
+typed_patches = false
+raw_code_cuts = false
+content_recipes = false
+native_screen_fill = false
+custom_readers = false
+anchors = false
