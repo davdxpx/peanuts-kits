@@ -1,0 +1,5 @@
+format	1
+# FNA's Game constructor sets TargetElapsedTime to 166667 ticks (1/60 s) and the loop sleeps until it has passed, so no cap above 60 did anything. 83333 ticks are 1/120 s
+cut	a3096b048cdde80016434397c4e496c3	0x4308f4	616191d2	a1b088d2	mov x1, #0x8b0b -> #0x4585: TargetElapsedTime low half
+cut	a3096b048cdde80016434397c4e496c3	0x4308f8	4100a0f2	2100a0f2	movk x1, #2 -> #1, lsl #16: TargetElapsedTime high half (83333)
+binding	what=FNA TargetElapsedTime 1/60 -> 1/120 s	now=build	goal=engine	purpose=frame rate	why=the fixed-step loop sleeps to 1/60 s whatever the cap
