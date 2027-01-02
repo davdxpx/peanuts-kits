@@ -23,3 +23,17 @@ tested_on = "2026-12-16"
 log = "https://github.com/user-attachments/files/36451713/run-head-P1.log"
 by = "GeigeeTech"
 notes = "The first field: 55 fps docked and 60 handheld at the 60 cap. No crash. Played with this profile before it was a kit, not from the .pnk. The minutes include the title screen and loading the save."
+
+[[device_reports]]
+device = "AYN Thor"
+gpu = "Adreno 740"
+driver = "Turnip Adreno Driver T30 (@Mr_Purple_666) (26.3.0-T30-1.4.359)"
+game_version = "1.0.0"
+kit_version = "1.0.0"
+app_version = "0.2.3"
+status = "playable"
+minutes = 9
+tested_on = "2027-01-02"
+log = "https://github.com/user-attachments/files/37096810/01006DC010326000-20270102-001737.log"
+by = "gonzy24"
+notes = "No issues reported. Log shows about 9.9 min in the frame loop, median 58.8 fps (88.8 presented with LSFG on), no errors."

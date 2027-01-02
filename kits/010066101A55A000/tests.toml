@@ -1,0 +1,15 @@
+format = "pnk-tests/1"
+
+[[device_reports]]
+device = "AYN Thor"
+gpu = "Adreno 740"
+driver = "Turnip Adreno Driver T30 (@Mr_Purple_666) (26.3.0-T30-1.4.359)"
+game_version = "1.2.1"
+kit_version = "1.0.0"
+app_version = "0.2.3"
+status = "playable"
+minutes = 8
+tested_on = "2027-01-02"
+log = "https://github.com/user-attachments/files/37097072/010066101A55A000-20270102-005403.log"
+by = "gonzy24"
+notes = "No issues reported across 8.5 min (30,354 frames, median 60.0 game fps, no errors). Clean exit. Reporter noted the bottom screen was not full screen without a companion."

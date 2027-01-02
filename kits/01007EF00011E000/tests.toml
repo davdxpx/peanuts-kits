@@ -103,3 +103,17 @@ tested_on = "2026-12-31"
 log = "https://github.com/davdxpx/peanuts-kits/issues/670"
 by = "g00m00nry0ng"
 notes = "Plays smoothly for 15 minutes in this log (40,200 frames, median 43.3 game fps, 60 presented with ZeroFG). Thermal stayed at 0 in this log; reporter notes slowdowns after long heated sessions."
+
+[[device_reports]]
+device = "HONOR YLE-W09"
+gpu = "Adreno 829"
+driver = "Turnip Gen8 V41 (Vulkan 1.4.370)"
+game_version = "1.6.0"
+kit_version = "1.3.9"
+app_version = "0.2.3"
+status = "ingame"
+minutes = 9
+tested_on = "2027-01-02"
+log = "https://github.com/user-attachments/files/37099250/01007EF00011E000-20270102-102551.log"
+by = "fictionchris"
+notes = "Low FPS and long stalls on title screen and in game (median 18.8 game fps, 69 frames over 1 s) during a 9.5-minute run. Stalls show guest Worker threads busy while main waits on condvar; 3 SSBO size-mismatch warnings on shader 182564512706efcd."

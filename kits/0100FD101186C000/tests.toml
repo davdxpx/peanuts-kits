@@ -1,0 +1,15 @@
+format = "pnk-tests/1"
+
+[[device_reports]]
+device = "OnePlus CPH2771"
+gpu = "Adreno 829"
+driver = "Turnip Gen8 V41 (Mesa 27.0.0-devel git-da3f9ea9b1)"
+game_version = "1.1.0"
+kit_version = "0.1.0"
+app_version = "0.2.3"
+status = "playable"
+minutes = 30
+log = "https://github.com/user-attachments/files/37067776/lis2-logs.zip"
+by = "Pwnguin0"
+tested_on = "2026-12-30"
+notes = "From a new game to the trail in the woods: one session of 61 minutes, cutscenes included, at a steady 30 fps, 1x resolution, no frame generation, no crash. About 30 minutes of play outside cutscenes is the player's guess. -nothreadtimeout was set by hand in Extra environment; kit 1.0.0 has it built in. A later start loaded the save."
