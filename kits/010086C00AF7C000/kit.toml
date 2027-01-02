@@ -1,0 +1,37 @@
+format = "pnk/1"
+id = "peanuts/010086c00af7c000"
+title_id = "010086C00AF7C000"
+name = "Yo-kai Watch 4++"
+version = "1.0.0"
+released = "2027-01-02"
+authors = ["dani1449"]
+license = "GPL-3.0-only"
+source = "https://github.com/davdxpx/peanuts-kits/tree/main/kits/010086C00AF7C000"
+
+[abi]
+core_api = 2
+min_app = "0.3.0"
+needs = ["reader.hbh1"]
+profile_schema = 8
+shader_chain = 2
+engine_baseline = 3
+
+[game]
+program_id = "010086C00AF7C000"
+engine = "custom"
+romfs_marker = "data/nx/shader/shader.cpk"
+
+[builds."2.2.0"]
+main = "c7dab27f22acd2edfa334aeec30e5786"
+sdk = "fcf93a41b08c5193a1410d262602dc62"
+status = "supported"
+shaders = "base"
+
+[capabilities]
+runtime_tuning = true
+typed_patches = false
+raw_code_cuts = false
+content_recipes = false
+native_screen_fill = false
+custom_readers = false
+anchors = false

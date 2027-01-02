@@ -1,0 +1,21 @@
+format = "pnk-tests/1"
+
+[[device_reports]]
+device = "AYN Thor"
+gpu = "Adreno 740"
+driver = "Turnip Gen8 patched V41 (Mesa 27.0.0-devel, Vulkan 1.4.370)"
+game_version = "2.2.0"
+status = "playable"
+tested_on = "2026-12-24"
+by = "dani1449"
+notes = "About 17 minutes from a fresh save: title 4++, New Game, opening and street exploration, 30 fps, 6 dropped frames; a supplied save loaded into a battle and the next area, and solo Blasters works."
+
+[[device_reports]]
+device = "AYN Thor"
+gpu = "Adreno 740"
+driver = "Qualcomm Adreno Vulkan Driver 512.676.53"
+game_version = "2.2.0"
+status = "playable"
+tested_on = "2026-12-24"
+by = "dani1449"
+notes = "About 20 minutes from the supplied save: save card, town and 30 fps, no crash or [RED] line; shadows render incorrectly on this driver."
