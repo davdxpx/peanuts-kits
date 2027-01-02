@@ -582,7 +582,7 @@ Machine-readable version: [catalog/game-features.tsv](../../catalog/game-feature
 | TUNIC | `0100DA801624E000` | Released | 0.2.3 | - | - | Supported | - | fps, shaders | Adreno 740 (turnip), Adreno 740 (qualcomm) |
 | Turok | `010085500D5F6000` | Coming | 0.2.3 | - | - | Supported | - | shaders | Adreno 740 (turnip) |
 | Turok 2: Seeds of Evil | `0100CDC00D8D6000` | Coming | 0.2.3 | - | - | Supported | - | shaders | Adreno 740 (turnip) |
-| Twelve Minutes | `0100CD701434C000` | Released | 0.2.3 | - | - | Untested | - | shaders | - |
+| Twelve Minutes | `0100CD701434C000` | Released | 0.2.3 | - | - | Experimental | - | shaders | Adreno 830 (turnip) |
 | Ultra Kaiju Monster Rancher | `01008E0019388000` | Released | 0.2.3 | - | - | Untested | patches | shaders | - |
 | ULTRA STREET FIGHTER II: The Final Challengers | `01007330027EE000` | Released | 0.2.3 | - | - | Untested | - | shaders | - |
 | UNDER NIGHT IN-BIRTH Exe:Late[cl-r] | `010038C00EC34000` | Released | 0.2.3 | - | - | Untested | - | shaders | - |

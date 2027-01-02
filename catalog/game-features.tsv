@@ -485,7 +485,7 @@ title_id	name	released	min_app	needs	engine	engine_baseline	tested	requirements	
 0100CCF012E9A000	ENDER LILIES: Quietus of the Knights	yes	0.2.3		ue4		Untested		shaders	
 0100CD301354E000	Sam & Max Save the World	no	0.2.3		custom		1.0.0: Untested, 2.2.0: Supported		shaders	Adreno 750 (turnip), Adreno 750 (qualcomm), Adreno 740 (turnip)
 0100CD4012DCA000	ROMANCE OF THE THREE KINGDOMS XIV: Diplomacy and Strategy Expansion Pack Bundle (Asian version)	yes	0.2.3		custom		Untested		shaders	
-0100CD701434C000	Twelve Minutes	yes	0.2.3		custom		Untested		shaders	
+0100CD701434C000	Twelve Minutes	yes	0.2.3		custom		Experimental		shaders	Adreno 830 (turnip)
 0100CD801CE5E000	Balatro	yes	0.2.3		custom		Broken		shaders	Adreno 740 (turnip), Adreno 825 (turnip), Adreno 830 (turnip)
 0100CDC00D8D6000	Turok 2: Seeds of Evil	no	0.2.3		custom		Supported		shaders	Adreno 740 (turnip)
 0100CE4010AAC000	FINAL FANTASY CRYSTAL CHRONICLES Remastered Edition	yes	0.2.3		unity		Untested	patches	shaders	

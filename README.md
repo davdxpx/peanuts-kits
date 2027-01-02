@@ -543,7 +543,7 @@ app. In the app, Library › Kits shows each game's kit, its version and what ch
 | TRIANGLE STRATEGY | `0100CC80140F8000` | 1.1.1 | Supported | [1.0.2](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100CC80140F8000) | No | <a href="https://github.com/zelkibuilds"><img src="https://img.shields.io/badge/zelkibuilds-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="zelkibuilds"></a> |
 | TSUKIHIME A piece of blue glass moon | `010057A01E4D4000` | 1.0.2 | Untested | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/010057A01E4D4000) | No |  |
 | TUNIC | `0100DA801624E000` | 1.0.3 | Supported | [1.0.2](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100DA801624E000) | No | <a href="https://github.com/rossmessing"><img src="https://img.shields.io/badge/rossmessing-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="rossmessing"></a> |
-| Twelve Minutes | `0100CD701434C000` | 1.0.1 | Untested | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100CD701434C000) | No |  |
+| Twelve Minutes | `0100CD701434C000` | 1.0.1 | Experimental | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100CD701434C000) | No |  |
 | Ultra Kaiju Monster Rancher | `01008E0019388000` | 1.0.1 | Untested | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01008E0019388000) | No |  |
 | ULTRA STREET FIGHTER II: The Final Challengers | `01007330027EE000` | 1.1.1 | Untested | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01007330027EE000) | No |  |
 | UNDER NIGHT IN-BIRTH Exe:Late[cl-r] | `010038C00EC34000` | 1.0.3 | Untested | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/010038C00EC34000) | No |  |
