@@ -1,0 +1,66 @@
+format = "pnk-tests/1"
+
+[[device_reports]]
+device = "realme RMX3853"
+gpu = "Adreno 732"
+driver = "Qualcomm system (fbaa41a131)"
+game_version = "v0"
+kit_version = "1.0.0"
+app_version = "0.2.3"
+status = "playable"
+minutes = 2
+tested_on = "2027-01-02"
+by = "Lovedeep96"
+notes = "Handheld mode with DM_MEM_FILEBACK_KINDS=shader,texture, DM_APP_POOL_MB=2048, DM_VK_PRESENT_SGSR=0: 30.1 fps median (p50 33.18 ms, p95 35.52 ms), 8 of 3,588 frames dropped, 0 audio underruns, 353/618 MiB host footprint, green thermal headroom, 0 crashes and 0 [RED]."
+
+[[device_reports]]
+device = "realme RMX3853"
+gpu = "Adreno 732"
+driver = "Qualcomm system (fbaa41a131)"
+game_version = "v0"
+kit_version = "1.0.0"
+app_version = "0.2.3"
+status = "playable"
+minutes = 5
+tested_on = "2027-01-01"
+by = "Lovedeep96"
+notes = "Baseline run with DM_VK_IMG_LIMIT_MB=3072: 30.2 fps median over 9,322 frames, 226/446 MiB host footprint, 1,685/2,650 MiB GPU memory, alias mapped 2.29 GB (sparse up to +7.76 GB), 0 crashes and 0 [RED]."
+
+[[device_reports]]
+device = "realme RMX3853"
+gpu = "Adreno 732"
+driver = "Turnip PurpleVK 27.0.0-devel T31v2"
+game_version = "v0"
+kit_version = "1.0.0"
+app_version = "0.2.3"
+status = "playable"
+minutes = 8
+tested_on = "2027-01-01"
+by = "Lovedeep96"
+notes = "Handheld mode: 30.2 fps median over 14,086 frames, GPL worked (54 linked in 4.3 ms), alias mapped 2.76 GB (sparse up to +9.00 GB). High host memory (2.0 GB host + 3.0 to 3.2 GB GPU) caused one Android OOM kill on 7.3 GB RAM without RAM saver. DM_VK_TEX_SOFT=1 saved only 0.4 to 4.1 MiB because ~1 GB is GPU-written images."
+
+[[device_reports]]
+device = "realme RMX3853"
+gpu = "Adreno 732"
+driver = "Turnip Mesa 27.0.0-devel v27.0.0-R4-patched"
+game_version = "v0"
+kit_version = "1.0.0"
+app_version = "0.2.3"
+status = "ingame"
+minutes = 4
+tested_on = "2027-01-01"
+by = "Lovedeep96"
+notes = "Handheld mode: 30.1 fps median over 6,884 frames, 230 dropped, yellow thermal throttle x6, 2,082 MiB host + 3,356 MiB GPU memory peak."
+
+[[device_reports]]
+device = "realme RMX3853"
+gpu = "Adreno 732"
+driver = "Qualcomm 886.6"
+game_version = "v0"
+kit_version = "1.0.0"
+app_version = "0.2.3"
+status = "ingame"
+minutes = 1
+tested_on = "2027-01-01"
+by = "Lovedeep96"
+notes = "4,987 MiB host footprint peak, red thermal throttle x3 in 52 s, 23 fps median, no VK_EXT_memory_budget and no GPL. Use the system driver instead."
