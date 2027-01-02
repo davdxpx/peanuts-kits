@@ -1,0 +1,33 @@
+format = "pnk/1"
+id = "mistel/01008be00e968000"
+title_id = "01008BE00E968000"
+name = "Cat Quest II"
+version = "0.1.2"
+summary = "Starter Mistel project initialized from local dump 01008BE00E968000."
+authors = ["mursaat99"]
+released = "2027-01-02"
+
+[abi]
+core_api = 2
+min_app = "0.2.3"
+profile_schema = 8
+shader_chain = 2
+
+[game]
+program_id = "01008BE00E968000"
+engine = "unknown"
+
+[builds."1.7.7"]
+main = "708BAC3B02762638C1E7253D4315E5F7"
+sdk = "E8CDCEB1E77A8465FE20F21928E8D296"
+status = "experimental"
+shaders = "base"
+
+[capabilities]
+runtime_tuning = true
+typed_patches = false
+raw_code_cuts = false
+content_recipes = false
+native_screen_fill = true
+custom_readers = false
+anchors = false

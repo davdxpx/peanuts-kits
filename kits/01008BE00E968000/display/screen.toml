@@ -1,0 +1,20 @@
+format = "pnk-display/1"
+
+[support]
+min_aspect = 1.0
+max_aspect = 2.4
+modes = ["native_fill", "16:9"]
+grade = "full"
+respect_safe_insets = true
+
+[resolution]
+strategy = "hor_plus_vert_plus"
+base_handheld = [1280, 720]
+base_docked = [1920, 1080]
+align = 8
+
+[camera]
+wider_fov_mode = "maintain_y_fov"
+taller_fov_mode = "maintain_x_fov"
+unconstrain_aspect = true
+movies = "aspect_fit"

@@ -1,0 +1,7 @@
+format = "pnk-compat/1"
+
+[overall]
+status = "boots"
+confidence = "experimental"
+tested_versions = []
+summary = "Starter compatibility report ready for device verification."
