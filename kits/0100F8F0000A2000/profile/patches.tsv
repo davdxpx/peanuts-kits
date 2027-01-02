@@ -1,0 +1,11 @@
+format	1
+# 5.5.2 (v3342336) main: text box glyphs are drawn into the font texture cache by a worker, "UpdateTextureCacheThread" (made at main+0x186461c). The main thread's update
+# (main+0x18646dc) sends it a message (main+0x18647a8), and only then sets the worker's busy byte (worker+0x108, main+0x18647b4) and the cache's "update running" byte (cache+0x55). The
+# worker clears the busy byte as its last act (main+0x1864da4). A worker that is done before the sender's store leaves the byte 1 for good: the update never completes, cache+0x55 stays
+# 1, and every later text that asks whether its glyphs are ready (main+0x19ace48, the letter by letter text controller's first state main+0x19d80f0) waits forever. Seen on an AYN Thor:
+# the tutorial's banners and the news broadcast's dialogue have no text, while text whose glyphs were already in the cache draws. Worker idle in its wait, both bytes 1; writing 0 to
+# the busy byte of the running game brought the missing dialogue back at once. The busy byte is now set before the message is sent, so the worker's store always comes last. The
+# register that held the 1 is not read again. A message that is refused (queue full) leaves the byte 1 without cache+0x55: the next update does not read it then and sends again.
+cut	592c7051a4e620563d0296096d8f0ac5	0x18647a4	f5030032	81220439	glyph cache update: orr w21, wzr, #1 → strb w1, [x20, #0x108] (w1 = 1: the worker's busy byte set before its message is sent)
+cut	592c7051a4e620563d0296096d8f0ac5	0x18647b4	95220439	1f2003d5	glyph cache update: strb w21, [x20, #0x108] → nop (the store after the message, which could follow the worker's clear)
+binding	what=glyph cache worker's busy byte set before its message	now=build	goal=game	purpose=race	why=the game's own race: it marks the worker busy after waking it, and the worker clears the mark when it ends

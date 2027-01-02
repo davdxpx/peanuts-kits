@@ -1,0 +1,48 @@
+# Splatoon 2 (0100F8F0000A2000), update 5.5.2 (v3342336), SDK 3.4.1; the shader tables hold the Octo Expansion (0100F8F0000A3065) too; see README.md
+
+# ---- Identity ----
+title_id	0100F8F0000A2000
+program_id	0100F8F0000A2000
+
+# ---- App ----
+name	Splatoon 2
+ipa	Splatoon2.ipa
+app_category	public.app-category.games
+
+# ---- Versions ----
+build	v3342336	5.5.2	main=592c7051a4e620563d0296096d8f0ac5	sdk=ead5aad43c3efa01682460ece70a8189
+package	v3342336
+shader_versions	v3342336
+
+# ---- Files ----
+# every module main imports from
+modules	main sdk
+romfs_marker	Model/Fld_Tunnel02A.Nin_NX_NVN.szs
+zip_store	.bfstm:.pack:.szs
+
+# ---- Memory ----
+# main sets its heap once: 3.14 GB of the 3.25 GB heap region this leaves (the run log's [mem] line, AYN Thor)
+mem_reserve	0x100000000
+# not used with the 39-bit space below: the alias region is then the Switch's 64 GB
+mem_alias	0x10000000
+# the NPDM declares 0 MB of system resource: IsVirtualAddressMemoryEnabled is false, as on Horizon
+sys_resource	0x0
+# the NPDM declares a 39-bit address space: the Switch's 64 GB alias region, reserved without commit
+address_space	39
+
+# the default gates of the scripted runs (README.md, Tested on; peanuts-docs/development/development.md, Default gates)
+baseline	3
+
+# ---- Shader split ----
+shader_groups	/Sound/=sound /Param/=param /Model/=model /Layout/=layout /Map/=map /Env/=env /Rumble/=rumble /Message/=message /System/=system /Etc/=etc /Font/=font /Pack/=pack /Shader/=shader /Effect/=effect /ELink2/=elink2 /SLink2/=slink2
+shader_note	Splatoon 2 shaders
+
+# ---- Graphics ----
+# observed on the device: "the game's depth mode (near = -w)" (AYN Thor, Turnip 27.0.0-R2, 2027-01-01); stated so a first start prepares the shader parts for it
+depth_mode	gl
+
+# ---- Recommended settings ----
+# The game draws a scene once into a 512x512 capture as it loads, and makes its reflections and ambient light from it. With background pipelines the capture lacks
+# the draws whose pipelines are not made yet on a first run: the scene is black or wrongly lit until it is loaded again (AYN Thor, Turnip 27.0.0-R2,
+# 2027-01-01). README.md, Status
+recommend	any	pso_async=off
