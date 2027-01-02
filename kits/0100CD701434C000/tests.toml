@@ -1,0 +1,13 @@
+format = "pnk-tests/1"
+
+[[device_reports]]
+device = "LENOVO TB322FC"
+gpu = "Adreno 830"
+driver = "Turnip v27.0.0-R4-patched (Vulkan 1.4.370)"
+game_version = "1.0.1"
+kit_version = "1.0.0"
+app_version = "0.2.3"
+status = "menus"
+tested_on = "2027-01-02"
+by = "moonsoon-flow"
+notes = "Stuck at loading screen"

@@ -40,3 +40,16 @@ tested_on = "2026-12-31"
 log = "https://github.com/davdxpx/peanuts-kits/issues/666"
 by = "Chadman246"
 notes = "Plays around 60 fps overall with RAM saver on (42,300 frames), drops to about 44 fps in Seaside Kingdom and Mario floats above water during forward swim (ground pound + Y). Log shows two missing shaders (80c8b9a022c948d6, bb08dde55a660d43)."
+
+[[device_reports]]
+device = "Xiaomi 2410CRP4CG"
+gpu = "Adreno 732"
+driver = "Turnip TurnipZ v0.6.0 ZSR (TurnipZ v0.6.0 ZSR)"
+game_version = "1.4.1"
+kit_version = "1.2.3"
+app_version = "0.2.3"
+status = "playable"
+minutes = 11
+tested_on = "2027-01-01"
+by = "yubuahmet002-debug"
+notes = "Clearly and smoothly playable."

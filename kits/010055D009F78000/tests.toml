@@ -32,3 +32,16 @@ tested_on = "2026-12-22"
 log = "https://github.com/davdxpx/peanuts-kits/issues/676"
 by = "micheljack600-cmd"
 notes = "About 117 active minutes (411,300 frames, 17 save commits) on app 0.2.2.1 without kit version (form listed 0.2.3 and Adreno 22; log reports Adreno 735). Median 59.9 fps with 60 fps cap. Screenshot shows vertex stretching on a character model in dialogue."
+
+[[device_reports]]
+device = "Moorechip Retroid Pocket G2"
+gpu = "Adreno 22"
+driver = "Turnip A22 TUNED v6 (Mesa 27.0-devel) (27.0.0-devel (git-ade68f7f4f))"
+game_version = "1.2.0"
+app_version = "0.2.3"
+status = "playable"
+minutes = 120
+tested_on = "2027-01-01"
+log = "https://github.com/user-attachments/files/37073284/010055D009F78000-20261222-233436.log"
+by = "micheljack600-cmd"
+notes = "Game runs perfectly at 30 fps,when set to 60 some framedrops here and there but nothing too serious but my device gets quite hot,have seen one graphical glitch in cutscene and that's about it"

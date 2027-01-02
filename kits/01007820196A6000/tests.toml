@@ -31,3 +31,16 @@ tested_on = "2026-12-11"
 log = "https://github.com/tapionallanaire/peanuts-native-davdxpx/releases/download/evidence-pr1948-576-20261211/rdr1948-thor-logs.zip"
 by = "tapionallanaire"
 notes = "The app had this profile built in; this .pnk itself did not run. Armadillo at the 60 limit, on foot, on horseback and shooting: median 58.9 fps, lowest 51.2."
+
+[[device_reports]]
+device = "Xiaomi 22021211RG"
+gpu = "Adreno 650"
+driver = "Turnip Adreno Driver T30 (@Mr_Purple_666) (26.3.0-T30-1.4.359)"
+game_version = "1.0.7"
+kit_version = "1.0.1"
+app_version = "0.2.3"
+status = "ingame"
+minutes = 6
+tested_on = "2027-01-01"
+by = "oliversoriano513-ops"
+notes = "The game run at stable 30fps on my poco f4 sd870 with a touchscreen control, but the only problem on this game when i use my Gamepad controller, the game start to stutter, especially when i move the left and right stick. i hope the peanut devs fix this🙏🙏🙏"
