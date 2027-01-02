@@ -30,3 +30,16 @@ minutes = 10
 tested_on = "2026-12-28"
 by = "gonzy24"
 notes = "No issues."
+
+[[device_reports]]
+device = "Moorechip Retroid Pocket G2"
+gpu = "Adreno 22"
+driver = "Turnip Adreno Driver T31v2 (@Mr_Purple_666) (27.0.0-T31v2-1.4.368)"
+game_version = "2.0.2.2"
+kit_version = "1.0.3"
+app_version = "0.2.3"
+status = "playable"
+minutes = 18
+tested_on = "2026-12-31"
+by = "ck-sites"
+notes = "Played around 20 mins of the game. No issues during gameplay and most menus. Only title screen runs at 55fps. Not really noticeable, but understandable with the volume of particle effects at play. Game does cause fan to kick in a little, but it's assumed due to particles etc on screen, that being sa"

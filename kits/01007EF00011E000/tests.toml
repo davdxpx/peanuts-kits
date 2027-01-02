@@ -117,3 +117,16 @@ tested_on = "2027-01-02"
 log = "https://github.com/user-attachments/files/37099250/01007EF00011E000-20270102-102551.log"
 by = "fictionchris"
 notes = "Low FPS and long stalls on title screen and in game (median 18.8 game fps, 69 frames over 1 s) during a 9.5-minute run. Stalls show guest Worker threads busy while main waits on condvar; 3 SSBO size-mismatch warnings on shader 182564512706efcd."
+
+[[device_reports]]
+device = "vivo I2218"
+gpu = "Adreno 720"
+driver = "Turnip_A6xx_A7xx_P1-Fix (Vulkan 1.4.367)"
+game_version = "1.9.0"
+kit_version = "1.3.9"
+app_version = "0.2.3"
+status = "ingame"
+minutes = 30
+tested_on = "2026-12-30"
+by = "Radiant33"
+notes = "when i use driver p1fix from alliance sky, everything seems good. But maybe because my phone only has 8 gb ram, i can say theres a few stutter while u playing it. And it will more freqeuntly happen when u ride horse, moving fast from one region to another region. i could say u can play this game pre"

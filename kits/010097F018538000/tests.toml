@@ -15,3 +15,17 @@ driver = "Qualcomm 676.53"
 game_version = "1.0.6.1267"
 status = "menus"
 notes = "From README.md: First dive only, no crash. Boat runs at about 25 fps with the 60 cap. (GPU by the device.)"
+
+[[device_reports]]
+device = "ayn Odin3 Portal"
+gpu = "Adreno 830"
+driver = "Turnip v27.0.0-R4-patched (Vulkan 1.4.370)"
+game_version = "1.0.6.1267"
+kit_version = "1.1.5"
+app_version = "0.2.3"
+status = "playable"
+minutes = 65
+tested_on = "2027-01-02"
+log = "https://github.com/user-attachments/files/37099192/010097F018538000-20270102-183033.log"
+by = "Lma333Prog"
+notes = "Runs with no issues"
