@@ -1,0 +1,14 @@
+format = "pnk-tests/1"
+
+[[device_reports]]
+device = "Retroid Pocket Nova"
+gpu = "Adreno 740"
+driver = "Turnip 27.0.0-R2"
+game_version = "1.0.3"
+kit_version = "1.0.0"
+app_version = "0.2.3"
+status = "playable"
+minutes = 7
+tested_on = "2026-12-26"
+by = "buinghia98"
+notes = "One start of 18 minutes at 60 fps, driven by an agent, about 7 of them walking, sailing or fighting. Draw distance at Ultra, Full resolution on: one dialogue at sea ran at about 51 fps. The kit was imported unsigned into release 0.2.3 with this profile added."

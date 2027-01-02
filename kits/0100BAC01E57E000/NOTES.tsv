@@ -1,0 +1,6 @@
+# kit notes	format 1
+known	With the phone's own Qualcomm GPU driver the game once stopped with a GPU hang while a town loaded (one of five test runs). Use a Turnip driver.
+known	Played on one device only (Retroid Pocket Nova, 8 GB).
+known	With Full resolution on, 60 fps does not hold everywhere: one dialogue at sea ran at about 51 fps.
+version	1.0.0	2026-12-25	0.2.3
+new	Builds update 1.0.3, with frame rate caps of 30 (the default, the game's own rate), 40 and 60 fps. Options: Draw distance and Full resolution.	buinghia98
