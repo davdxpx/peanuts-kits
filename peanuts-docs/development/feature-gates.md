@@ -60,6 +60,7 @@ The live source of truth is [catalog/features.tsv](../../catalog/features.tsv). 
 - `shaders.ktgl-zl` (`0.3.0`): KTGL `.ZL_` chunked-zlib shader package reader for the shader split (`peanuts-native#679`).
 - `archives.ue-pak-v3` (`0.3.0`): Unreal Engine version 3 pak archive reader (`peanuts-kits#659`).
 - `shaders.idtech6-ser` (`0.3.0`): id Tech 6 `\x05SER` `.index`/`.pindex` and `.resources`/`.patch` shader archive reader (`peanuts-native#1338`).
+- `reader.hbh1` (`0.3.0`): Level-5 HBH1 shader files reader for the shader split (`peanuts-native#3852`).
 
 ## 3. 32-bit ARM (`arch.arm32`) and mixed-architecture titles (planned for 0.3.0+ / `core-v2`)
 

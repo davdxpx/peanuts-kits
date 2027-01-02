@@ -610,6 +610,7 @@ mod tests {
                 "shaders.ktgl-zl",
                 "archives.ue-pak-v3",
                 "shaders.idtech6-ser",
+                "reader.hbh1",
             ]
         );
         let check = |needs: &[&str], app: &str, keys: &[&str], baseline: i64| {
