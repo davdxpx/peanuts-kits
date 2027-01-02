@@ -1,0 +1,29 @@
+format = "pnk-tests/1"
+
+[[device_reports]]
+device = "AYN Thor"
+gpu = "Adreno 740"
+driver = "Turnip 27.0.0-R4"
+game_version = "1.5.1"
+kit_version = "1.0.0"
+app_version = "0.2.3"
+status = "playable"
+minutes = 65
+tested_on = "2027-01-02"
+log = "https://github.com/user-attachments/files/37092865/d7-log-turnip-run.zip"
+by = "buinghia98"
+notes = "Automated run on a test build of the app with reader.nmpl-loose (2e7136daff45). 135 minutes in all; the minutes here are the battles alone, rounded down. A new game, all of episode 1, episode 2 to its third stage. No crash, no missing shader. Sound not checked by ear."
+
+[[device_reports]]
+device = "AYN Thor"
+gpu = "Adreno 740"
+driver = "Qualcomm 69e13475cb"
+game_version = "1.5.1"
+kit_version = "1.0.0"
+app_version = "0.2.3"
+status = "playable"
+minutes = 30
+tested_on = "2027-01-02"
+log = "https://github.com/user-attachments/files/37092872/d7-log-qualcomm-run.zip"
+by = "buinghia98"
+notes = "Automated run on a test build of the app with reader.nmpl-loose (2e7136daff45). 79 minutes in all; the minutes here are the battles alone, rounded down. Episode 2 from a save, with the Jumbification stage. No crash, no missing shader, one [RED] line while the save loaded (README.md). Sound not checked by ear."

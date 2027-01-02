@@ -1,0 +1,36 @@
+format = "pnk/1"
+id = "peanuts/0100a7801a530000"
+title_id = "0100A7801A530000"
+name = "Disgaea 7: Vows of the Virtueless"
+version = "1.0.0"
+released = "2027-01-02"
+authors = ["buinghia98"]
+license = "GPL-3.0-only"
+source = "https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100A7801A530000"
+
+[abi]
+core_api = 2
+min_app = "0.3.0"
+needs = ["reader.nmpl-loose"]
+profile_schema = 8
+shader_chain = 2
+
+[game]
+program_id = "0100A7801A530000"
+engine = "custom"
+romfs_marker = "data/model_1_22.dat"
+
+[builds."1.5.1"]
+main = "f6c2e6984ba1b0583f2d1959920be3aa"
+sdk = "7bba185a35ee9b4d0af66a4df910a823"
+status = "supported"
+shaders = "base"
+
+[capabilities]
+runtime_tuning = true
+typed_patches = false
+raw_code_cuts = false
+content_recipes = false
+native_screen_fill = false
+custom_readers = false
+anchors = false
