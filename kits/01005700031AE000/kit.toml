@@ -1,0 +1,35 @@
+format = "pnk/1"
+id = "peanuts/01005700031ae000"
+title_id = "01005700031AE000"
+name = "Disgaea 5 Complete"
+version = "1.0.0"
+released = "2027-01-02"
+authors = ["buinghia98"]
+license = "GPL-3.0-only"
+source = "https://github.com/davdxpx/peanuts-kits/tree/main/kits/01005700031AE000"
+
+[abi]
+core_api = 2
+min_app = "0.2.3"
+profile_schema = 8
+shader_chain = 2
+
+[game]
+program_id = "01005700031AE000"
+engine = "custom"
+romfs_marker = "Data/Anime/ANM_HI_EN.dat"
+
+[builds."1.0.4"]
+main = "cc9abdfa887f316d12fd963e9179cb7b"
+sdk = "75aa20bb0048b998c88b70e293b5e9ca"
+status = "supported"
+shaders = "base"
+
+[capabilities]
+runtime_tuning = true
+typed_patches = false
+raw_code_cuts = false
+content_recipes = false
+native_screen_fill = false
+custom_readers = false
+anchors = false

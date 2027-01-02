@@ -1,0 +1,21 @@
+format = "pnk-tests/1"
+
+[[device_reports]]
+device = "AYN Thor"
+gpu = "Adreno 740"
+driver = "Turnip 27.0.0-R4"
+game_version = "1.0.4"
+status = "playable"
+tested_on = "2027-01-02"
+by = "buinghia98"
+notes = "Before this kit: a test build of the app with two fixes that no release has (README.md), and a pack made on a PC from the same profile. One 99 minute run, driven over adb by an agent, title and scenes included: a new game, the whole opening movie, the hub and maps 1 to 5 of Blood Parch (the fifth not cleared). 60 fps, single hitches up to 226 ms. No crash, no missing shader. The sound was not heard in this run; the hub's music was confirmed by ear in another one."
+
+[[device_reports]]
+device = "AYN Thor"
+gpu = "Adreno 740"
+driver = "Qualcomm 69e13475cb"
+game_version = "1.0.4"
+status = "playable"
+tested_on = "2027-01-02"
+by = "buinghia98"
+notes = "Before this kit: the same test build and pack. One 33 minute run, driven over adb by an agent, scenes included: maps 1, 4 and 5 of Blood Parch, the end of episode 1 and the opening of episode 2. 60 fps, single hitches up to 98 ms. No crash, no missing shader. The sound was not heard."
