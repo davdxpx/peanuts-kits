@@ -1,0 +1,25 @@
+format = "pnk-tests/1"
+
+[[device_reports]]
+device = "AYN Thor Pro"
+gpu = "Adreno 740"
+driver = "Qualcomm Adreno Vulkan 69e13475cb"
+game_version = "1.0.5"
+kit_version = "1.0.0"
+app_version = "0.2.3-dev"
+status = "playable"
+tested_on = "2027-01-02"
+by = "TeoR4eg"
+notes = "System-driver run reached stage 8 and the user reports playing one DLC song to completion before closing the app. Log: 10,105 frames, median 59.3 fps over 12 readings, all 18 DLC add-ons mounted, no CRASH/FATAL/[RED]. The app was closed at the end (lifecycle background). The unsigned .pnk was not installed; the unmodified test APK carried the same profile and patches. The user confirms DLC works and the game is fully playable. Song name and exact minutes were not recorded."
+
+[[device_reports]]
+device = "AYN Thor Pro"
+gpu = "Adreno 740"
+driver = "Turnip T30 (PurpleVK 26.3.0-devel, git-62ac221a33)"
+game_version = "1.0.5"
+kit_version = "1.0.0"
+app_version = "0.2.3-dev"
+status = "playable"
+tested_on = "2027-01-02"
+by = "TeoR4eg"
+notes = "Turnip run reached stage 8 and the user reports playing one song to completion before closing the app. Log: 14,629 frames, median 59.3 fps over 17 readings, all 18 DLC add-ons mounted, no CRASH/FATAL/[RED]. The app was closed at the end (lifecycle background). The unsigned .pnk was not installed; the unmodified test APK carried the same profile and patches. The user confirms DLC works and the game is fully playable. Song name and exact minutes were not recorded."
