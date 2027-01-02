@@ -42,3 +42,17 @@ tested_on = "2026-12-25"
 log = "https://github.com/user-attachments/files/36851193/01006F8002326000-20261225-154232.zip"
 by = "ShadowClip89"
 notes = "I've played about 16 hours and have 7 villagers. Amiibos work without issues, I'm also using 11 QOL mods, and 1 cheat for faster Swimming. Everything so far has worked well and a steady 30 FPS."
+
+[[device_reports]]
+device = "AYN Thor"
+gpu = "Adreno 740"
+driver = "Turnip Adreno Driver T30 (@Mr_Purple_666) (26.3.0-T30-1.4.359)"
+game_version = "3.0.3"
+kit_version = "1.1.5"
+app_version = "0.2.3"
+status = "playable"
+minutes = 19
+tested_on = "2027-01-01"
+log = "https://github.com/user-attachments/files/37096192/01006F8002326000-20270101-004524.log"
+by = "gonzy24"
+notes = "No issues reported. Built-in 60 fps variant (DM_PATCH_VARIANT=60). Log shows about 18.9 min, median 57.4 fps (90.0 presented with LSFG), no errors."

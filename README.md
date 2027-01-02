@@ -11,7 +11,7 @@
 <!-- badges:start -->
 <p align="center">
   <img alt="games" src="https://img.shields.io/badge/games-529-1E5B3A">
-  <img alt="coming next" src="https://img.shields.io/badge/coming_next-54-F2B705">
+  <img alt="coming next" src="https://img.shields.io/badge/coming_next-56-F2B705">
   <img alt="license" src="https://img.shields.io/badge/license-GPL--3.0--only-blue">
 </p>
 <!-- badges:end -->
@@ -46,7 +46,7 @@ app. In the app, Library › Kits shows each game's kit, its version and what ch
 
 | Game | Title ID | Game update | Tested | Kit | Companion | Brought by |
 |---|---|---|---|---|---|---|
-| 13 Sentinels: Aegis Rim | `01003FC01670C000` | 1.10 | Experimental | [1.0.2](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01003FC01670C000) | No | <a href="https://github.com/intermission88"><img src="https://img.shields.io/badge/intermission88-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="intermission88"></a> |
+| 13 Sentinels: Aegis Rim | `01003FC01670C000` | 1.10 | Verified | [1.0.2](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01003FC01670C000) | No | <a href="https://github.com/intermission88"><img src="https://img.shields.io/badge/intermission88-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="intermission88"></a> |
 | 13 Sentinels: Aegis Rim (Asia) | `01008D7016438000` | 1.00 | Experimental | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01008D7016438000) | No |  |
 | 13 Sentinels: Aegis Rim (Japan) | `010045C014650000` | 1.00 | Untested | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/010045C014650000) | No |  |
 | 80's OVERDRIVE | `01006B1011B9E000` | 1.1.0 | Supported | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01006B1011B9E000) | No |  |
@@ -57,7 +57,7 @@ app. In the app, Library › Kits shows each game's kit, its version and what ch
 | AI: THE SOMNIUM FILES - nirvanA Initiative | `0100713016CCC000` | 1.0.2 | Supported | [1.0.2](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100713016CCC000) | No |  |
 | Alan Wake Remastered | `0100623017A58000` | 1.0.1 | Supported | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100623017A58000) | No | <a href="https://github.com/gabew100"><img src="https://img.shields.io/badge/gabew100-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="gabew100"></a> |
 | Alien: Isolation | `010075D00E8BA000` | 1.1 | Supported | [1.0.1](https://github.com/davdxpx/peanuts-kits/tree/main/kits/010075D00E8BA000) | No | <a href="https://github.com/GJR787878"><img src="https://img.shields.io/badge/GJR787878-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="GJR787878"></a> |
-| Animal Crossing: New Horizons | `01006F8002326000` | 3.0.3 | Supported | [1.1.5](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01006F8002326000) | Yes |  |
+| Animal Crossing: New Horizons | `01006F8002326000` | 3.0.3 | Verified | [1.1.5](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01006F8002326000) | Yes |  |
 | ANIMAL WELL | `010020D01AD24000` | 1.0.10 | Experimental | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/010020D01AD24000) | No |  |
 | AO Tennis 2 | `010047000E9AA000` | 1.7.0 | Supported | [1.0.1](https://github.com/davdxpx/peanuts-kits/tree/main/kits/010047000E9AA000) | No | <a href="https://github.com/intermission88"><img src="https://img.shields.io/badge/intermission88-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="intermission88"></a> |
 | Apollo Justice: Ace Attorney Trilogy | `010020D01B890000` | 1.0.1 | Supported | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/010020D01B890000) | No |  |
@@ -100,7 +100,7 @@ app. In the app, Library › Kits shows each game's kit, its version and what ch
 | Brain Memory Training Academy | `0100F5D01DA3A000` | 1.0.0 | Untested | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100F5D01DA3A000) | No |  |
 | BRAVELY DEFAULT II | `01006DC010326000` | 1.0.0 | Supported | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01006DC010326000) | No | <a href="https://github.com/GeigeeTech"><img src="https://img.shields.io/badge/GeigeeTech-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="GeigeeTech"></a> |
 | Broforce | `010060A00B53C000` | 1.1.3167 | Supported | [1.0.2](https://github.com/davdxpx/peanuts-kits/tree/main/kits/010060A00B53C000) | No | <a href="https://github.com/rossmessing"><img src="https://img.shields.io/badge/rossmessing-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="rossmessing"></a> |
-| Brotato | `01002EF01A316000` | 1.1.14.5a | Supported | [1.0.1](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01002EF01A316000) | No | <a href="https://github.com/rossmessing"><img src="https://img.shields.io/badge/rossmessing-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="rossmessing"></a> |
+| Brotato | `01002EF01A316000` | 1.1.14.5a | Verified | [1.0.1](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01002EF01A316000) | No | <a href="https://github.com/rossmessing"><img src="https://img.shields.io/badge/rossmessing-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="rossmessing"></a> |
 | Burnout Paradise Remastered | `0100DBF01000A000` | 1.0.0 | Supported | [1.0.2](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100DBF01000A000) | No | <a href="https://github.com/murizada1"><img src="https://img.shields.io/badge/murizada1-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="murizada1"></a> |
 | Captain Toad: Treasure Tracker | `01009BF0072D4000` | 1.4.2 | Supported | [1.0.2](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01009BF0072D4000) | No | <a href="https://github.com/intermission88"><img src="https://img.shields.io/badge/intermission88-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="intermission88"></a> |
 | Captain Tsubasa 2: World Fighters | `01009720213B0000` | 1.0.6 | Experimental | [1.1.2](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01009720213B0000) | No |  |
@@ -108,7 +108,7 @@ app. In the app, Library › Kits shows each game's kit, its version and what ch
 | Cardfight!! Vanguard Dear Days 2 | `0100B6F01DAF6000` | 1.7.2 | Untested | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100B6F01DAF6000) | No |  |
 | Castlevania: Belmont's Curse | `0100BA4026E94000` | 1.1.0, 1.1.4 | 1.1.0: Supported, 1.1.4: Untested | [1.3.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100BA4026E94000) | Yes |  |
 | Catherine: Full Body | `0100BF00112C0000` | 1.0.1a | Supported | [1.0.1](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100BF00112C0000) | No |  |
-| Celeste | `01002B30028F6000` | 1.3.0.0, 1.4.1.1 | Supported | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01002B30028F6000) | No | <a href="https://github.com/ZahakJ"><img src="https://img.shields.io/badge/ZahakJ-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="ZahakJ"></a> |
+| Celeste | `01002B30028F6000` | 1.3.0.0, 1.4.1.1 | 1.3.0.0: Supported, 1.4.1.1: Verified | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01002B30028F6000) | No | <a href="https://github.com/ZahakJ"><img src="https://img.shields.io/badge/ZahakJ-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="ZahakJ"></a> |
 | Chained Echoes | `0100C510166F0000` | 1.41 | Experimental | [1.1.4](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100C510166F0000) | Yes |  |
 | Circuit Superstars | `010001000EB0C000` | 1.6.0 | Supported | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/010001000EB0C000) | No | <a href="https://github.com/mintysheep"><img src="https://img.shields.io/badge/mintysheep-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="mintysheep"></a> |
 | Citizen Sleeper | `0100A650179CA000` | 1.4.9 | Supported | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100A650179CA000) | No | <a href="https://github.com/rossmessing"><img src="https://img.shields.io/badge/rossmessing-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="rossmessing"></a> |
@@ -255,7 +255,7 @@ app. In the app, Library › Kits shows each game's kit, its version and what ch
 | Library Of Ruina | `0100E7A019246000` | 1.03 | Untested | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100E7A019246000) | No |  |
 | Life is Strange Remastered | `0100DC301186A000` | 1.0.0 | Supported | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100DC301186A000) | No | <a href="https://github.com/cesarstimer"><img src="https://img.shields.io/badge/cesarstimer-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="cesarstimer"></a> |
 | Little Nightmares II | `010097100EDD6000` | 1.4 | Supported | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/010097100EDD6000) | No |  |
-| Little Nightmares III | `010066101A55A000` | 1.2.1 | Untested | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/010066101A55A000) | No |  |
+| Little Nightmares III | `010066101A55A000` | 1.2.1 | Supported | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/010066101A55A000) | No |  |
 | LIVE A LIVE | `0100C29017106000` | 1.0.0 | Supported | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100C29017106000) | No |  |
 | Live A Live | `0100CF801776C000` | 1.0.1 | Verified | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100CF801776C000) | No |  |
 | Logic Pic | `0100ADE018E72000` | 1.1 | Untested | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100ADE018E72000) | No |  |
@@ -303,7 +303,7 @@ app. In the app, Library › Kits shows each game's kit, its version and what ch
 | MySims | `010040601FFDE000` | 1.4.643285f, 1.0.0 | 1.4.643285f: Supported, 1.0.0: Untested | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/010040601FFDE000) | No | <a href="https://github.com/hasanqazi"><img src="https://img.shields.io/badge/hasanqazi-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="hasanqazi"></a> |
 | NARUTO X BORUTO Ultimate Ninja STORM CONNECTIONS | `01005A20190A6000` | 1.70 | Supported | [1.1.2](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01005A20190A6000) | No | <a href="https://github.com/tapionallanaire"><img src="https://img.shields.io/badge/tapionallanaire-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="tapionallanaire"></a> |
 | NARUTO X BORUTO Ultimate Ninja STORM CONNECTIONS (US release) | `0100D2D0190A4000` | 1.70 | Experimental | [1.1.2](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100D2D0190A4000) | No | <a href="https://github.com/tapionallanaire"><img src="https://img.shields.io/badge/tapionallanaire-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="tapionallanaire"></a> |
-| NBA 2K26 | `0100CBF022E18000` | 1.03, 1.10 | 1.03: Supported, 1.10: Untested | [1.2.2](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100CBF022E18000) | No |  |
+| NBA 2K26 | `0100CBF022E18000` | 1.03, 1.10 | Supported | [1.2.2](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100CBF022E18000) | No |  |
 | Need for Speed: Hot Pursuit Remastered | `010029B0118E8000` | 1.0.3 | Verified | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/010029B0118E8000) | No |  |
 | NEO: The World Ends with You | `010043B013C5C000` | 1.03 | Supported | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/010043B013C5C000) | No | <a href="https://github.com/munaibh"><img src="https://img.shields.io/badge/munaibh-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="munaibh"></a> |
 | Neva | `01001D301B83A000` | 1.3.4 | Supported | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01001D301B83A000) | No | <a href="https://github.com/marcinsz89"><img src="https://img.shields.io/badge/marcinsz89-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="marcinsz89"></a> |
@@ -319,7 +319,7 @@ app. In the app, Library › Kits shows each game's kit, its version and what ch
 | NONO ADVENTURE | `0100DC201AB0C000` | 1.0 | Untested | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100DC201AB0C000) | No |  |
 | Nonogram Minimal | `0100530012364000` | 1.0.1 | Untested | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100530012364000) | No |  |
 | Nonograms Prophecy | `0100FF500E738000` | 1.0.1 | Untested | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100FF500E738000) | No |  |
-| OCTOPATH TRAVELER | `010057D006492000` | 1.0.5 | Supported | [1.1.6](https://github.com/davdxpx/peanuts-kits/tree/main/kits/010057D006492000) | Yes | <a href="https://github.com/Alliance-Sky"><img src="https://img.shields.io/badge/Alliance--Sky-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="Alliance-Sky"></a> |
+| OCTOPATH TRAVELER | `010057D006492000` | 1.0.5 | Verified | [1.1.6](https://github.com/davdxpx/peanuts-kits/tree/main/kits/010057D006492000) | Yes | <a href="https://github.com/Alliance-Sky"><img src="https://img.shields.io/badge/Alliance--Sky-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="Alliance-Sky"></a> |
 | OCTOPATH TRAVELER 0 | `01005270232F2000` | 1.0.5, 1.0.6 | 1.0.5: Experimental, 1.0.6: Untested | [1.3.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01005270232F2000) | Yes |  |
 | OCTOPATH TRAVELER 0 (Asian version) | `01001300232F4000` | 1.0.4, 1.0.5 | Untested | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01001300232F4000) | No |  |
 | OCTOPATH TRAVELER II | `0100A3501946E000` | 1.1.1 | Verified | [1.0.2](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100A3501946E000) | No | <a href="https://github.com/zelkibuilds"><img src="https://img.shields.io/badge/zelkibuilds-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="zelkibuilds"></a> |
@@ -505,7 +505,7 @@ app. In the app, Library › Kits shows each game's kit, its version and what ch
 | The Binding of Isaac: Afterbirth+ | `010021C000B6A000` | 1.7.9b | Supported | [1.0.2](https://github.com/davdxpx/peanuts-kits/tree/main/kits/010021C000B6A000) | Yes |  |
 | The Binding of Isaac: Rebirth | `01009BC00C38A000` | 1.0 | Untested | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01009BC00C38A000) | No |  |
 | The Expanse: A Telltale Series - Deluxe Edition | `01001DD020796000` | 1.0.0 | Verified | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01001DD020796000) | No | <a href="https://github.com/Shimirus"><img src="https://img.shields.io/badge/Shimirus-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="Shimirus"></a> |
-| The Great Ace Attorney Chronicles | `010036E00FB20000` | 1.0.0 | Supported | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/010036E00FB20000) | No |  |
+| The Great Ace Attorney Chronicles | `010036E00FB20000` | 1.0.0 | Verified | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/010036E00FB20000) | No |  |
 | THE HOUSE OF THE DEAD 2: Remake | `01007A3024D10000` | 1.0.0, 1.0.2 | 1.0.0: Verified, 1.0.2: Experimental | [1.0.2](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01007A3024D10000) | No | <a href="https://github.com/Sed-El"><img src="https://img.shields.io/badge/Sed--El-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="Sed-El"></a> |
 | THE HOUSE OF THE DEAD: Remake | `010088401495E000` | 1.0.0, 1.1.0 | 1.0.0: Supported, 1.1.0: Experimental | [1.0.2](https://github.com/davdxpx/peanuts-kits/tree/main/kits/010088401495E000) | No | <a href="https://github.com/Sed-El"><img src="https://img.shields.io/badge/Sed--El-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="Sed-El"></a> |
 | The Hundred Line -Last Defense Academy- | `010093C0215B4000` | 1.2.1 | Supported | [1.0.2](https://github.com/davdxpx/peanuts-kits/tree/main/kits/010093C0215B4000) | No | <a href="https://github.com/buinghia98"><img src="https://img.shields.io/badge/buinghia98-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="buinghia98"></a> |
@@ -601,6 +601,7 @@ These games have a kit here that is still being worked on and tested. They are n
 | GRIME: Definitive Edition | `0100F300169B6000` | 1.3.9 |
 | Horizon Chase Turbo | `01009EA00B714000` | 2.6.1 |
 | Killing Time: Resurrected | `010065001E400000` | 1.1.0 |
+| Life is Strange 2 | `0100FD101186C000` | 1.1.0 |
 | Life is Strange: Before the Storm Remastered | `010008501186E000` | 1.0 |
 | Life is Strange: Double Exposure | `0100B2301F4A8000` | 1.0.3 |
 | Life is Strange: True Colors | `0100500012AB4000` | 1.0.4 |
@@ -632,6 +633,7 @@ These games have a kit here that is still being worked on and tested. They are n
 | The Invincible | `01001C70249B8000` | 1.0.0 |
 | The Mummy Demastered | `0100496004194000` | 1.0.2 |
 | The Stanley Parable: Ultra Deluxe | `010029300E5C4000` | 1.10 |
+| THEATRHYTHM FINAL BAR LINE | `010081B01777C000` | 1.0.5 |
 | Turok | `010085500D5F6000` | 3.2.0 |
 | Turok 2: Seeds of Evil | `0100CDC00D8D6000` | 3.0.2 |
 | Unravel Two | `0100E5D00CC0C000` | 1.0.1 |

@@ -618,6 +618,7 @@ mod tests {
                 "reader.vfs3-v1",
                 "shaders.ktgl-zl",
                 "archives.ue-pak-v3",
+                "shaders.idtech6-ser",
                 "rewriter.il2cpp-tail",
                 "rewriter.scheduled-guard",
                 "shader.renderdragon",

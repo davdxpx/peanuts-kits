@@ -16,3 +16,17 @@ driver = "Qualcomm 676.0"
 game_version = "1.03"
 status = "ingame"
 notes = "From README.md: Holds 30 fps, but the bottom-right scoreboard bar is corrupted and GPU load is heavier."
+
+[[device_reports]]
+device = "samsung SM-A566B"
+gpu = "Xclipse 540"
+driver = "RADV Xclipse (Mesa 27.0.0-devel-27c7d7c) (Vulkan 1.4.370)"
+game_version = "1.10"
+kit_version = "1.2.2"
+app_version = "0.2.3"
+status = "ingame"
+minutes = 2
+tested_on = "2027-01-02"
+log = "https://github.com/user-attachments/files/37092289/orca_share_media1798856318939_7544950253951532564.txt"
+by = "ggwellplayed706-hue"
+notes = "Graphics look complete but runs below 10 fps ingame (5.2 to 8.3 fps at end of log, res scale 0.5, handheld mode, thermal status 1). No errors."
