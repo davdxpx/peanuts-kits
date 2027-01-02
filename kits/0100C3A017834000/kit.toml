@@ -1,0 +1,35 @@
+format = "pnk/1"
+id = "peanuts/0100c3a017834000"
+title_id = "0100C3A017834000"
+name = "Prodeus"
+version = "1.0.0"
+released = "2026-12-30"
+authors = ["marcinsz89"]
+license = "GPL-3.0-only"
+source = "https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100C3A017834000"
+
+[abi]
+core_api = 2
+min_app = "0.2.3"
+profile_schema = 8
+shader_chain = 2
+
+[game]
+program_id = "0100C3A017834000"
+engine = "unity"
+romfs_marker = "Data/globalgamemanagers"
+
+[builds."1.0.0.9"]
+main = "33dafa23579cd575d21d02628ff5862b"
+sdk = "3644a6760469451cabc99f00c540acc2"
+status = "untested"
+shaders = "base"
+
+[capabilities]
+runtime_tuning = true
+typed_patches = false
+raw_code_cuts = false
+content_recipes = false
+native_screen_fill = false
+custom_readers = false
+anchors = false
