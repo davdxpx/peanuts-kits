@@ -1,0 +1,37 @@
+format = "pnk-tests/1"
+
+[[device_reports]]
+device = "AYN Odin 3"
+gpu = "Adreno 830"
+driver = "Turnip Gen8 V39-patched"
+kit_version = "1.0.0"
+app_version = "0.3.0-dev"
+game_version = "1.4.1"
+status = "playable"
+minutes = 11
+tested_on = "2027-01-01"
+log = "https://github.com/g0giberry/peanuts-kits/releases/download/evidence-0100416004C00000-20270101/doom-0100416004C00000-corev2-turnip-v39.log.gz"
+by = "g0giberry"
+notes = "core-v2 .pnk 1.0.0 unsigned test kit (30 fps cap only; fpslocker stripped by unsigned-kit policy) with nvnSyncWait(UNFENCED)->FAILED fix: 19,187 frames, 29.3 / 29.9 / 32.6 fps (26 dropped), 3,215 MiB peak footprint (1,313 MiB GPU), thermal 0, 0 crashes, 1x [RED] line (indirect triangle-list primitive restart at index 0xffff: not restarted)."
+
+[[device_reports]]
+device = "AYN Odin 3"
+gpu = "Adreno 830"
+driver = "Turnip Gen8 V39-patched"
+game_version = "1.4.1"
+status = "playable"
+minutes = 11
+tested_on = "2026-12-08"
+by = "g0giberry"
+notes = "Earlier pre-kit dev run (igawa6/peanuts-native#1339): 11 min across 30 and 60 fps caps (29.9 / 60.7 fps median, 3,549 MiB peak), 0 skipped draws, 0 unexpected [RED] lines."
+
+[[device_reports]]
+device = "AYN Odin 3"
+gpu = "Adreno 830"
+driver = "Qualcomm V@0800.72"
+game_version = "1.4.1"
+status = "playable"
+minutes = 3
+tested_on = "2026-12-08"
+by = "g0giberry"
+notes = "Earlier pre-kit dev run (igawa6/peanuts-native#1339): 2.8 min across 30 and 60 fps caps (29.9 / 57.9 fps median, 2,441 MiB peak; outdoor dips at 60 fps cap), 0 unexpected [RED] lines."
