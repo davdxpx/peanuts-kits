@@ -1,0 +1,15 @@
+format = "pnk-tests/1"
+
+[[device_reports]]
+device = "AYN Thor"
+gpu = "Adreno 740"
+driver = "Turnip T31v2"
+game_version = "1.0.0"
+kit_version = "1.0.0"
+app_version = "0.2.3"
+status = "playable"
+minutes = 7
+tested_on = "2027-01-01"
+log = "https://gist.githubusercontent.com/bee-san/f89321591d3b34e0dd946c6f412c5033/raw/0100A3A00CC7E000-20270101-073055.log"
+by = "bee-san"
+notes = "Played 7 minutes past the first scene on the base (1.0.0) build: 59.7 fps on average, 1% low 36 fps, one stutter."
