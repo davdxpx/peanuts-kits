@@ -604,6 +604,7 @@ mod tests {
                 "rewriter.jump-masked-tbnz",
                 "movies.eos-last-time",
                 "kit.guest_vulkan",
+                "html.pages",
                 "shader.phyre-compute",
                 "shader.phyre-kit",
                 "reader.vfs3-v1",
