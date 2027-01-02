@@ -3,8 +3,8 @@ driver_rules = []
 options = []
 
 [engine]
-family = "ue4"
-preset = "ue4_v1"
+family = "ue5"
+preset = "ue5_v1"
 
 [memory]
 mem_reserve = 69390565376
@@ -13,7 +13,7 @@ sys_resource = 16777216
 app_pool = 3444572160
 mem_stack = 268435456
 mem_used = 67108864
-address_space_bits = 36
+address_space_bits = 39
 stdalloc_cap = 0
 mem_map_limit = true
 
@@ -53,7 +53,7 @@ gpu_timestamps = "segment"
 image_raw32 = false
 tbuf_copy = true
 mem_fileback = true
-pool_giveback = "sync"
+pool_giveback = "async"
 push_desc_qcom_old = true
 sb_gw = false
 fg_grid = false
@@ -83,11 +83,11 @@ thermal_cap_30fps = false
 title_id = "010044500CF8E000"
 program_id = "010044500CF8E000"
 name = "Hellblade: Senua's Sacrifice"
-package = "v0"
+package = "v65536"
 romfs_marker = "HellbladeGame/Content/Paks/HellbladeGame-Switch.pak"
 shader_note = "Hellblade: Senua's Sacrifice shaders"
 baseline = 0
-builds = ["v0\t1.1.0\tmain=9b3ddf2fb9100e51feb11867410606ef\tsubsdk0=1bfa289d84f5608331f88deedf2005c1\tsdk=6bfe1085ed54bdf0dcc5d0ea0262b7c3"]
+builds = ["v65536\t1.1.0\tmain=9b3ddf2fb9100e51feb11867410606ef\tsubsdk0=1bfa289d84f5608331f88deedf2005c1\tsdk=6bfe1085ed54bdf0dcc5d0ea0262b7c3"]
 android_builds = []
 cheats = []
 devtools = []

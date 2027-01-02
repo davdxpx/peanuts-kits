@@ -1,4 +1,4 @@
-# kind: evidence  Hellblade: Senua's Sacrifice shaders (Unreal Engine shader code archives in RomFS + main) → control section + code area keys (dm/gfx/tools/shader_split.py)
+# kind: evidence  Hellblade: Senua's Sacrifice shaders (Unreal Engine shader code archives in RomFS + main) → control section + code area keys (packer/shader_split.py)
 # column 5 records where each key first appears; no PC shader pairing supplied
 package	index	stage	dm_ctl_sha16	source
 ps_engine.bin	0	pixel	9dd611f91edd875a	/HellbladeGame/Content/Paks/HellbladeGame-Switch.pak#Engine/Content/BasicShapes/BasicShapeMaterial.uexp#UE10540

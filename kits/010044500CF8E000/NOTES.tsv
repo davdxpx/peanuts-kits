@@ -1,2 +1,6 @@
 # kit notes	format 1
+version	1.0.1	2027-01-02	0.2.3
+fixed	The kit now identifies version 1.1.0 as an update to the base game.	marcinsz89
+fixed	The build now uses the game’s 39-bit address space.	marcinsz89
+fixed	Set depth_mode zero and pool_giveback async from on-device bring-up.	marcinsz89
 version	1.0.0	2026-12-25	0.2.3
