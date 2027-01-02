@@ -32,6 +32,10 @@ sys_resource	0x5000000
 # the NPDM declares a 39-bit address space: the Switch's 64 GB alias region, reserved without commit
 address_space	39
 
+# ---- Startup ----
+# Unreal's heartbeat check stops every normal start as the logos end (davdxpx/peanuts-kits#716). Take this row out when the app has the fix.
+game_args	-nothreadtimeout
+
 # ---- Shader split ----
 # the decoded shader code archives: the engine's global shaders and the game's material shaders
 shader_groups	ShaderArchive-Global-=global ShaderArchive-=game

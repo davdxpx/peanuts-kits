@@ -89,6 +89,7 @@ shader_note = "Life is Strange 2 shaders"
 baseline = 0
 builds = ["v65536\t1.1.0\tmain=bf0088c59d7e97c0674362505f325921\tsubsdk0=7e9f31f59e001cf5d9b546ffb233f480\tsdk=2bf3519216f5b9d3e8ce26863c2e98b6"]
 android_builds = []
+game_args = "-nothreadtimeout"
 cheats = []
 devtools = []
 graphics_scale = []

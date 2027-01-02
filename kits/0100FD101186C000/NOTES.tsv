@@ -1,4 +1,5 @@
 # kit notes	format 1
-known	A normal start stops after the opening logos. The cause is being investigated.
-version	0.1.0	2026-12-30	0.2.3
-new	Builds version 1.1.0.	pwnguino
+known	The game's own check for freezes is off, because it stops the game after the opening logos (peanuts-kits issue 716). If the game ever freezes, close it yourself.
+known	The opening logos take about 30 seconds and cannot be skipped.
+version	1.0.0	2027-01-01	0.2.3
+new	Builds version 1.1.0.	Pwnguin0
