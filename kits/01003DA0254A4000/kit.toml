@@ -1,0 +1,36 @@
+format = "pnk/1"
+id = "peanuts/01003da0254a4000"
+title_id = "01003DA0254A4000"
+name = "BlazBlue Entropy Effect X"
+version = "1.0.0"
+released = "2027-01-02"
+authors = ["yokowasis"]
+license = "GPL-3.0-only"
+source = "https://github.com/davdxpx/peanuts-kits/tree/main/kits/01003DA0254A4000"
+
+[abi]
+core_api = 2
+min_app = "0.2.3"
+profile_schema = 8
+shader_chain = 2
+
+[game]
+program_id = "01003DA0254A4000"
+engine = "unity"
+romfs_marker = "Data/StreamingAssets/Audio/music/ost/ace_ost.awb"
+
+[builds."20250925.31"]
+main = "8e48d133673400eb3ef692cfd4eb6a9d"
+sdk = "871fb219c95d507fd5b45f667d51f9c1"
+status = "supported"
+version = 720896
+shaders = "base"
+
+[capabilities]
+runtime_tuning = true
+typed_patches = false
+raw_code_cuts = false
+content_recipes = false
+native_screen_fill = false
+custom_readers = false
+anchors = false

@@ -1,0 +1,34 @@
+# BlazBlue Entropy Effect X (Switch, update 20250925.31 / v720896). Unity 2022.3.62f3 IL2CPP, SDK 19.3.14, NVN.
+# Provisional profile for Android, made from the survey and profile_guess.py; not yet tested on device.
+
+# ---- Identity ----
+title_id	01003DA0254A4000
+program_id	01003DA0254A4000
+
+# ---- App ----
+name	BlazBlue Entropy Effect X
+ipa	01003da0254a4000.ipa
+app_category	public.app-category.games
+
+# ---- Versions ----
+# control.nacp raw display version is "~ion20250925.31"
+build	v720896	20250925.31	main=8e48d133673400eb3ef692cfd4eb6a9d	subsdk0=b94b22a35b112945c8a43e9c40a93821	sdk=871fb219c95d507fd5b45f667d51f9c1
+package	v720896
+shader_versions	v720896
+
+# ---- Files ----
+# every module main imports from (subsdk0 = NintendoSDK_movie)
+modules	main subsdk0 sdk
+romfs_marker	Data/StreamingAssets/Audio/music/ost/ace_ost.awb
+zip_store	.ab:.assets:.awb:.dat:.json:.ress:.usm:.metallib
+
+# ---- Memory ----
+# provisional guess: NPDM declares 16 MB of system resource (virtual address memory) and main sets a heap
+mem_reserve	0x140000000
+mem_alias	0x118000000
+sys_resource	0x1000000
+address_space	39
+
+# ---- Shader split ----
+shader_groups	/Data/=data
+shader_note	BlazBlue Entropy Effect X shaders
