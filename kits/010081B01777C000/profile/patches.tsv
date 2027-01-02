@@ -1,0 +1,11 @@
+format	1
+# THEATRHYTHM FINAL BAR LINE (010081B01777C000), update 1.0.5 (v327680), main build 5cc7a76ed820cf4c45aa7b935c79307f.
+# The terminal IL2CPP vtable tail calls below load the method pointer with ldp x18, x17 and are followed by udf padding.
+# The 0.2.3 rewriter rejects that terminal form as an unsupported jump table. The cuts preserve the outgoing x9 stack
+# argument, load the method pointer into x9 instead, and branch via x9. The following code and stack layout are unchanged.
+cut	5cc7a76ed820cf4c45aa7b935c79307f	0xc624d0	32c653a9	e90300f9	store outgoing x9 stack argument before loading the method pointer
+cut	5cc7a76ed820cf4c45aa7b935c79307f	0xc624d4	e90300f9	29c653a9	load method pointer into x9 and second value into x17
+cut	5cc7a76ed820cf4c45aa7b935c79307f	0xc624e8	40021fd6	20011fd6	tail call through x9
+cut	5cc7a76ed820cf4c45aa7b935c79307f	0xd37f20	32c653a9	e90300f9	store outgoing x9 stack argument before loading the method pointer
+cut	5cc7a76ed820cf4c45aa7b935c79307f	0xd37f24	e90300f9	29c653a9	load method pointer into x9 and second value into x17
+cut	5cc7a76ed820cf4c45aa7b935c79307f	0xd37f38	40021fd6	20011fd6	tail call through x9
