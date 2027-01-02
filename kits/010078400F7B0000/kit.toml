@@ -1,0 +1,35 @@
+format = "pnk/1"
+id = "peanuts/010078400f7b0000"
+title_id = "010078400F7B0000"
+name = "Famicom Detective Club: The Girl Who Stands Behind (Japan)"
+version = "1.0.0"
+released = "2027-01-02"
+authors = ["bee-san"]
+license = "GPL-3.0-only"
+source = "https://github.com/davdxpx/peanuts-kits/tree/main/kits/010078400F7B0000"
+
+[abi]
+core_api = 2
+min_app = "0.2.3"
+profile_schema = 8
+shader_chain = 2
+
+[game]
+program_id = "010078400F7B0000"
+engine = "custom"
+romfs_marker = "movie/mv_ed_ftv2.webm"
+
+[builds."1.0.0"]
+main = "9d203a635a7b25be45ccbf1ab3ee364f"
+sdk = "95832210b36121e88b4f9b7b66239dad"
+status = "untested"
+shaders = "base"
+
+[capabilities]
+runtime_tuning = true
+typed_patches = false
+raw_code_cuts = false
+content_recipes = false
+native_screen_fill = false
+custom_readers = false
+anchors = false
