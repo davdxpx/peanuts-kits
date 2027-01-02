@@ -2,9 +2,9 @@ format = "pnk/1"
 id = "peanuts/0100152000022000"
 title_id = "0100152000022000"
 name = "Mario Kart 8 Deluxe"
-version = "1.4.3"
-released = "2026-12-28"
-authors = ["davdxpx", "blocker-3", "igawa6", "intermission88"]
+version = "1.5.0"
+released = "2026-12-30"
+authors = ["davdxpx", "blocker-3", "igawa6", "intermission88", "Toakhorizone"]
 license = "GPL-3.0-only"
 source = "https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100152000022000"
 

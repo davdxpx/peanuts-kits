@@ -1,4 +1,6 @@
 # kit notes	format 1
+version	1.5.0	2026-12-30	0.2.3
+new	Display Fill works on update 4.0.1: races, menus and the title cover a 16:10 screen, menus lose about 5 % at each side.	Toakhorizone
 version	1.4.3	2026-12-28	0.2.3
 changed	Mark Rustendo (4.0.1) and OpenPak (latest) online play as tested on device.	davdxpx
 version	1.4.2	2026-12-28	0.2.3
