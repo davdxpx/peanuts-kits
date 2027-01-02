@@ -25,3 +25,17 @@ minutes = 11
 tested_on = "2026-12-28"
 by = "gonzy24"
 notes = "No issues."
+
+[[device_reports]]
+device = "ayn Odin3 Portal"
+gpu = "Adreno 830"
+driver = "Turnip v27.0.0-R4-patched (Vulkan 1.4.370)"
+game_version = "1.0.0"
+kit_version = "1.0.0"
+app_version = "0.2.3"
+status = "playable"
+minutes = 11
+tested_on = "2027-01-02"
+log = "https://github.com/user-attachments/files/37092660/010036E00FB20000-20270102-114125.log"
+by = "Lma333Prog"
+notes = "Runs well with no bugs or glitches. Log shows about 11.3 min on 0.2.3 (60b62eacff3e), steady 30 fps after menus, no errors."
