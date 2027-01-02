@@ -14,6 +14,7 @@ min_app = "0.3.0"
 needs = ["shaders.idtech6-ser"]
 profile_schema = 8
 shader_chain = 2
+engine_baseline = 3
 
 [game]
 program_id = "0100416004C00000"

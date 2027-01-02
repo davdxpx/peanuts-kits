@@ -35,6 +35,8 @@ Plays on Android with 0 skipped draws and 0 missing shaders.
 |---|---|---|
 | `mem_reserve 0x100000000`, `mem_alias 0x10000000`, `mem_used 0x5800000` | `game.tsv` | `main` sets a heap up to pool minus 64 MB minus 42 MB bss |
 | `sys_resource 0x0` | `game.tsv` | NPDM declares no system resource |
+| `baseline 3` (`engine_baseline = 3`) | `game.tsv`, `kit.toml` | Verified epoch 1–3 Vulkan default gates on AYN Odin 3 (`Turnip_Gen8_V39-patched`, 2027-01-02): `DM_VK_REUP_SAME` skipped `4,096` redundant texture re-uploads (`899.0 MB`) in ~2 min at 40 fps (`4.60 -> 4.30 W` median, `0` new `[RED]` lines) |
+| `audio_clock own` | `game.tsv` | `com_adaptiveTick` steps by elapsed time (clamped to `[15 Hz, cap]`); real-time audio pacing tightened 40 fps drift range from `-75..+160 ms` to `-68..+49 ms` |
 | `option DM_VK_CS_IMG_ALIAS` (`recommend any`, `igawa6/peanuts-native#982`) | `game.tsv` | `computedeferredcomposite_cs` reads `serial 2` via `R32_UINT` while writing it via `B10G11R11`; reading from a scratch copy prevents Adreno per-wave read-write bloom flashes |
 | `option DM_VK_LRZ_TOUCH` (`recommend driver.id=8`, `igawa6/peanuts-native#1145`) | `game.tsv` | Qualcomm's system driver (`driverID` 8) leaves stale LRZ bins across depth-buffer switches, causing 8x8 blocky corruption on world geometry and weapons |
 | `option DM_VK_DLOOP_KEEP` (`recommend driver.id=8`, `igawa6/peanuts-native#1318`) | `game.tsv` | Qualcomm's system driver (`driverID` 8) lacks `VK_EXT_attachment_feedback_loop_layout`, so Pre-Z depth-sampling draws split into 1-draw passes without `DM_VK_DLOOP_KEEP=1` |
@@ -49,7 +51,16 @@ No game-specific rewriter patches are needed.
 
 ## Frame rate
 
-- **Default 30 fps (`fps_limit 30`), with `30` and `60` fps caps (`fps_modes 30,60`, `fps_limit_max 60`) via `fpslocker` rows** (adapted from [masagrator's FPSLocker Warehouse config](https://github.com/masagrator/FPSLocker-Warehouse/blob/v4/SaltySD/plugins/FPSLocker/patches/0100416004C00000/C638A0730217792B.yaml) with every BSS offset verified in `main`'s `.rela.dyn`): `com_adaptiveTick=1` (`@0x66b1560`), `com_adaptiveTickMinHz=15` (`@0x66b3eb8`), `com_adaptiveTickMaxHz` (`@0x66b3f50`/`+4`), dynamic resolution budgets `rs_raiseMilliseconds` (`@0x593e9ec`, `0.966x`) and `rs_dropMilliseconds` (`@0x593e954`, `0.99x`), and `flag_cap_u8` at `@0x7377d64` (`0:30`) so fixed-speed scripted scenes (cutscenes, imp deaths, Praetor suit, Bink intro) lock back to 30 fps while normal gameplay runs up to 60 fps with live switching and no code patches.
+- **Default 30 fps (`fps_limit 30`, `fps_limit_min 30`), with `30`, `40`, `45`, `60`, and `90` fps caps (`fps_limit_max 90`, `fps_modes 30,40,45,60,90`) via `fpslocker` rows** (adapted from [masagrator's FPSLocker Warehouse config](https://github.com/masagrator/FPSLocker-Warehouse/blob/v4/SaltySD/plugins/FPSLocker/patches/0100416004C00000/C638A0730217792B.yaml) with every BSS offset verified in `main`'s `.rela.dyn`): `com_adaptiveTick=1` (`@0x66b1560`), `com_adaptiveTickMinHz=15` (`@0x66b3eb8`), `com_adaptiveTickMaxHz` (`@0x66b3f50`/`+4`), dynamic resolution budgets `rs_raiseMilliseconds` (`@0x593e9ec`, `0.966x`) and `rs_dropMilliseconds` (`@0x593e954`, `0.99x`), and `flag_cap_u8` at `@0x7377d64` (`0:30`) so fixed-speed scripted scenes (cutscenes, imp deaths, Praetor suit, Bink intro) lock back to 30 fps while normal gameplay runs up to 90 fps with live switching and no code patches.
+- **120 fps is excluded:** on the AYN Odin 3 sweep below (2027-01-02, `Turnip_Gen8_V39-patched`, `DM_FPSLOCKER` env override on `core-v2` with a 120 Hz panel mode), **40, 45, 60, and 90 fps** all locked with 0.23%–0.51% dropped frames, while **120 fps** averaged `104.9 fps` median (`9.63%` dropped, GPU clock floor pegged at 100%, `12.8–15.0 W`).
+
+| Target | Game FPS med | Frame time p50 / p95 | Dropped frames | GPU busy p50 / p90 | Power med / max | Peak footprint |
+|---:|---:|---:|---:|---:|---:|---:|
+| **40 fps** | `40.0` | `25.00 / 25.08 ms` | `50 / 9,890` (`0.51%`) | `6.70 / 7.00 ms` | `4.60 / 6.9 W` | `3,126 MiB` |
+| **45 fps** | `45.0` | `22.22 / 22.28 ms` | `43 / 9,590` (`0.45%`) | `6.50 / 7.00 ms` | `5.00 / 8.3 W` | `3,128 MiB` |
+| **60 fps** | `59.8` | `16.72 / 16.75 ms` | `34 / 14,984` (`0.23%`) | `12.50 / 13.80 ms` | `7.60 / 10.9 W` | `3,146 MiB` |
+| **90 fps** | `90.0` | `11.11 / 11.21 ms` | `60 / 14,690` (`0.41%`) | `8.95 / 10.05 ms` | `10.65 / 14.4 W` | `3,147 MiB` |
+| **120 fps** *(excluded)* | `104.9` | `8.24 / 8.73 ms` | `1,617 / 16,786` (`9.63%`) | `7.40 / 8.50 ms` | `12.80 / 15.0 W` | `3,121 MiB` |
 
 ## Found on this game
 

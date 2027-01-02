@@ -17,12 +17,15 @@ mem_map_limit = true
 
 [pacing]
 fps_limit = 30
-fps_limit_max = 60
-fps_limit_min = 0
+fps_limit_max = 90
+fps_limit_min = 30
 fps_target = 0
 fps_modes = [
     30,
+    40,
+    45,
     60,
+    90,
 ]
 present_interval = "game"
 fps_limit_present = false
@@ -70,7 +73,7 @@ thread_pacing = "power_save"
 spin_budget_us = 25
 core_preempt = "off"
 alloc_big_align = true
-audio_clock = "frames"
+audio_clock = "own"
 audio_feeder_ring = true
 ikb_appear_delay = 0
 ikb_word_guard = false
@@ -134,7 +137,7 @@ name = "DOOM"
 package = "v327680"
 romfs_marker = "base/gameresources.resources"
 shader_note = "DOOM shaders (id Tech 6 GLSLC .sb in gameresources_003.patch)"
-baseline = 0
+baseline = 3
 builds = ["v327680\t1.4.1\tmain=c638a0730217792b1ceaecf0d635f410\tsdk=e29be8ad6778527aa248310d0c71a8a5"]
 android_builds = []
 cheats = []
