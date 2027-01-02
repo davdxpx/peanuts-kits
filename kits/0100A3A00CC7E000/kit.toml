@@ -1,0 +1,35 @@
+format = "pnk/1"
+id = "peanuts/0100a3a00cc7e000"
+title_id = "0100A3A00CC7E000"
+name = "CLANNAD"
+version = "1.0.0"
+released = "2026-12-29"
+authors = ["bee-san"]
+license = "GPL-3.0-only"
+source = "https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100A3A00CC7E000"
+
+[abi]
+core_api = 2
+min_app = "0.2.3"
+profile_schema = 8
+shader_chain = 2
+
+[game]
+program_id = "0100A3A00CC7E000"
+engine = "custom"
+romfs_marker = "VOICE0.PAK"
+
+[builds."1.0.0"]
+main = "54b2b7e3af111dd9eb0e1f5e3d67627f"
+sdk = "31fbd0dce913639a7f32f76697e3bf8a"
+status = "supported"
+shaders = "base"
+
+[capabilities]
+runtime_tuning = true
+typed_patches = false
+raw_code_cuts = false
+content_recipes = false
+native_screen_fill = false
+custom_readers = false
+anchors = false
