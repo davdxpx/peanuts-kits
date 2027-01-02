@@ -1,0 +1,35 @@
+format = "pnk/1"
+id = "peanuts/01009B500007C000"
+title_id = "01009B500007C000"
+name = "ARMS"
+version = "1.0.0"
+released = "2026-12-26"
+authors = ["marcinsz89"]
+license = "GPL-3.0-only"
+source = "https://github.com/davdxpx/peanuts-kits/tree/main/kits/01009B500007C000"
+
+[abi]
+core_api = 2
+min_app = "0.2.3"
+profile_schema = 8
+shader_chain = 2
+
+[game]
+program_id = "01009B500007C000"
+engine = "custom"
+romfs_marker = "Movie/Ending.mp4"
+
+[builds."5.5.1"]
+main = "bba3811191de71d9b55e53f918ae5dc1"
+sdk = "409e992b816fad3416b032ca17057829"
+status = "supported"
+shaders = "base"
+
+[capabilities]
+runtime_tuning = true
+typed_patches = false
+raw_code_cuts = false
+content_recipes = false
+native_screen_fill = false
+custom_readers = false
+anchors = false
