@@ -39,6 +39,5 @@ Full split of `updates/720896/romfs` (61,602 files, 9.77 GiB; 60,348 `.ab` Unity
 ## Open
 
 - Qualcomm system driver has not been tested yet (Adreno 750 / Turnip T31v2 only).
-- No public HTTPS log URL attached yet (`supported` tier, not `verified`).
 - Check whether `nn::ro` loads any runtime NRO (0 `.nro` / 0 `.nrr` in RomFS).
 - Not yet added to `catalog/games.tsv`.

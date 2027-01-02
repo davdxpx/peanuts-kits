@@ -10,5 +10,6 @@ app_version = "0.2.3"
 status = "playable"
 minutes = 47
 tested_on = "2027-01-02"
+log = "https://github.com/user-attachments/files/37102894/blazblue-s24u-turnip-logs.zip"
 by = "yokowasis"
 notes = "147,360 frames (796 dropped, 0.54%), 58.9 fps avg / 60.1 fps median (p50 16.65 ms, p95 19.64 ms, 1% low 34 fps), 1,833 MiB median / 2,589 MiB peak RAM, 703 MiB median / 811 MiB peak GPU, 3.8 W avg (peak SoC 95 C), 568 graphics + 98 compute pipelines (0 failed), 0 [RED], 0 crashes, survived background/resume."
