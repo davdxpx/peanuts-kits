@@ -599,17 +599,34 @@ mod tests {
                 "kit.code_word",
                 "kit.ram_saver",
                 "arch.arm32",
+                "rewriter.large-modules",
+                "vk.sdk-resolver",
                 "hid.vibration-session",
                 "friends.play-history-key",
                 "rewriter.jump-masked-tbnz",
                 "movies.eos-last-time",
                 "kit.guest_vulkan",
+                "vk.hagi",
                 "shader.phyre-compute",
                 "shader.phyre-kit",
+                "shader.ttdat-v13",
+                "shader.nvn-copy-source",
+                "vk.b2t-volume",
+                "vk.b2t-gather",
+                "vk.b2t-grid",
+                "vk.gw-upload",
                 "reader.vfs3-v1",
                 "shaders.ktgl-zl",
                 "archives.ue-pak-v3",
                 "shaders.idtech6-ser",
+                "rewriter.il2cpp-tail",
+                "rewriter.scheduled-guard",
+                "shader.renderdragon",
+                "shader.casc",
+                "nvn.sdk-zero",
+                "vk.pso-draw-only",
+                "kit.aspect-hud",
+                "kit.default-romfs",
             ]
         );
         let check = |needs: &[&str], app: &str, keys: &[&str], baseline: i64| {
@@ -631,7 +648,8 @@ mod tests {
         assert!(check(&["kit.code_word"], "0.2.3", &["code_word"], 0)[0].contains("min_app must be \"0.3.0\""));
         assert!(check(&[], "0.2.3", &["arch"], 0)[0].contains("must name \"arch.arm32\""));
         assert!(check(&["arch.arm32"], "0.3.0", &["arch"], 0).is_empty());
-        for gate in ["arch.arm32", "hid.vibration-session", "friends.play-history-key", "rewriter.jump-masked-tbnz", "movies.eos-last-time"] {
+        for feature in features.iter().filter(|f| f.app == "0.3.0") {
+            let gate = feature.name.as_str();
             assert!(check(&[gate], "0.3.0", &[], 0).is_empty(), "{gate}");
             assert!(check(&[gate], "0.2.3", &[], 0)[0].contains("min_app must be \"0.3.0\""), "{gate}");
         }
