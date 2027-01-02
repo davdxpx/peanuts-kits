@@ -1,0 +1,36 @@
+format = "pnk/1"
+id = "peanuts/0100d1a01d7ba000"
+title_id = "0100D1A01D7BA000"
+name = "Turbo Overkill"
+version = "1.0.0"
+released = "2026-12-30"
+authors = ["marcinsz89"]
+license = "GPL-3.0-only"
+source = "https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100D1A01D7BA000"
+
+[abi]
+core_api = 2
+min_app = "0.2.3"
+profile_schema = 8
+shader_chain = 2
+
+[game]
+program_id = "0100D1A01D7BA000"
+engine = "unity"
+romfs_marker = "Data/globalgamemanagers"
+
+[builds."1.2.0"]
+main = "dd0c5f59dcff0ab5d0151ffd5e5ea904"
+subsdk0 = "ca1378cdd05a63438ef12ee7fbd5ca9c"
+sdk = "f118ae1c2e7728471aaf1a0d58484968"
+status = "untested"
+shaders = "base"
+
+[capabilities]
+runtime_tuning = true
+typed_patches = false
+raw_code_cuts = false
+content_recipes = false
+native_screen_fill = false
+custom_readers = false
+anchors = false
