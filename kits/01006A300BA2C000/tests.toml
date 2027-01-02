@@ -1,0 +1,27 @@
+format = "pnk-tests/1"
+
+[[device_reports]]
+device = "AYN Thor"
+gpu = "Adreno 740"
+driver = "Turnip T30 (PurpleVK 26.3.0-devel, git-62ac221a33)"
+game_version = "?"
+kit_version = "1.0.0"
+app_version = "0.2.3-dev"
+status = "playable"
+minutes = 7
+tested_on = "2027-01-02"
+by = "TeoR4eg"
+notes = "User played for 7 minutes and observed no glitches or issues. Session report: 59.3 fps average, 1% low 53 fps, 5 stutters, SoC peak 61 C. Final log: stage 8, 421 s, 59.26 fps average, frame time p50/p95 16.87/17.03 ms, footprint median/peak 588/616 MiB, GPU memory 269/290 MiB, no CRASH/FATAL/[RED] lines, closed to background. Run used the validated mem_alias 0x108000000 heap split. Full log and Turnip vk_pipelines.keys are kept outside the repository for PR attachment."
+
+[[device_reports]]
+device = "AYN Thor"
+gpu = "Adreno 740"
+driver = "Qualcomm 676.53"
+game_version = "?"
+kit_version = "1.0.0"
+app_version = "0.2.3-dev"
+status = "playable"
+minutes = 6
+tested_on = "2027-01-02"
+by = "TeoR4eg"
+notes = "User played for 6 minutes and then closed the app. Session report: 59.3 fps average, 1% low 46 fps, 1 stutter, SoC peak 68 C. Final log: stage 8, 375 s, 59.28 fps average, frame time p50/p95 16.87/17.04 ms, footprint median/peak 569/591 MiB, GPU memory 288/304 MiB, no CRASH/FATAL/[RED] lines, closed to background. Run used the validated mem_alias 0x108000000 heap split. Full log and system-driver vk_pipelines.keys are kept outside the repository for PR attachment."
