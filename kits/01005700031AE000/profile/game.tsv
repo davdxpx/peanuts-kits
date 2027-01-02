@@ -1,0 +1,39 @@
+# Game profile of Disgaea 5 Complete (Switch, update 1.0.4 = v262144; published by NIS America)
+# Nippon Ichi Software's own engine on NVN, SDK 1.7.1. Modules beside main and sdk: subsdk0 (NintendoSDK_NVN), subsdk1 (nn::vi, nn::sf), subsdk2 (libcurl), subsdk3 (GLSLC), subsdk4 (NintendoSDK_movie).
+# The 14 shaders are in main (shader_split.py); no RomFS file holds one: README.md
+# Status: plays on an AYN Thor (system driver and Turnip 27 R4) up to and through the first battle: README.md. The values are the survey's (games/profile_guess.py); no value had to change
+
+# ---- Identity ----
+title_id	01005700031AE000
+program_id	01005700031AE000
+
+# ---- App ----
+name	Disgaea 5 Complete
+ipa	Disgaea5Complete.ipa
+app_category	public.app-category.role-playing-games
+
+# ---- Versions ----
+build	v262144	1.0.4	main=cc9abdfa887f316d12fd963e9179cb7b	subsdk0=94961ef6ab576dd094f9c108e6a0f6f2	subsdk1=79a2b23a1b8772fdd6a2bd7317ea1fa0	subsdk2=ff25661ada3996273198b2a08dd2a337	subsdk3=9216d186124767ab6fcbaf066cc195de	subsdk4=f7a7de249fae913e1762f74b65ab321a	sdk=75aa20bb0048b998c88b70e293b5e9ca
+package	v262144
+shader_versions	v262144
+
+# ---- Files ----
+# every module main imports from, checked against the import tables
+modules	main subsdk0 subsdk1 subsdk2 subsdk3 subsdk4 sdk
+romfs_marker	Data/Anime/ANM_HI_EN.dat
+zip_store	.dat:.mp4
+
+# ---- Memory ----
+# main sets a heap of all the memory the SDK reports as free (main+0x48f884), at most the pool - 64 MB - 149 MB of bss (counted as used memory): a 3072 MB heap region.
+# Held on a device: a 3.00 GB heap region and no SetHeapSize OOM up to the first battle. By calculation only about 2 MB are left over
+mem_reserve	0xf0000000
+# the survey's value; no problem seen on a device
+mem_alias	0x10000000
+# the NPDM declares 0 MB of system resource: IsVirtualAddressMemoryEnabled is false, as on Horizon (Big Brain Academy: Brain vs. Brain sets a heap only then)
+sys_resource	0x0
+# the NPDM declares a 39-bit address space: the Switch's 64 GB alias region, reserved without commit
+address_space	39
+
+# ---- Shader split ----
+shader_groups	/Data/=data
+shader_note	Disgaea 5 Complete shaders
