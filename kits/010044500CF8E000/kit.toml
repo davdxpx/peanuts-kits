@@ -2,8 +2,9 @@ format = "pnk/1"
 id = "peanuts/010044500cf8e000"
 title_id = "010044500CF8E000"
 name = "Hellblade: Senua's Sacrifice"
-version = "1.0.0"
-released = "2026-12-25"
+version = "1.0.1"
+released = "2027-01-02"
+authors = ["marcinsz89"]
 license = "GPL-3.0-only"
 source = "https://github.com/davdxpx/peanuts-kits/tree/main/kits/010044500CF8E000"
 
