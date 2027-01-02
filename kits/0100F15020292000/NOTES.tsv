@@ -1,0 +1,4 @@
+# kit notes	format 1
+known	On 7 to 8 GB RAM phones, use the system driver with RAM saver enabled; Turnip and Qualcomm 886.6 use much more host memory.
+version	1.0.0	2027-01-02	0.2.3
+new	Initial kit for Laika: Aged Through Blood base game v0 with 5,357 shaders and measured memory keys.	Lovedeep96
