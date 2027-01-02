@@ -1,0 +1,3 @@
+# kit notes	format 1
+version	1.0.0	2026-12-28	0.2.3
+new	Initial kit for Grindstone 1.1.36 (update 0100538012496800, v1703936). Verified Tier B (10.57 min, 59.8 fps median, 0 [RED] lines) on AYN Thor / Adreno 740 / Turnip_A6xx_A7xx_P1-Fix in Devnuts 0.1-bringup (igawa6/peanuts-native dev 3086b5186177 + igawa6/peanuts-native#4103).	marcinsz89
