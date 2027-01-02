@@ -1,0 +1,15 @@
+format = "pnk-tests/1"
+
+[[device_reports]]
+device = "AYN Odin 3 Max"
+gpu = "Adreno 830"
+driver = "Turnip Gen8 V39-patched"
+game_version = "1.7.7"
+kit_version = "0.1.2"
+app_version = "0.2.3"
+status = "playable"
+minutes = 15
+tested_on = "2027-01-02"
+log = "https://github.com/user-attachments/files/37102506/CatQuestII-0.1.2-runtime-anonymise.txt"
+by = "mursaat99"
+notes = "Open world, dungeons, controls and saves working. Median 60.9 FPS. No crashes observed."
